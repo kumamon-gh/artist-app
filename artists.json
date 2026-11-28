@@ -2797,7 +2797,9 @@
     "ruby": "いずな",
     "kana": "イズナ",
     "romaji": "izna",
-    "aliases": [],
+    "aliases": [
+      "이즈나"
+    ],
     "url": null,
     "spotify_artist_id": null,
     "official_site": null,
@@ -2957,7 +2959,9 @@
     "ruby": "いっち",
     "kana": "イッチ",
     "romaji": "itzy",
-    "aliases": [],
+    "aliases": [
+      "있지"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX7ZHn4SQHDIn",
     "spotify_artist_id": null,
     "official_site": null,
@@ -3340,7 +3344,9 @@
     "ruby": "いぺっくす",
     "kana": "イペックス",
     "romaji": "epex",
-    "aliases": [],
+    "aliases": [
+      "이펙스"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2tcd2y",
     "spotify_artist_id": null,
     "official_site": null,
@@ -3664,7 +3670,9 @@
     "ruby": "うぃなー",
     "kana": "ウィナー",
     "romaji": "winner",
-    "aliases": [],
+    "aliases": [
+      "위너"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3jOBhe",
     "spotify_artist_id": null,
     "official_site": null,
@@ -3748,7 +3756,9 @@
     ],
     "aliases": [
       "威神V",
-      "いしんぶい"
+      "いしんぶい",
+      "웨이션브이",
+      "웨이브이"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0MPSfu",
     "spotify_artist_id": "1qBsABYUrxg9afpMtyoFKz",
@@ -4264,7 +4274,8 @@
       "ateez"
     ],
     "aliases": [
-      "エイチーズ"
+      "エイチーズ",
+      "에이티즈"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DXdlpBrO6fF3s",
     "spotify_artist_id": "68KmkJeZGfwe1OUaivBa2L",
@@ -4382,7 +4393,9 @@
     "romaji": [
       "aoa"
     ],
-    "aliases": [],
+    "aliases": [
+      "에이오에이"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2YCJB6",
     "spotify_artist_id": "54gWVQFHf8IIqbjxAoOarN",
     "official_site": null,
@@ -4455,7 +4468,9 @@
     "romaji": [
       "exo"
     ],
-    "aliases": [],
+    "aliases": [
+      "엑소"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX5JcPJgYjGcf",
     "spotify_artist_id": "3cjEqqelV9zb4BYE3qDQ4O",
     "official_site": null,
@@ -4653,7 +4668,9 @@
     "romaji": [
       "aespa"
     ],
-    "aliases": [],
+    "aliases": [
+      "에스파"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX5CHJY6ZqPPz",
     "spotify_artist_id": "6YVMFz59CuY7ngCxTxjpxE",
     "official_site": null,
@@ -4676,7 +4693,9 @@
     "romaji": [
       "xg"
     ],
-    "aliases": [],
+    "aliases": [
+      "엑스지"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0oioE0",
     "spotify_artist_id": "0LOK81e9H5lr61HlGGHqwA",
     "official_site": null,
@@ -4750,7 +4769,8 @@
     "aliases": [
       "エヌシーティーヒャクニジュウナナ",
       "エヌシーティーイチニーナナ",
-      "NCTイチニーナナ"
+      "NCTイチニーナナ",
+      "엔시티 127"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX78tHDcKCzXN",
     "spotify_artist_id": "7f4ignuCJhLXfZ9giKT7rH",
@@ -4775,7 +4795,8 @@
       "nctwish"
     ],
     "aliases": [
-      "NCTウィッシュ"
+      "NCTウィッシュ",
+       "엔시티 위시"     
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2JFLJr",
     "spotify_artist_id": "4FqmqIspLaUGtxAFFLsZxc",
@@ -4801,7 +4822,8 @@
     ],
     "aliases": [
       "NCTドリーム",
-      "ドリム"
+      "ドリム",
+      "엔시티 드림"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVZj12Ektr6v",
     "spotify_artist_id": "1gBUSTR3TyDdTVFIaQnc02",
@@ -4852,7 +4874,8 @@
       "nctu"
     ],
     "aliases": [
-      "NCTユー"
+      "NCTユー",
+      "엔시티 유"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1YAyJN",
     "spotify_artist_id": "3paGCCtX1Xr4Gx53mSeZuQ",
@@ -5144,7 +5167,8 @@
     "aliases": [
       "アンドチーム",
       "andteam",
-      "エンドチーム"
+      "エンドチーム",
+      "앤팀"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1s8MIW",
     "spotify_artist_id": "2xfxRiKxoHl5tI0MKyvqV7",
@@ -5169,7 +5193,8 @@
       "enhypen"
     ],
     "aliases": [
-      "エンハイフン"
+      "エンハイフン",
+      "엔하이픈"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX0q3zClOVaZA",
     "spotify_artist_id": "5t5FqBwTcgKTaWmfEbwQY9",
@@ -5194,7 +5219,8 @@
       "nmixx"
     ],
     "aliases": [
-      "エヌミックス"
+      "エヌミックス",
+      "엔믹스"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX9olwNXZEPVC",
     "spotify_artist_id": "28ot3wh4oNmoFOdVajibBl",
@@ -7035,7 +7061,9 @@
     "romaji": [
       "kara"
     ],
-    "aliases": [],
+    "aliases": [
+      "카라"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4fh0mO",
     "spotify_artist_id": "7aZ221EQfonNG2lO9Hh192",
     "official_site": null,
@@ -7503,7 +7531,8 @@
     "aliases": [
       "KIKI",
       "キイキイ",
-      "キーキー"
+      "キーキー",
+      "키키"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX4ChjijhjpzX",
     "spotify_artist_id": "63sat2XSMKdwKfqspmYQKP",
@@ -8021,7 +8050,8 @@
       "katseye"
     ],
     "aliases": [
-      "Catseye"
+      "Catseye",
+      "캣츠아이"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX9FgX1w7S7rW",
     "spotify_artist_id": "3c0gDdb9lhnHGFtP4prQpn",
@@ -9100,7 +9130,8 @@
       "kep1er"
     ],
     "aliases": [
-      "Kepler"
+      "Kepler",
+      "케플러"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3s12HS",
     "spotify_artist_id": "5R7AMwDeroq6Ls0COQYpS4",
@@ -10766,9 +10797,7 @@
       "sadamasashi",
       "sadamasasi"
     ],
-    "aliases": [
-      "佐田雅志"
-    ],
+    "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO05ZRiZ",
     "spotify_artist_id": "0hoYZWflKchdSXPXfCRVRO",
     "official_site": null,
@@ -11472,7 +11501,8 @@
       "jy"
     ],
     "aliases": [
-      "ジェイワイ"
+      "ジェイワイ",
+      "지영"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3fbNgA",
     "spotify_artist_id": "5vO3b6n7tKXv7S9JWmeniF",
@@ -11498,7 +11528,9 @@
     ],
     "aliases": [
       "パクジニョン",
-      "jyp"
+      "jyp",
+      "박진영",
+      "朴軫永"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO14sEBG",
     "spotify_artist_id": "1TTx0YcbKUtJIZY1HEnh9B",
@@ -12115,7 +12147,9 @@
     "romaji": [
       "shinee"
     ],
-    "aliases": [],
+    "aliases": [
+      "샤이니"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1iSTEA",
     "spotify_artist_id": "2hRQKC0gqlZGPrmUKbcchR",
     "official_site": null,
@@ -12565,7 +12599,8 @@
     "aliases": [
       "snsd",
       "girls generation",
-      "ソシ"
+      "ソシ",
+      "소녀시대"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0s79KM",
     "spotify_artist_id": "0Sadg1vgvaPqGTOjxu0N6c",
@@ -13490,7 +13525,9 @@
     ],
     "aliases": [
       "SKZ",
-      "スキズ"
+      "スキズ",
+      "스트레이 키즈",
+      "스키즈"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWWqjEVD8TBr9",
     "spotify_artist_id": "2dIgFjalVxs4ThymZ67YCE",
@@ -13681,7 +13718,9 @@
     ],
     "aliases": [
       "スジュ",
-      "SJ"
+      "SJ",
+      "슈퍼주니어",
+      "슈주"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3HkPL4",
     "spotify_artist_id": "6gzXCdfYfFe5XKhPKkYqxV",
@@ -13997,7 +14036,8 @@
       "seventeen"
     ],
     "aliases": [
-      "セブチ"
+      "セブチ",
+      "세븐틴"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWXa2ShUct1Fm",
     "spotify_artist_id": "7nqOGRxlXj7N2JYbgNEjYH",
@@ -14045,7 +14085,9 @@
     ],
     "aliases": [
       "ゼベワン",
-      "zb1"
+      "zb1",
+      "제로베이스원",
+      "제베원"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4g4uFX",
     "spotify_artist_id": "7cjg7EkeZy3OI5o9Qthc6n",
@@ -15758,7 +15800,9 @@
     "romaji": [
       "tara"
     ],
-    "aliases": [],
+    "aliases": [
+      "티아라"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO12LCwK",
     "spotify_artist_id": "1R52cwGf75yTf7I3Q0Irf8",
     "official_site": null,
@@ -16399,7 +16443,8 @@
       "tws"
     ],
     "aliases": [
-      "ティーダブリューエス"
+      "ティーダブリューエス",
+      "투어스"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Kb7j6",
     "spotify_artist_id": "4GgBKgxhc649frZDHcXIEz",
@@ -16445,7 +16490,9 @@
     "romaji": [
       "2ne1"
     ],
-    "aliases": [],
+    "aliases": [
+      "투애니원"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Jta80",
     "spotify_artist_id": "1l0mKo96Jh9HVYONcRl3Yp",
     "official_site": null,
@@ -16646,7 +16693,8 @@
       "2pm"
     ],
     "aliases": [
-      "ツーピーエム"
+      "ツーピーエム",
+      "투피엠"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO37pdB1",
     "spotify_artist_id": "5iRPbkcPmqAFFwDUj6ywVS",
@@ -16768,7 +16816,8 @@
     ],
     "aliases": [
       "TXT",
-      "トゥモローバイトゥゲザー"
+      "トゥモローバイトゥゲザー",
+      "투모로우바이투게더"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX2pmk7QemwOu",
     "spotify_artist_id": "0ghlgldX5Dd6720Q3qFyQB",
@@ -16840,7 +16889,9 @@
     "romaji": [
       "twice"
     ],
-    "aliases": [],
+    "aliases": [
+      "트와이스"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWYlCv3D85m6m",
     "spotify_artist_id": "7n2Ycct7Beij7Dj7meI4X0",
     "official_site": null,
@@ -17455,7 +17506,8 @@
       "treasure"
     ],
     "aliases": [
-      "TRS"
+      "TRS",
+      "트레저"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVoVEUmIsa1Y",
     "spotify_artist_id": "3KonOYiLsU53m4yT7gNotP",
@@ -18578,7 +18630,9 @@
     "romaji": [
       "niziu"
     ],
-    "aliases": [],
+    "aliases": [
+      "니쥬"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24A3Bu",
     "spotify_artist_id": "3z8diLlUCkN1j9N9ZdnfBJ",
     "official_site": null,
@@ -18679,7 +18733,8 @@
     ],
     "aliases": [
       "ニュジ",
-      "NJZ"
+      "NJZ",
+      "뉴진스"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWVGwK1DVdGDJ",
     "spotify_artist_id": "6HvZYsbFfjnjFrWF950C9d",
@@ -18748,7 +18803,8 @@
       "nexz"
     ],
     "aliases": [
-      "ネクスト"
+      "ネクスト",
+      "넥스지"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3tfuiX",
     "spotify_artist_id": "5TaK8pOYVARAr5cdgoa8EW",
@@ -20309,7 +20365,9 @@
     "romaji": [
       "huntrx"
     ],
-    "aliases": [],
+    "aliases": [
+      "헌트릭스"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1t4O2N",
     "spotify_artist_id": "2yNNYQBChuox9A5Ka93BIn",
     "official_site": null,
@@ -20404,7 +20462,9 @@
     "aliases": [
       "ビーエヌケーよんじゅうはち",
       "バンコク48",
-      "ばんこくフォーティーエイト"
+      "ばんこくフォーティーエイト",
+      "บีเอ็นเค 48",
+      "บีเอ็นเคโฟร์ตีเอต"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0hg01P",
     "spotify_artist_id": "0A7q0U0IEdNOHWnQpMRQdD",
@@ -20712,7 +20772,8 @@
       "bigbang"
     ],
     "aliases": [
-      "ビッベン"
+      "ビッベン",
+      "빅뱅"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2MKBFK",
     "spotify_artist_id": "4Kxlr1PRlDKEB0ekOCyHgX",
@@ -20849,7 +20910,9 @@
     ],
     "aliases": [
       "防弾少年団",
-      "ぼうだんしょうねんだん"
+      "ぼうだんしょうねんだん",
+      "비티에스",
+      "방탄소년단"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX08mhnhv6g9b",
     "spotify_artist_id": "3Nrfpe0tUJi4K4DXYWgMUX",
@@ -22307,7 +22370,9 @@
       "blackpink"
     ],
     "aliases": [
-      "ブルピン"
+      "ブルピン",
+      "블랙핑크",
+      "블핑"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX8kP0ioXjxIA",
     "spotify_artist_id": "41MozSoPIsD1dJM0CLPjZF",
@@ -22655,7 +22720,10 @@
     "romaji": [
       "fromis9"
     ],
-    "aliases": [],
+    "aliases": [
+      "프로미스나인",
+      "프로미스_9"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1aLXcB",
     "spotify_artist_id": "24nUVBIlCGi4twz4nYxJum",
     "official_site": null,
@@ -22702,7 +22770,8 @@
     ],
     "aliases": [
       "ベビモン",
-      "ベモン"
+      "ベモン",
+      "베이비몬스터"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO13KEMB",
     "spotify_artist_id": "1SIocsqdEefUTE6XKGUiVS",
@@ -22982,7 +23051,9 @@
     "romaji": [
       "boa"
     ],
-    "aliases": [],
+    "aliases": [
+      "보아"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2yhCIy",
     "spotify_artist_id": "4muJrGMndyYWqZtfk8OWy4",
     "official_site": null,
@@ -23025,7 +23096,8 @@
     "ruby": "ぼーいねくすとどあ",
     "kana": "ボーイネクストドア",
     "romaji": [
-      "boynextdoor"
+      "boynextdoor",
+      "보이넥스트도어"
     ],
     "aliases": [
       "ボネクド",
@@ -23531,7 +23603,8 @@
       "hongjinyoung"
     ],
     "aliases": [
-      "洪真英"
+      "洪真英",
+      "홍진영"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3oE3xm",
     "spotify_artist_id": "5LwiBgLTllBUiqQGNiQ7jY",
@@ -24343,7 +24416,9 @@
     "romaji": [
       "mamamoo"
     ],
-    "aliases": [],
+    "aliases": [
+      "마마무"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0vnONy",
     "spotify_artist_id": "0XATRDCYuuGhk0oE7C0o5G",
     "official_site": null,
@@ -24664,7 +24739,9 @@
     "romaji": [
       "misamo"
     ],
-    "aliases": [],
+    "aliases": [
+      "미사모"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0mjKPC",
     "spotify_artist_id": "0IwZVmMMGE7nNXS7vN9SIo",
     "official_site": null,
@@ -25274,7 +25351,8 @@
     "aliases": [
       "MEOW",
       "メオブ",
-      "メオヴ"
+      "メオヴ",
+      "미야오"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO00vFm1",
     "spotify_artist_id": "08hHTBHlv0WRXWlyrsb6Kv",
@@ -26186,7 +26264,8 @@
       "momoland"
     ],
     "aliases": [
-      "モモレン"
+      "モモレン",
+      "모모랜드"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ssxNn",
     "spotify_artist_id": "5RR0MLwcjc87wjSw2JYdwx",
@@ -27914,55 +27993,6 @@
     "added_date": "2026-11-28",
     "updated_date": "2026-11-28",
     "color": "#f036a5"
-  },
-  {
-    "id": "artist-192",
-    "name": "らテスト",
-    "ruby": "らテスト",
-    "aliases": [],
-    "url": "",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "らテストの代表曲をまとめた公式のプレイリスト「This Is らテスト」",
-    "tags": [],
-    "status": "published",
-    "added_date": "2026-10-18",
-    "updated_date": "2026-10-18",
-    "color": ""
-  },
-  {
-    "id": "artist-195",
-    "name": "L'Arc～en～Ciel",
-    "ruby": "らるくあんしぇる",
-    "kana": "ラルクアンシェル",
-    "romaji": [
-      "larcenciel"
-    ],
-    "aliases": [],
-    "url": "",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "L'Arc～en～Cielの代表曲をまとめた公式のプレイリスト「This Is L'Arc～en～Ciel」",
-    "tags": [],
-    "status": "published",
-    "added_date": "2026-10-18",
-    "updated_date": "2026-10-18",
-    "color": ""
-  },
-  {
-    "id": "artist-193",
-    "name": "りテスト",
-    "ruby": "りテスト",
-    "aliases": [],
-    "url": "",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "りテストの代表曲をまとめた公式のプレイリスト「This Is りテスト」",
-    "tags": [],
-    "status": "published",
-    "added_date": "2026-10-18",
-    "updated_date": "2026-10-18",
-    "color": ""
   },
   {
     "id": "artist-198",
