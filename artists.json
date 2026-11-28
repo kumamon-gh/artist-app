@@ -151,7 +151,9 @@
     "ruby": "あいこん",
     "kana": "アイコン",
     "romaji": "ikon",
-    "aliases": [],
+    "aliases": [
+      "아이콘"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3cdPy0",
     "spotify_artist_id": null,
     "official_site": null,
@@ -191,7 +193,9 @@
     "ruby": "あいずわん",
     "kana": "アイズワン",
     "romaji": "iz*one",
-    "aliases": [],
+    "aliases": [
+      "아이즈원"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3cjKuF",
     "spotify_artist_id": null,
     "official_site": null,
@@ -217,7 +221,8 @@
       "gidle",
       "(G)I-DLE",
       "アイドル",
-      "ジーアイドル"
+      "ジーアイドル",
+      "아이들"
     ],
     "url": "",
     "spotify_artist_id": null,
@@ -366,7 +371,9 @@
     "ruby": "あいゆー",
     "kana": "アイユー",
     "romaji": "iu",
-    "aliases": [],
+    "aliases": [
+      "아이유"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX0y9CwEpdGpz",
     "spotify_artist_id": null,
     "official_site": null,
@@ -447,7 +454,8 @@
     "kana": "アイリット",
     "romaji": "illit",
     "aliases": [
-      "イリット"
+      "イリット",
+      "아일릿"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1NatAS",
     "spotify_artist_id": null,
