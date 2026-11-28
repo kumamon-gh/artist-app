@@ -1,5 +1,117 @@
 [
   {
+    "name": "RADWIMPS",
+    "ruby": "らっどうぃんぷす",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0V8mKQ",
+    "spotify_artist_id": "1EowJ1WwkMzkCkRomFhui7",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "Rabbit",
+    "ruby": "らびっと",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Oo3oA",
+    "spotify_artist_id": "6siqJkbnlzO9i1Sk3T9VeR",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Love",
+    "ruby": "らぶ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Cp3fw",
+    "spotify_artist_id": "68nUVt2AaSPJD0T2sj20Ab",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "LOVE PSYCHEDELICO",
+    "ruby": "らぶさいけでりこ",
+    "aliases": [
+      "デリコ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3uqt8L",
+    "spotify_artist_id": "5V7OCRPNS7vBRLRkrMVNqp",
+    "tags": [
+      "男女混成グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "L'Arc～en～Ciel",
+    "ruby": "らるくあんしえる",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3JkjyO",
+    "spotify_artist_id": "6jTjjAjvYvMYfaqi837p5x",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Lia",
+    "ruby": "りあ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17xuy4",
+    "spotify_artist_id": "1Z0sSjjlCFNG4WvU0DUG8t",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "Liella!",
+    "ruby": "りえら",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1FRR5K",
+    "spotify_artist_id": "2U3Vgx19saFDI9ZH4KzEIn",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "リーガルリリー",
+    "ruby": "りーがるりりー",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4bOMM1",
+    "spotify_artist_id": "75eQ7NabzgaaUYcrqSY0FK",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "LiSA",
+    "ruby": "りさ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO02lvXv",
+    "spotify_artist_id": "0blbVefuxOGltDBa00dspv",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Lisa Halim",
+    "ruby": "りさはりむ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2XspJC",
+    "spotify_artist_id": "52kXMSVvJpQ9RWABFBt9H9",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
