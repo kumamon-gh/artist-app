@@ -1,117 +1,5 @@
 [
   {
-    "name": "RADWIMPS",
-    "ruby": "らっどうぃんぷす",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0V8mKQ",
-    "spotify_artist_id": "1EowJ1WwkMzkCkRomFhui7",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "Rabbit",
-    "ruby": "らびっと",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Oo3oA",
-    "spotify_artist_id": "6siqJkbnlzO9i1Sk3T9VeR",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Love",
-    "ruby": "らぶ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Cp3fw",
-    "spotify_artist_id": "68nUVt2AaSPJD0T2sj20Ab",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "LOVE PSYCHEDELICO",
-    "ruby": "らぶさいけでりこ",
-    "aliases": [
-      "デリコ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3uqt8L",
-    "spotify_artist_id": "5V7OCRPNS7vBRLRkrMVNqp",
-    "tags": [
-      "男女混成グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "L'Arc～en～Ciel",
-    "ruby": "らるくあんしえる",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3JkjyO",
-    "spotify_artist_id": "6jTjjAjvYvMYfaqi837p5x",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Lia",
-    "ruby": "りあ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17xuy4",
-    "spotify_artist_id": "1Z0sSjjlCFNG4WvU0DUG8t",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "Liella!",
-    "ruby": "りえら",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1FRR5K",
-    "spotify_artist_id": "2U3Vgx19saFDI9ZH4KzEIn",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "リーガルリリー",
-    "ruby": "りーがるりりー",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4bOMM1",
-    "spotify_artist_id": "75eQ7NabzgaaUYcrqSY0FK",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "LiSA",
-    "ruby": "りさ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO02lvXv",
-    "spotify_artist_id": "0blbVefuxOGltDBa00dspv",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Lisa Halim",
-    "ruby": "りさはりむ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2XspJC",
-    "spotify_artist_id": "52kXMSVvJpQ9RWABFBt9H9",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -28339,6 +28227,228 @@
       "男性グループ",
       "J-POP",
       "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1240",
+    "name": "RADWIMPS",
+    "ruby": "らっどうぃんぷす",
+    "kana": "ラッドウィンプス",
+    "romaji": [
+      "radwimps"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0V8mKQ",
+    "spotify_artist_id": "1EowJ1WwkMzkCkRomFhui7",
+    "official_site": null,
+    "description": "RADWIMPSの代表曲をまとめた公式のプレイリスト「This Is RADWIMPS」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1241",
+    "name": "Rabbit",
+    "ruby": "らびっと",
+    "kana": "ラビット",
+    "romaji": [
+      "rabbit"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Oo3oA",
+    "spotify_artist_id": "6siqJkbnlzO9i1Sk3T9VeR",
+    "official_site": null,
+    "description": "Rabbitの代表曲をまとめた公式のプレイリスト「This Is Rabbit」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1242",
+    "name": "Love",
+    "ruby": "らぶ",
+    "kana": "ラブ",
+    "romaji": [
+      "love"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Cp3fw",
+    "spotify_artist_id": "68nUVt2AaSPJD0T2sj20Ab",
+    "official_site": null,
+    "description": "Loveの代表曲をまとめた公式のプレイリスト「This Is Love」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1243",
+    "name": "LOVE PSYCHEDELICO",
+    "ruby": "らぶさいけでりこ",
+    "kana": "ラブサイケデリコ",
+    "romaji": [
+      "lovepsychedelico"
+    ],
+    "aliases": [
+      "デリコ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3uqt8L",
+    "spotify_artist_id": "5V7OCRPNS7vBRLRkrMVNqp",
+    "official_site": null,
+    "description": "LOVE PSYCHEDELICOの代表曲をまとめた公式のプレイリスト「This Is LOVE PSYCHEDELICO」",
+    "tags": [
+      "男女混成グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1244",
+    "name": "L'Arc～en～Ciel",
+    "ruby": "らるくあんしえる",
+    "kana": "ラルクアンシエル",
+    "romaji": [
+      "larcenciel"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3JkjyO",
+    "spotify_artist_id": "6jTjjAjvYvMYfaqi837p5x",
+    "official_site": null,
+    "description": "L'Arc～en～Cielの代表曲をまとめた公式のプレイリスト「This Is L'Arc～en～Ciel」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1245",
+    "name": "Lia",
+    "ruby": "りあ",
+    "kana": "リア",
+    "romaji": [
+      "lia"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17xuy4",
+    "spotify_artist_id": "1Z0sSjjlCFNG4WvU0DUG8t",
+    "official_site": null,
+    "description": "Liaの代表曲をまとめた公式のプレイリスト「This Is Lia」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1246",
+    "name": "Liella!",
+    "ruby": "りえら",
+    "kana": "リエラ",
+    "romaji": [
+      "liella"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1FRR5K",
+    "spotify_artist_id": "2U3Vgx19saFDI9ZH4KzEIn",
+    "official_site": null,
+    "description": "Liella!の代表曲をまとめた公式のプレイリスト「This Is Liella!」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1247",
+    "name": "リーガルリリー",
+    "ruby": "りーがるりりー",
+    "kana": "リーガルリリー",
+    "romaji": [
+      "riigaruririi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4bOMM1",
+    "spotify_artist_id": "75eQ7NabzgaaUYcrqSY0FK",
+    "official_site": null,
+    "description": "リーガルリリーの代表曲をまとめた公式のプレイリスト「This Is リーガルリリー」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1248",
+    "name": "LiSA",
+    "ruby": "りさ",
+    "kana": "リサ",
+    "romaji": [
+      "lisa"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO02lvXv",
+    "spotify_artist_id": "0blbVefuxOGltDBa00dspv",
+    "official_site": null,
+    "description": "LiSAの代表曲をまとめた公式のプレイリスト「This Is LiSA」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1249",
+    "name": "Lisa Halim",
+    "ruby": "りさはりむ",
+    "kana": "リサハリム",
+    "romaji": [
+      "lisahalim"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2XspJC",
+    "spotify_artist_id": "52kXMSVvJpQ9RWABFBt9H9",
+    "official_site": null,
+    "description": "Lisa Halimの代表曲をまとめた公式のプレイリスト「This Is Lisa Halim」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
     ],
     "status": "published",
     "added_date": "2026-11-29",
