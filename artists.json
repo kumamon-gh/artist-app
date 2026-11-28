@@ -1,5 +1,131 @@
 [
   {
+    "name": "RIIZE",
+    "ruby": "らいず",
+    "aliases": [
+"라이즈"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1k3uz9",
+    "spotify_artist_id": "2jOm3cYujQx6o1dxuiuqaX",
+    "tags": [
+      "男性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "livetune",
+    "ruby": "らいぶちゅーん",
+    "aliases": [
+      "ライブチューン"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3FAdjz",
+    "spotify_artist_id": "6dFG0zTOaowuOignddONDP",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "LOVEBITES",
+    "ruby": "らゔばいつ",
+    "aliases": [
+      "ラブバイツ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2KDIop",
+    "spotify_artist_id": "4H1S8RTYv4vN3SiM5uSZSa",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "RAG FAIR",
+    "ruby": "らぐふぇあ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO07epEW",
+    "spotify_artist_id": "0jsh4KBegcOeEnAcU1Gbsk",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "La'cryma Christi",
+    "ruby": "らくりまくりすてぃー",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Eu3PK",
+    "spotify_artist_id": "2RLmeCGPIzfmOu8DKesvPC",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ラストアイドル",
+    "ruby": "らすとあいどる",
+    "aliases": [
+      "ラスアイ",
+"LI"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2NRTZY",
+    "spotify_artist_id": "4MoN2GVxad69TdfvFf0pZ6",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "RAZZ MA TAZZ",
+    "ruby": "らずまたず",
+    "aliases": [
+      "ラヅマタズ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3cuSA4",
+    "spotify_artist_id": "5rkiJ5rY6tP8jBllTfRKJ4",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Lucky2",
+    "ruby": "らっきーらっきー",
+    "aliases": [
+      "ラッキー2",
+      "Lucky²"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0hQ1r4",
+    "spotify_artist_id": "0B5kaHUycbqz2s2UA9Dlan",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ラッツ & スター",
+    "ruby": "らっつあんどすたー",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nDC6Y",
+    "spotify_artist_id": "7oT2BTGNyrXyoE3CLlepMk",
+    "tags": [
+      "男性グループ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+  {
+    "name": "松下洸平",
+    "ruby": "まつしたこうへい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4eZWQc",
+    "spotify_artist_id": "7awpVoD0w1oBBCDeGckNd1",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
