@@ -1,5 +1,128 @@
 [
   {
+    "name": "WISE",
+    "ruby": "わいず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2HWwEM",
+    "spotify_artist_id": "4Cy9pQmJi70JdCI0Pa8v7v",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "和楽器バンド",
+    "ruby": "わがっきばんど",
+    "aliases": [
+      "WGB"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2etxc6",
+    "spotify_artist_id": "3PzqP5IkpLhlSdZLh7jwPn",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "わーすた",
+    "ruby": "わーすた",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3yMhCT",
+    "spotify_artist_id": "62lVEFzoouKmA6vwwLrdZf",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "和田アキ子",
+    "ruby": "わだあきこ",
+    "aliases": [
+      "アッコ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3u0FS5",
+    "spotify_artist_id": "5UqBtyWeZ51GzS7pL9o5u5",
+    "tags": [
+      "女性ソロ",
+      "歌謡曲",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "渡辺徹",
+    "ruby": "わたなべとおる",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3hNL4A",
+    "spotify_artist_id": "5A99MXuITSuA6itu9JEY9H",
+    "tags": [
+      "男性ソロ",
+      "J-POP",
+"歌謡曲"
+    ]
+  },
+{
+    "name": "渡辺真知子",
+    "ruby": "わたなべまちこ",
+    "aliases": [
+      "渡邊真知子"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Xu7rA",
+    "spotify_artist_id": "3nkQoxtOno0tf1V5nRDL6S",
+    "tags": [
+      "女性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "渡辺満里奈",
+    "ruby": "わたなべまりな",
+    "aliases": [
+      "渡邊満里奈"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4i5xkZ",
+    "spotify_artist_id": "7fECFlpIoo88jHc85cD642",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "渡辺美里",
+    "ruby": "わたなべみさと",
+    "aliases": [
+      "渡邊美里"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24qKoP",
+    "spotify_artist_id": "3ySOHOGVeGm9qQuEmWDa1k",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "和田弘とマヒナスターズ",
+    "ruby": "わだひろしとまひなすたーず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Yk0WR",
+    "spotify_artist_id": "6IO6NfS6mdEBVOTTkfpBID",
+    "tags": [
+      "男性グループ",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "渡哲也",
+    "ruby": "わたりてつや",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1EI5ko",
+    "spotify_artist_id": "2S8Mrjg5ZmHxQiZR4C0kXw",
+    "tags": [
+      "男性ソロ",
+      "歌謡曲"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
