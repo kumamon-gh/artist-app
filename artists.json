@@ -1,5 +1,126 @@
 [
   {
+    "name": "Lefty Hand Cream",
+    "ruby": "れふてぃーはんどくりーむ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BxKpk",
+    "spotify_artist_id": "2MSatVNRZPT3184W9Hf2DD",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "REBECCA",
+    "ruby": "れべっか",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ws4hJ",
+    "spotify_artist_id": "1GAdsh4MkpcBMk9BxJmGZ1",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "レミオロメン",
+    "ruby": "れみおろめん",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Vc9Mo",
+    "spotify_artist_id": "4Yz1LjHwgQ5DFWJrZL8bC8",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Reol",
+    "ruby": "れをる",
+    "aliases": [
+      "レオル"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4p9VT2",
+    "spotify_artist_id": "7rpKUJ0AnklJ8q9nIPVSpZ",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ロクデナシ",
+    "ruby": "ろくでなし",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2x24lt",
+    "spotify_artist_id": "4kpQdAU7yPjqtiJsFcBTBb",
+    "tags": [
+      "その他",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ロス",
+    "ruby": "ろす",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17Yaii",
+    "spotify_artist_id": "1ZJ9RKrUKQB5wEl5Liv4kL",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ROSÉ",
+    "ruby": "ろぜ",
+    "aliases": [
+      "ROSE",
+      "ロジ",
+"로제"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Sq3v3",
+    "spotify_artist_id": "3eVa5w3URK5duf6eyVDbu9",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "Roselia",
+    "ruby": "ろぜりあ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0DEF0J",
+    "spotify_artist_id": "1bljHdc9g7V7ZLkYuf4yfy",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Rockon Social Club",
+    "ruby": "ろっくおんそーしゃるくらぶ",
+    "aliases": [
+      "RSC"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO31xoJm",
+    "spotify_artist_id": "597cgbM5AF6IgCGKlZLEru",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ロードオブメジャー",
+    "ruby": "ろーどおぶめじゃー",
+    "aliases": [
+      "ROM"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO39iwQR",
+    "spotify_artist_id": "5m0p1hLwjTBVYdgUyQaNaQ",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
