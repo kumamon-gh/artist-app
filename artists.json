@@ -1,5 +1,124 @@
 [
   {
+    "name": "Lil'B",
+    "ruby": "りるびー",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4aZDG1",
+    "spotify_artist_id": "73RYTxKqVXkXo52SYyFJAC",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "LIL LEAGUE",
+    "ruby": "りるりーぐ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3TFyE2",
+    "spotify_artist_id": "6B51WqiWwRf7LytXwWhmHJ",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "LinQ",
+    "ruby": "りんく",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYXArv",
+    "spotify_artist_id": "05I84aat6qTGKBQM9P4Ynz",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Linked Horizon",
+    "ruby": "りんくとほらいずん",
+    "aliases": [
+      "リンホラ",
+"LH"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1SlEIw",
+    "spotify_artist_id": "3eNYrVLcWfjJ9JdH9kiPJO",
+    "tags": [
+      "その他",
+      "J-POP"
+    ]
+  },
+{
+    "name": "りんご娘",
+    "ruby": "りんごむすめ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ZOJ4T",
+    "spotify_artist_id": "3rdCD9nNiQwBBkG2fbSSbk",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "LINDBERG",
+    "ruby": "りんどばーぐ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0GaQac",
+    "spotify_artist_id": "1fwyrDSLYLNCWHRv3Siyd7",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Rin音",
+    "ruby": "りんね",
+    "aliases": [
+      "りんおん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1p6YjS",
+    "spotify_artist_id": "2sd5k8N8cAOm6Q8OCcePw4",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "林育羣",
+    "ruby": "りんゆーちゅん",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2MrDiy",
+    "spotify_artist_id": "4K24WvXVDP4dBKUAScjgxB",
+    "tags": [
+      "男性ソロ",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "RUI",
+    "ruby": "るい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2JDiib",
+    "spotify_artist_id": "4Fmeka2kuffpC2I056XX0C",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Le Couple",
+    "ruby": "るくぷる",
+    "aliases": [
+      "La Couple",
+      "レカップル",
+"レクプル"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2YTcn8",
+    "spotify_artist_id": "54HXRvw08KwpS0wxMu81cQ",
+    "tags": [
+      "男女混成グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
