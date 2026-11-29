@@ -1,127 +1,5 @@
 [
   {
-    "name": "RIP SLYME",
-    "ruby": "りっぷすらいむ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38fsj1",
-    "spotify_artist_id": "5kgH3qVSSDPPmKnQfrkblH",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "Little Glee Monster",
-    "ruby": "りとるぐりーもんすたー",
-    "aliases": [
-      "リトグリ"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BD646",
-    "spotify_artist_id": "2N19kPGlqKY8GiyE4DkAtp",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Rihwa",
-    "ruby": "りふぁ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4gXdpm",
-    "spotify_artist_id": "7dMeBrs51OCqQJ0wKURVto",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "理芽",
-    "ruby": "りめ",
-    "aliases": [
-      "RIM"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0NtKlc",
-    "spotify_artist_id": "1rFELoNfdLOYWPwtrBN6zS",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "龍宮城",
-    "ruby": "りゅうぐうじょう",
-    "aliases": [
-      "龍宮しろ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0fREFN",
-    "spotify_artist_id": "0xOawbTJb7VLKsaJGjpeCK",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "今市隆二",
-    "ruby": "いまいちりゅうじ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO499NqE",
-    "spotify_artist_id": "70OLJdY31J0j1JgNcLsvSc",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "リュ・シウォン",
-    "ruby": "りゅしうぉん",
-    "aliases": [
-      "RSW",
-      "류시원"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0PKgkH",
-    "spotify_artist_id": "1vrnqibKEkb7PhOTxDvB5t",
-    "tags": [
-      "男性ソロ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-  {
-    "name": "緑黄色社会",
-    "ruby": "りょくおうしょくしゃかい",
-    "aliases": [
-      "リョクシャカ"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RG70A",
-    "spotify_artist_id": "4SJ7qRgJYNXB9Yttzs4aSa",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "呂布カルマ",
-    "ruby": "りょふかるま",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2VqKnU",
-    "spotify_artist_id": "4YXWn3AKqmiHMai9dZWuWK",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "りりあ。",
-    "ruby": "りりあ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XYm3z",
-    "spotify_artist_id": "1J6OD7vLbjEuFVgVRlusmS",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -3481,6 +3359,29 @@
     "added_date": "2026-04-27",
     "updated_date": "2026-04-27",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1255",
+    "name": "今市隆二",
+    "ruby": "いまいちりゅうじ",
+    "kana": "イマイチリュウジ",
+    "romaji": [
+      "imaichiryuuji",
+      "imaitiryuuzi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO499NqE",
+    "spotify_artist_id": "70OLJdY31J0j1JgNcLsvSc",
+    "official_site": null,
+    "description": "今市隆二の代表曲をまとめた公式のプレイリスト「This Is 今市隆二」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
   },
   {
     "id": "artist-162",
@@ -28576,6 +28477,220 @@
     "added_date": "2026-11-29",
     "updated_date": "2026-11-29",
     "color": "#ffc863"
+  },
+  {
+    "id": "artist-1250",
+    "name": "RIP SLYME",
+    "ruby": "りっぷすらいむ",
+    "kana": "リップスライム",
+    "romaji": [
+      "ripslyme"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38fsj1",
+    "spotify_artist_id": "5kgH3qVSSDPPmKnQfrkblH",
+    "official_site": null,
+    "description": "RIP SLYMEの代表曲をまとめた公式のプレイリスト「This Is RIP SLYME」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1251",
+    "name": "Little Glee Monster",
+    "ruby": "りとるぐりーもんすたー",
+    "kana": "リトルグリーモンスター",
+    "romaji": [
+      "littlegleemonster"
+    ],
+    "aliases": [
+      "リトグリ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BD646",
+    "spotify_artist_id": "2N19kPGlqKY8GiyE4DkAtp",
+    "official_site": null,
+    "description": "Little Glee Monsterの代表曲をまとめた公式のプレイリスト「This Is Little Glee Monster」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1252",
+    "name": "Rihwa",
+    "ruby": "りふぁ",
+    "kana": "リファ",
+    "romaji": [
+      "rihwa"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4gXdpm",
+    "spotify_artist_id": "7dMeBrs51OCqQJ0wKURVto",
+    "official_site": null,
+    "description": "Rihwaの代表曲をまとめた公式のプレイリスト「This Is Rihwa」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1253",
+    "name": "理芽",
+    "ruby": "りめ",
+    "kana": "リメ",
+    "romaji": [
+      "rime"
+    ],
+    "aliases": [
+      "RIM"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0NtKlc",
+    "spotify_artist_id": "1rFELoNfdLOYWPwtrBN6zS",
+    "official_site": null,
+    "description": "理芽の代表曲をまとめた公式のプレイリスト「This Is 理芽」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1254",
+    "name": "龍宮城",
+    "ruby": "りゅうぐうじょう",
+    "kana": "リュウグウジョウ",
+    "romaji": [
+      "ryuuguujou",
+      "ryuuguuzyou"
+    ],
+    "aliases": [
+      "龍宮しろ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0fREFN",
+    "spotify_artist_id": "0xOawbTJb7VLKsaJGjpeCK",
+    "official_site": null,
+    "description": "龍宮城の代表曲をまとめた公式のプレイリスト「This Is 龍宮城」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1256",
+    "name": "リュ・シウォン",
+    "ruby": "りゅしうぉん",
+    "kana": "リュシウォン",
+    "romaji": [
+      "ryushiwon",
+      "ryusiwon"
+    ],
+    "aliases": [
+      "RSW",
+      "류시원"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0PKgkH",
+    "spotify_artist_id": "1vrnqibKEkb7PhOTxDvB5t",
+    "official_site": null,
+    "description": "リュ・シウォンの代表曲をまとめた公式のプレイリスト「This Is リュ・シウォン」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1257",
+    "name": "緑黄色社会",
+    "ruby": "りょくおうしょくしゃかい",
+    "kana": "リョクオウショクシャカイ",
+    "romaji": [
+      "ryokuoushokushakai",
+      "ryokuousyokusyakai"
+    ],
+    "aliases": [
+      "リョクシャカ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RG70A",
+    "spotify_artist_id": "4SJ7qRgJYNXB9Yttzs4aSa",
+    "official_site": null,
+    "description": "緑黄色社会の代表曲をまとめた公式のプレイリスト「This Is 緑黄色社会」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1258",
+    "name": "呂布カルマ",
+    "ruby": "りょふかるま",
+    "kana": "リョフカルマ",
+    "romaji": [
+      "ryofukaruma",
+      "ryohukaruma"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2VqKnU",
+    "spotify_artist_id": "4YXWn3AKqmiHMai9dZWuWK",
+    "official_site": null,
+    "description": "呂布カルマの代表曲をまとめた公式のプレイリスト「This Is 呂布カルマ」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1259",
+    "name": "りりあ。",
+    "ruby": "りりあ",
+    "kana": "リリア",
+    "romaji": [
+      "riria"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XYm3z",
+    "spotify_artist_id": "1J6OD7vLbjEuFVgVRlusmS",
+    "official_site": null,
+    "description": "りりあ。の代表曲をまとめた公式のプレイリスト「This Is りりあ。」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
   },
   {
     "id": "artist-198",
