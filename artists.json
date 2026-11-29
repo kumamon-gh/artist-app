@@ -1,128 +1,5 @@
 [
   {
-    "name": "WISE",
-    "ruby": "わいず",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2HWwEM",
-    "spotify_artist_id": "4Cy9pQmJi70JdCI0Pa8v7v",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "和楽器バンド",
-    "ruby": "わがっきばんど",
-    "aliases": [
-      "WGB"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2etxc6",
-    "spotify_artist_id": "3PzqP5IkpLhlSdZLh7jwPn",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "わーすた",
-    "ruby": "わーすた",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3yMhCT",
-    "spotify_artist_id": "62lVEFzoouKmA6vwwLrdZf",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "和田アキ子",
-    "ruby": "わだあきこ",
-    "aliases": [
-      "アッコ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3u0FS5",
-    "spotify_artist_id": "5UqBtyWeZ51GzS7pL9o5u5",
-    "tags": [
-      "女性ソロ",
-      "歌謡曲",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "渡辺徹",
-    "ruby": "わたなべとおる",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3hNL4A",
-    "spotify_artist_id": "5A99MXuITSuA6itu9JEY9H",
-    "tags": [
-      "男性ソロ",
-      "J-POP",
-"歌謡曲"
-    ]
-  },
-{
-    "name": "渡辺真知子",
-    "ruby": "わたなべまちこ",
-    "aliases": [
-      "渡邊真知子"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Xu7rA",
-    "spotify_artist_id": "3nkQoxtOno0tf1V5nRDL6S",
-    "tags": [
-      "女性ソロ",
-      "J-POP",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "渡辺満里奈",
-    "ruby": "わたなべまりな",
-    "aliases": [
-      "渡邊満里奈"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4i5xkZ",
-    "spotify_artist_id": "7fECFlpIoo88jHc85cD642",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "渡辺美里",
-    "ruby": "わたなべみさと",
-    "aliases": [
-      "渡邊美里"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24qKoP",
-    "spotify_artist_id": "3ySOHOGVeGm9qQuEmWDa1k",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "和田弘とマヒナスターズ",
-    "ruby": "わだひろしとまひなすたーず",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Yk0WR",
-    "spotify_artist_id": "6IO6NfS6mdEBVOTTkfpBID",
-    "tags": [
-      "男性グループ",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "渡哲也",
-    "ruby": "わたりてつや",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1EI5ko",
-    "spotify_artist_id": "2S8Mrjg5ZmHxQiZR4C0kXw",
-    "tags": [
-      "男性ソロ",
-      "歌謡曲"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -29517,6 +29394,52 @@
     "color": "#f37e01"
   },
   {
+    "id": "artist-1290",
+    "name": "WISE",
+    "ruby": "わいず",
+    "kana": "ワイズ",
+    "romaji": [
+      "wise"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2HWwEM",
+    "spotify_artist_id": "4Cy9pQmJi70JdCI0Pa8v7v",
+    "official_site": null,
+    "description": "WISEの代表曲をまとめた公式のプレイリスト「This Is WISE」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1291",
+    "name": "和楽器バンド",
+    "ruby": "わがっきばんど",
+    "kana": "ワガッキバンド",
+    "romaji": [
+      "wagakkibando"
+    ],
+    "aliases": [
+      "WGB"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2etxc6",
+    "spotify_artist_id": "3PzqP5IkpLhlSdZLh7jwPn",
+    "official_site": null,
+    "description": "和楽器バンドの代表曲をまとめた公式のプレイリスト「This Is 和楽器バンド」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
     "id": "artist-1272",
     "name": "鷲尾伶菜",
     "ruby": "わしおれいな",
@@ -29538,5 +29461,195 @@
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
     "color": "#ff7163"
+  },
+  {
+    "id": "artist-1292",
+    "name": "わーすた",
+    "ruby": "わーすた",
+    "kana": "ワースタ",
+    "romaji": [
+      "waasuta"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3yMhCT",
+    "spotify_artist_id": "62lVEFzoouKmA6vwwLrdZf",
+    "official_site": null,
+    "description": "わーすたの代表曲をまとめた公式のプレイリスト「This Is わーすた」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1293",
+    "name": "和田アキ子",
+    "ruby": "わだあきこ",
+    "kana": "ワダアキコ",
+    "romaji": [
+      "wadaakiko"
+    ],
+    "aliases": [
+      "アッコ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3u0FS5",
+    "spotify_artist_id": "5UqBtyWeZ51GzS7pL9o5u5",
+    "official_site": null,
+    "description": "和田アキ子の代表曲をまとめた公式のプレイリスト「This Is 和田アキ子」",
+    "tags": [
+      "女性ソロ",
+      "歌謡曲",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1294",
+    "name": "渡辺徹",
+    "ruby": "わたなべとおる",
+    "kana": "ワタナベトオル",
+    "romaji": [
+      "watanabetooru"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3hNL4A",
+    "spotify_artist_id": "5A99MXuITSuA6itu9JEY9H",
+    "official_site": null,
+    "description": "渡辺徹の代表曲をまとめた公式のプレイリスト「This Is 渡辺徹」",
+    "tags": [
+      "男性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1295",
+    "name": "渡辺真知子",
+    "ruby": "わたなべまちこ",
+    "kana": "ワタナベマチコ",
+    "romaji": [
+      "watanabemachiko",
+      "watanabematiko"
+    ],
+    "aliases": [
+      "渡邊真知子"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Xu7rA",
+    "spotify_artist_id": "3nkQoxtOno0tf1V5nRDL6S",
+    "official_site": null,
+    "description": "渡辺真知子の代表曲をまとめた公式のプレイリスト「This Is 渡辺真知子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1296",
+    "name": "渡辺満里奈",
+    "ruby": "わたなべまりな",
+    "kana": "ワタナベマリナ",
+    "romaji": [
+      "watanabemarina"
+    ],
+    "aliases": [
+      "渡邊満里奈"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4i5xkZ",
+    "spotify_artist_id": "7fECFlpIoo88jHc85cD642",
+    "official_site": null,
+    "description": "渡辺満里奈の代表曲をまとめた公式のプレイリスト「This Is 渡辺満里奈」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1297",
+    "name": "渡辺美里",
+    "ruby": "わたなべみさと",
+    "kana": "ワタナベミサト",
+    "romaji": [
+      "watanabemisato"
+    ],
+    "aliases": [
+      "渡邊美里"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24qKoP",
+    "spotify_artist_id": "3ySOHOGVeGm9qQuEmWDa1k",
+    "official_site": null,
+    "description": "渡辺美里の代表曲をまとめた公式のプレイリスト「This Is 渡辺美里」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1298",
+    "name": "和田弘とマヒナスターズ",
+    "ruby": "わだひろしとまひなすたーず",
+    "kana": "ワダヒロシトマヒナスターズ",
+    "romaji": [
+      "wadahiroshitomahinasutaazu",
+      "wadahirositomahinasutaazu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Yk0WR",
+    "spotify_artist_id": "6IO6NfS6mdEBVOTTkfpBID",
+    "official_site": null,
+    "description": "和田弘とマヒナスターズの代表曲をまとめた公式のプレイリスト「This Is 和田弘とマヒナスターズ」",
+    "tags": [
+      "男性グループ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1299",
+    "name": "渡哲也",
+    "ruby": "わたりてつや",
+    "kana": "ワタリテツヤ",
+    "romaji": [
+      "wataritetsuya",
+      "wataritetuya"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1EI5ko",
+    "spotify_artist_id": "2S8Mrjg5ZmHxQiZR4C0kXw",
+    "official_site": null,
+    "description": "渡哲也の代表曲をまとめた公式のプレイリスト「This Is 渡哲也」",
+    "tags": [
+      "男性ソロ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
   }
 ]
