@@ -1,5 +1,127 @@
 [
   {
+    "name": "RIP SLYME",
+    "ruby": "りっぷすらいむ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38fsj1",
+    "spotify_artist_id": "5kgH3qVSSDPPmKnQfrkblH",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "Little Glee Monster",
+    "ruby": "りとるぐりーもんすたー",
+    "aliases": [
+      "リトグリ"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BD646",
+    "spotify_artist_id": "2N19kPGlqKY8GiyE4DkAtp",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Rihwa",
+    "ruby": "りふぁ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4gXdpm",
+    "spotify_artist_id": "7dMeBrs51OCqQJ0wKURVto",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "理芽",
+    "ruby": "りめ",
+    "aliases": [
+      "RIM"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0NtKlc",
+    "spotify_artist_id": "1rFELoNfdLOYWPwtrBN6zS",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "龍宮城",
+    "ruby": "りゅうぐうじょう",
+    "aliases": [
+      "龍宮しろ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0fREFN",
+    "spotify_artist_id": "0xOawbTJb7VLKsaJGjpeCK",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "今市隆二",
+    "ruby": "いまいちりゅうじ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO499NqE",
+    "spotify_artist_id": "70OLJdY31J0j1JgNcLsvSc",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "リュ・シウォン",
+    "ruby": "りゅしうぉん",
+    "aliases": [
+      "RSW",
+      "류시원"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0PKgkH",
+    "spotify_artist_id": "1vrnqibKEkb7PhOTxDvB5t",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+  {
+    "name": "緑黄色社会",
+    "ruby": "りょくおうしょくしゃかい",
+    "aliases": [
+      "リョクシャカ"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RG70A",
+    "spotify_artist_id": "4SJ7qRgJYNXB9Yttzs4aSa",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "呂布カルマ",
+    "ruby": "りょふかるま",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2VqKnU",
+    "spotify_artist_id": "4YXWn3AKqmiHMai9dZWuWK",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "りりあ。",
+    "ruby": "りりあ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XYm3z",
+    "spotify_artist_id": "1J6OD7vLbjEuFVgVRlusmS",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
