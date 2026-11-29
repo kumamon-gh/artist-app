@@ -29413,7 +29413,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f47e00"
   },
   {
     "id": "artist-1291",
@@ -29437,7 +29437,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-1272",
@@ -29482,7 +29482,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1293",
@@ -29507,7 +29507,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f37e01"
   },
   {
     "id": "artist-1294",
@@ -29530,7 +29530,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-1295",
@@ -29556,7 +29556,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-1296",
@@ -29580,7 +29580,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1297",
@@ -29604,7 +29604,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1298",
@@ -29627,7 +29627,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1299",
@@ -29650,7 +29650,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1300",
@@ -29670,6 +29670,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO35Myxg"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO35Myxg": "#fe7163"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO35Myxg": "渡り廊下走り隊7"
     },
@@ -29683,7 +29686,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-1301",
@@ -29705,7 +29708,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1302",
@@ -29727,7 +29730,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-1303",
@@ -29749,7 +29752,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f47e00"
   },
   {
     "id": "artist-1304",
@@ -29771,7 +29774,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#fec863"
   },
   {
     "id": "artist-1305",
@@ -29793,7 +29796,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1306",
@@ -29815,7 +29818,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1307",
@@ -29842,7 +29845,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-1308",
@@ -29866,6 +29869,6 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f79bd2"
   }
 ]
