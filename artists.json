@@ -1,115 +1,5 @@
 [
   {
-    "name": "渡り廊下走り隊",
-    "ruby": "わたりろうかはしりたい",
-    "aliases": [
-      "渡り廊下走り隊7",
-      "ワロタ",
-"WR"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2culO4",
-    "spotify_artist_id": "3MgZdA8OJAMKoKrlxdw0wc",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "WurtS",
-    "ruby": "わーつ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3M5T6Y",
-    "spotify_artist_id": "6oued35Hkg7GIEXqVfBrQK",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "wacci",
-    "ruby": "わっち",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kthbW",
-    "spotify_artist_id": "7jCHrVGjeHUYP2pHv8FOJ3",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "WaT",
-    "ruby": "わっと",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3K4LRh",
-    "spotify_artist_id": "6l8ydM5t21VbtuU5btuRpi",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "WANIMA",
-    "ruby": "わにま",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO47Iqxc",
-    "spotify_artist_id": "6YqdtpUutxodni6lUD4stM",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "和ぬか",
-    "ruby": "わぬか",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ZMu2w",
-    "spotify_artist_id": "6LesPuO1nhgJ2acJ4MjyBI",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "World Order",
-    "ruby": "わーるどおーだー",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO36hU6V",
-    "spotify_artist_id": "5h0EnezM11vvxMuGuGd7wJ",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ONE N' ONLY",
-    "ruby": "わんえんおんりー",
-    "aliases": [
-"ONENONLY",
-"ONO",
-"OAO",
-      "ワンアンドオンリー"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42hzCE",
-    "spotify_artist_id": "6Pob63g9NOdT7moTAUZ4GB",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ONE OR EIGHT",
-    "ruby": "わんおあえいと",
-    "aliases": [
-      "1OR8"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO336sZI",
-    "spotify_artist_id": "5bIttAFRf7URUmuuI9w7XA",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -29756,6 +29646,216 @@
     "tags": [
       "男性ソロ",
       "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1300",
+    "name": "渡り廊下走り隊",
+    "ruby": "わたりろうかはしりたい",
+    "kana": "ワタリロウカハシリタイ",
+    "romaji": [
+      "watariroukahashiritai",
+      "watariroukahasiritai"
+    ],
+    "aliases": [
+      "渡り廊下走り隊7",
+      "ワロタ",
+      "WR"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2culO4",
+    "spotify_artist_id": "3MgZdA8OJAMKoKrlxdw0wc",
+    "official_site": null,
+    "description": "渡り廊下走り隊の代表曲をまとめた公式のプレイリスト「This Is 渡り廊下走り隊」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1301",
+    "name": "WurtS",
+    "ruby": "わーつ",
+    "kana": "ワーツ",
+    "romaji": [
+      "wurts"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3M5T6Y",
+    "spotify_artist_id": "6oued35Hkg7GIEXqVfBrQK",
+    "official_site": null,
+    "description": "WurtSの代表曲をまとめた公式のプレイリスト「This Is WurtS」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1302",
+    "name": "wacci",
+    "ruby": "わっち",
+    "kana": "ワッチ",
+    "romaji": [
+      "wacci"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kthbW",
+    "spotify_artist_id": "7jCHrVGjeHUYP2pHv8FOJ3",
+    "official_site": null,
+    "description": "wacciの代表曲をまとめた公式のプレイリスト「This Is wacci」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1303",
+    "name": "WaT",
+    "ruby": "わっと",
+    "kana": "ワット",
+    "romaji": [
+      "wat"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3K4LRh",
+    "spotify_artist_id": "6l8ydM5t21VbtuU5btuRpi",
+    "official_site": null,
+    "description": "WaTの代表曲をまとめた公式のプレイリスト「This Is WaT」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1304",
+    "name": "WANIMA",
+    "ruby": "わにま",
+    "kana": "ワニマ",
+    "romaji": [
+      "wanima"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO47Iqxc",
+    "spotify_artist_id": "6YqdtpUutxodni6lUD4stM",
+    "official_site": null,
+    "description": "WANIMAの代表曲をまとめた公式のプレイリスト「This Is WANIMA」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1305",
+    "name": "和ぬか",
+    "ruby": "わぬか",
+    "kana": "ワヌカ",
+    "romaji": [
+      "wanuka"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ZMu2w",
+    "spotify_artist_id": "6LesPuO1nhgJ2acJ4MjyBI",
+    "official_site": null,
+    "description": "和ぬかの代表曲をまとめた公式のプレイリスト「This Is 和ぬか」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1306",
+    "name": "World Order",
+    "ruby": "わーるどおーだー",
+    "kana": "ワールドオーダー",
+    "romaji": [
+      "worldorder"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO36hU6V",
+    "spotify_artist_id": "5h0EnezM11vvxMuGuGd7wJ",
+    "official_site": null,
+    "description": "World Orderの代表曲をまとめた公式のプレイリスト「This Is World Order」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1307",
+    "name": "ONE N' ONLY",
+    "ruby": "わんえんおんりー",
+    "kana": "ワンエンオンリー",
+    "romaji": [
+      "onenonly"
+    ],
+    "aliases": [
+      "ONENONLY",
+      "ONO",
+      "OAO",
+      "ワンアンドオンリー"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42hzCE",
+    "spotify_artist_id": "6Pob63g9NOdT7moTAUZ4GB",
+    "official_site": null,
+    "description": "ONE N' ONLYの代表曲をまとめた公式のプレイリスト「This Is ONE N' ONLY」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1308",
+    "name": "ONE OR EIGHT",
+    "ruby": "わんおあえいと",
+    "kana": "ワンオアエイト",
+    "romaji": [
+      "oneoreight"
+    ],
+    "aliases": [
+      "1OR8"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO336sZI",
+    "spotify_artist_id": "5bIttAFRf7URUmuuI9w7XA",
+    "official_site": null,
+    "description": "ONE OR EIGHTの代表曲をまとめた公式のプレイリスト「This Is ONE OR EIGHT」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
     ],
     "status": "published",
     "added_date": "2026-11-30",
