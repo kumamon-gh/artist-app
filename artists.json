@@ -1,5 +1,115 @@
 [
   {
+    "name": "渡り廊下走り隊",
+    "ruby": "わたりろうかはしりたい",
+    "aliases": [
+      "渡り廊下走り隊7",
+      "ワロタ",
+"WR"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2culO4",
+    "spotify_artist_id": "3MgZdA8OJAMKoKrlxdw0wc",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "WurtS",
+    "ruby": "わーつ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3M5T6Y",
+    "spotify_artist_id": "6oued35Hkg7GIEXqVfBrQK",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "wacci",
+    "ruby": "わっち",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kthbW",
+    "spotify_artist_id": "7jCHrVGjeHUYP2pHv8FOJ3",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "WaT",
+    "ruby": "わっと",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3K4LRh",
+    "spotify_artist_id": "6l8ydM5t21VbtuU5btuRpi",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "WANIMA",
+    "ruby": "わにま",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO47Iqxc",
+    "spotify_artist_id": "6YqdtpUutxodni6lUD4stM",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "和ぬか",
+    "ruby": "わぬか",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ZMu2w",
+    "spotify_artist_id": "6LesPuO1nhgJ2acJ4MjyBI",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "World Order",
+    "ruby": "わーるどおーだー",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO36hU6V",
+    "spotify_artist_id": "5h0EnezM11vvxMuGuGd7wJ",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ONE N' ONLY",
+    "ruby": "わんえんおんりー",
+    "aliases": [
+"ONENONLY",
+"ONO",
+"OAO",
+      "ワンアンドオンリー"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42hzCE",
+    "spotify_artist_id": "6Pob63g9NOdT7moTAUZ4GB",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ONE OR EIGHT",
+    "ruby": "わんおあえいと",
+    "aliases": [
+      "1OR8"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO336sZI",
+    "spotify_artist_id": "5bIttAFRf7URUmuuI9w7XA",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
