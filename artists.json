@@ -1,124 +1,5 @@
 [
   {
-    "name": "Lil'B",
-    "ruby": "りるびー",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4aZDG1",
-    "spotify_artist_id": "73RYTxKqVXkXo52SYyFJAC",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "LIL LEAGUE",
-    "ruby": "りるりーぐ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3TFyE2",
-    "spotify_artist_id": "6B51WqiWwRf7LytXwWhmHJ",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "LinQ",
-    "ruby": "りんく",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYXArv",
-    "spotify_artist_id": "05I84aat6qTGKBQM9P4Ynz",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Linked Horizon",
-    "ruby": "りんくとほらいずん",
-    "aliases": [
-      "リンホラ",
-"LH"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1SlEIw",
-    "spotify_artist_id": "3eNYrVLcWfjJ9JdH9kiPJO",
-    "tags": [
-      "その他",
-      "J-POP"
-    ]
-  },
-{
-    "name": "りんご娘",
-    "ruby": "りんごむすめ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ZOJ4T",
-    "spotify_artist_id": "3rdCD9nNiQwBBkG2fbSSbk",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "LINDBERG",
-    "ruby": "りんどばーぐ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0GaQac",
-    "spotify_artist_id": "1fwyrDSLYLNCWHRv3Siyd7",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Rin音",
-    "ruby": "りんね",
-    "aliases": [
-      "りんおん"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1p6YjS",
-    "spotify_artist_id": "2sd5k8N8cAOm6Q8OCcePw4",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "林育羣",
-    "ruby": "りんゆーちゅん",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2MrDiy",
-    "spotify_artist_id": "4K24WvXVDP4dBKUAScjgxB",
-    "tags": [
-      "男性ソロ",
-      "海外アーティスト"
-    ]
-  },
-{
-    "name": "RUI",
-    "ruby": "るい",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2JDiib",
-    "spotify_artist_id": "4Fmeka2kuffpC2I056XX0C",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Le Couple",
-    "ruby": "るくぷる",
-    "aliases": [
-      "La Couple",
-      "レカップル",
-"レクプル"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2YTcn8",
-    "spotify_artist_id": "54HXRvw08KwpS0wxMu81cQ",
-    "tags": [
-      "男女混成グループ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -28804,6 +28685,237 @@
     "description": "りりあ。の代表曲をまとめた公式のプレイリスト「This Is りりあ。」",
     "tags": [
       "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1260",
+    "name": "Lil'B",
+    "ruby": "りるびー",
+    "kana": "リルビー",
+    "romaji": [
+      "lilb"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4aZDG1",
+    "spotify_artist_id": "73RYTxKqVXkXo52SYyFJAC",
+    "official_site": null,
+    "description": "Lil'Bの代表曲をまとめた公式のプレイリスト「This Is Lil'B」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1261",
+    "name": "LIL LEAGUE",
+    "ruby": "りるりーぐ",
+    "kana": "リルリーグ",
+    "romaji": [
+      "lilleague"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3TFyE2",
+    "spotify_artist_id": "6B51WqiWwRf7LytXwWhmHJ",
+    "official_site": null,
+    "description": "LIL LEAGUEの代表曲をまとめた公式のプレイリスト「This Is LIL LEAGUE」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1262",
+    "name": "LinQ",
+    "ruby": "りんく",
+    "kana": "リンク",
+    "romaji": [
+      "linq"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYXArv",
+    "spotify_artist_id": "05I84aat6qTGKBQM9P4Ynz",
+    "official_site": null,
+    "description": "LinQの代表曲をまとめた公式のプレイリスト「This Is LinQ」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1263",
+    "name": "Linked Horizon",
+    "ruby": "りんくとほらいずん",
+    "kana": "リンクトホライズン",
+    "romaji": [
+      "linkedhorizon"
+    ],
+    "aliases": [
+      "リンホラ",
+      "LH"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1SlEIw",
+    "spotify_artist_id": "3eNYrVLcWfjJ9JdH9kiPJO",
+    "official_site": null,
+    "description": "Linked Horizonの代表曲をまとめた公式のプレイリスト「This Is Linked Horizon」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1264",
+    "name": "りんご娘",
+    "ruby": "りんごむすめ",
+    "kana": "リンゴムスメ",
+    "romaji": [
+      "ringomusume"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ZOJ4T",
+    "spotify_artist_id": "3rdCD9nNiQwBBkG2fbSSbk",
+    "official_site": null,
+    "description": "りんご娘の代表曲をまとめた公式のプレイリスト「This Is りんご娘」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1265",
+    "name": "LINDBERG",
+    "ruby": "りんどばーぐ",
+    "kana": "リンドバーグ",
+    "romaji": [
+      "lindberg"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0GaQac",
+    "spotify_artist_id": "1fwyrDSLYLNCWHRv3Siyd7",
+    "official_site": null,
+    "description": "LINDBERGの代表曲をまとめた公式のプレイリスト「This Is LINDBERG」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1266",
+    "name": "Rin音",
+    "ruby": "りんね",
+    "kana": "リンネ",
+    "romaji": [
+      "rinne",
+      "rin"
+    ],
+    "aliases": [
+      "りんおん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1p6YjS",
+    "spotify_artist_id": "2sd5k8N8cAOm6Q8OCcePw4",
+    "official_site": null,
+    "description": "Rin音の代表曲をまとめた公式のプレイリスト「This Is Rin音」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1267",
+    "name": "林育羣",
+    "ruby": "りんゆーちゅん",
+    "kana": "リンユーチュン",
+    "romaji": [
+      "rinyuuchun",
+      "rinyuutyun"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2MrDiy",
+    "spotify_artist_id": "4K24WvXVDP4dBKUAScjgxB",
+    "official_site": null,
+    "description": "林育羣の代表曲をまとめた公式のプレイリスト「This Is 林育羣」",
+    "tags": [
+      "男性ソロ",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1268",
+    "name": "RUI",
+    "ruby": "るい",
+    "kana": "ルイ",
+    "romaji": [
+      "rui"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2JDiib",
+    "spotify_artist_id": "4Fmeka2kuffpC2I056XX0C",
+    "official_site": null,
+    "description": "RUIの代表曲をまとめた公式のプレイリスト「This Is RUI」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-29",
+    "updated_date": "2026-11-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1269",
+    "name": "Le Couple",
+    "ruby": "るくぷる",
+    "kana": "ルクプル",
+    "romaji": [
+      "lecouple"
+    ],
+    "aliases": [
+      "La Couple",
+      "レカップル",
+      "レクプル"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2YTcn8",
+    "spotify_artist_id": "54HXRvw08KwpS0wxMu81cQ",
+    "official_site": null,
+    "description": "Le Coupleの代表曲をまとめた公式のプレイリスト「This Is Le Couple」",
+    "tags": [
+      "男女混成グループ",
       "J-POP"
     ],
     "status": "published",
