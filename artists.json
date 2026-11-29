@@ -29897,7 +29897,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1310",
@@ -29919,7 +29919,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-1311",
@@ -29943,7 +29943,7 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#f79bd2"
   },
   {
     "id": "artist-1312",
@@ -29967,6 +29967,6 @@
     "status": "published",
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
-    "color": ""
+    "color": "#ffc863"
   }
 ]
