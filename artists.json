@@ -1,134 +1,5 @@
 [
   {
-    "name": "LE SSERAFIM",
-    "ruby": "るせらふぃむ",
-    "aliases": [
-      "ルセ",
-      "ルセラ",
-"LSF",
-"르세라핌"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DX7pEH2GWGnSP",
-    "spotify_artist_id": "4SpbR6yFEvexJuaBpgAU5p",
-    "tags": [
-      "女性グループ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-  {
-    "name": "LUNA SEA",
-    "ruby": "るなしー",
-    "aliases": [
-"LS"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3aG9OR",
-    "spotify_artist_id": "5oiTT9V0uAPYS8TABvvjnS",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "鷲尾伶菜",
-    "ruby": "わしおれいな",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3e069Z",
-    "spotify_artist_id": "5tPnjobKr6FSEmuXRrrWyf",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Rake",
-    "ruby": "れいく",
-    "aliases": [
-      "レイク",
-      "レク",
-"ラケ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO22BkE9",
-    "spotify_artist_id": "3vQ2DVwzWWorNTS3kObltH",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "RAINBOW",
-    "ruby": "れいんぼー",
-    "aliases": [
-      "레인보우"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sUidk",
-    "spotify_artist_id": "7xDyxRXgFgOZhdtLtkYR1y",
-    "tags": [
-      "女性グループ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-{
-    "name": "ReoNa",
-    "ruby": "れおな",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1F3ObS",
-    "spotify_artist_id": "2SIBY7Jwq1kYng12Zguo3C",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Leola",
-    "ruby": "れおら",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3vctP2",
-    "spotify_artist_id": "5WpHAEOowRK9peCx0CIdMy",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "レキシ",
-    "ruby": "れきし",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0wI2qc",
-    "spotify_artist_id": "0ZNOGQWBmBxJPBQG0HS0mJ",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "RED WARRIORS",
-    "ruby": "れっどうぉーりあーず",
-    "aliases": [
-      "REDS"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hSJhe",
-    "spotify_artist_id": "3VeUOhm905vlo5So83fEMv",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "RADIO FISH",
-    "ruby": "れでぃおふぃっしゅ",
-    "aliases": [
-      "ラジオフィッシュ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2FlF2V",
-    "spotify_artist_id": "4yeAONKBGVPSHkuBU4hDt6",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -29069,6 +28940,247 @@
     "added_date": "2026-11-29",
     "updated_date": "2026-11-29",
     "color": "#f036a5"
+  },
+  {
+    "id": "artist-1270",
+    "name": "LE SSERAFIM",
+    "ruby": "るせらふぃむ",
+    "kana": "ルセラフィム",
+    "romaji": [
+      "lesserafim"
+    ],
+    "aliases": [
+      "ルセ",
+      "ルセラ",
+      "LSF",
+      "르세라핌"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX7pEH2GWGnSP",
+    "spotify_artist_id": "4SpbR6yFEvexJuaBpgAU5p",
+    "official_site": null,
+    "description": "LE SSERAFIMの代表曲をまとめた公式のプレイリスト「This Is LE SSERAFIM」",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1271",
+    "name": "LUNA SEA",
+    "ruby": "るなしー",
+    "kana": "ルナシー",
+    "romaji": [
+      "lunasea"
+    ],
+    "aliases": [
+      "LS"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3aG9OR",
+    "spotify_artist_id": "5oiTT9V0uAPYS8TABvvjnS",
+    "official_site": null,
+    "description": "LUNA SEAの代表曲をまとめた公式のプレイリスト「This Is LUNA SEA」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1273",
+    "name": "Rake",
+    "ruby": "れいく",
+    "kana": "レイク",
+    "romaji": [
+      "rake"
+    ],
+    "aliases": [
+      "レイク",
+      "レク",
+      "ラケ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO22BkE9",
+    "spotify_artist_id": "3vQ2DVwzWWorNTS3kObltH",
+    "official_site": null,
+    "description": "Rakeの代表曲をまとめた公式のプレイリスト「This Is Rake」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1274",
+    "name": "RAINBOW",
+    "ruby": "れいんぼー",
+    "kana": "レインボー",
+    "romaji": [
+      "rainbow"
+    ],
+    "aliases": [
+      "레인보우"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sUidk",
+    "spotify_artist_id": "7xDyxRXgFgOZhdtLtkYR1y",
+    "official_site": null,
+    "description": "RAINBOWの代表曲をまとめた公式のプレイリスト「This Is RAINBOW」",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1275",
+    "name": "ReoNa",
+    "ruby": "れおな",
+    "kana": "レオナ",
+    "romaji": [
+      "reona"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1F3ObS",
+    "spotify_artist_id": "2SIBY7Jwq1kYng12Zguo3C",
+    "official_site": null,
+    "description": "ReoNaの代表曲をまとめた公式のプレイリスト「This Is ReoNa」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1276",
+    "name": "Leola",
+    "ruby": "れおら",
+    "kana": "レオラ",
+    "romaji": [
+      "leola"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3vctP2",
+    "spotify_artist_id": "5WpHAEOowRK9peCx0CIdMy",
+    "official_site": null,
+    "description": "Leolaの代表曲をまとめた公式のプレイリスト「This Is Leola」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1277",
+    "name": "レキシ",
+    "ruby": "れきし",
+    "kana": "レキシ",
+    "romaji": [
+      "rekishi",
+      "rekisi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0wI2qc",
+    "spotify_artist_id": "0ZNOGQWBmBxJPBQG0HS0mJ",
+    "official_site": null,
+    "description": "レキシの代表曲をまとめた公式のプレイリスト「This Is レキシ」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1278",
+    "name": "RED WARRIORS",
+    "ruby": "れっどうぉーりあーず",
+    "kana": "レッドウォーリアーズ",
+    "romaji": [
+      "redwarriors"
+    ],
+    "aliases": [
+      "REDS"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hSJhe",
+    "spotify_artist_id": "3VeUOhm905vlo5So83fEMv",
+    "official_site": null,
+    "description": "RED WARRIORSの代表曲をまとめた公式のプレイリスト「This Is RED WARRIORS」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1279",
+    "name": "RADIO FISH",
+    "ruby": "れでぃおふぃっしゅ",
+    "kana": "レディオフィッシュ",
+    "romaji": [
+      "radiofish"
+    ],
+    "aliases": [
+      "ラジオフィッシュ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2FlF2V",
+    "spotify_artist_id": "4yeAONKBGVPSHkuBU4hDt6",
+    "official_site": null,
+    "description": "RADIO FISHの代表曲をまとめた公式のプレイリスト「This Is RADIO FISH」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1272",
+    "name": "鷲尾伶菜",
+    "ruby": "わしおれいな",
+    "kana": "ワシオレイナ",
+    "romaji": [
+      "washioreina",
+      "wasioreina"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3e069Z",
+    "spotify_artist_id": "5tPnjobKr6FSEmuXRrrWyf",
+    "official_site": null,
+    "description": "鷲尾伶菜の代表曲をまとめた公式のプレイリスト「This Is 鷲尾伶菜」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
   },
   {
     "id": "artist-198",
