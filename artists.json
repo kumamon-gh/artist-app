@@ -1,126 +1,5 @@
 [
   {
-    "name": "Lefty Hand Cream",
-    "ruby": "れふてぃーはんどくりーむ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BxKpk",
-    "spotify_artist_id": "2MSatVNRZPT3184W9Hf2DD",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "REBECCA",
-    "ruby": "れべっか",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ws4hJ",
-    "spotify_artist_id": "1GAdsh4MkpcBMk9BxJmGZ1",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "レミオロメン",
-    "ruby": "れみおろめん",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Vc9Mo",
-    "spotify_artist_id": "4Yz1LjHwgQ5DFWJrZL8bC8",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Reol",
-    "ruby": "れをる",
-    "aliases": [
-      "レオル"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4p9VT2",
-    "spotify_artist_id": "7rpKUJ0AnklJ8q9nIPVSpZ",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ロクデナシ",
-    "ruby": "ろくでなし",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2x24lt",
-    "spotify_artist_id": "4kpQdAU7yPjqtiJsFcBTBb",
-    "tags": [
-      "その他",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ロス",
-    "ruby": "ろす",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17Yaii",
-    "spotify_artist_id": "1ZJ9RKrUKQB5wEl5Liv4kL",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ROSÉ",
-    "ruby": "ろぜ",
-    "aliases": [
-      "ROSE",
-      "ロジ",
-"로제"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Sq3v3",
-    "spotify_artist_id": "3eVa5w3URK5duf6eyVDbu9",
-    "tags": [
-      "女性ソロ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-{
-    "name": "Roselia",
-    "ruby": "ろぜりあ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0DEF0J",
-    "spotify_artist_id": "1bljHdc9g7V7ZLkYuf4yfy",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Rockon Social Club",
-    "ruby": "ろっくおんそーしゃるくらぶ",
-    "aliases": [
-      "RSC"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO31xoJm",
-    "spotify_artist_id": "597cgbM5AF6IgCGKlZLEru",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ロードオブメジャー",
-    "ruby": "ろーどおぶめじゃー",
-    "aliases": [
-      "ROM"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO39iwQR",
-    "spotify_artist_id": "5m0p1hLwjTBVYdgUyQaNaQ",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -29273,6 +29152,239 @@
     "description": "RADIO FISHの代表曲をまとめた公式のプレイリスト「This Is RADIO FISH」",
     "tags": [
       "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1280",
+    "name": "Lefty Hand Cream",
+    "ruby": "れふてぃーはんどくりーむ",
+    "kana": "レフティーハンドクリーム",
+    "romaji": [
+      "leftyhandcream"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BxKpk",
+    "spotify_artist_id": "2MSatVNRZPT3184W9Hf2DD",
+    "official_site": null,
+    "description": "Lefty Hand Creamの代表曲をまとめた公式のプレイリスト「This Is Lefty Hand Cream」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1281",
+    "name": "REBECCA",
+    "ruby": "れべっか",
+    "kana": "レベッカ",
+    "romaji": [
+      "rebecca"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ws4hJ",
+    "spotify_artist_id": "1GAdsh4MkpcBMk9BxJmGZ1",
+    "official_site": null,
+    "description": "REBECCAの代表曲をまとめた公式のプレイリスト「This Is REBECCA」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1282",
+    "name": "レミオロメン",
+    "ruby": "れみおろめん",
+    "kana": "レミオロメン",
+    "romaji": [
+      "remioromen"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Vc9Mo",
+    "spotify_artist_id": "4Yz1LjHwgQ5DFWJrZL8bC8",
+    "official_site": null,
+    "description": "レミオロメンの代表曲をまとめた公式のプレイリスト「This Is レミオロメン」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1283",
+    "name": "Reol",
+    "ruby": "れをる",
+    "kana": "レヲル",
+    "romaji": [
+      "reol"
+    ],
+    "aliases": [
+      "レオル"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4p9VT2",
+    "spotify_artist_id": "7rpKUJ0AnklJ8q9nIPVSpZ",
+    "official_site": null,
+    "description": "Reolの代表曲をまとめた公式のプレイリスト「This Is Reol」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1284",
+    "name": "ロクデナシ",
+    "ruby": "ろくでなし",
+    "kana": "ロクデナシ",
+    "romaji": [
+      "rokudenashi",
+      "rokudenasi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2x24lt",
+    "spotify_artist_id": "4kpQdAU7yPjqtiJsFcBTBb",
+    "official_site": null,
+    "description": "ロクデナシの代表曲をまとめた公式のプレイリスト「This Is ロクデナシ」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1285",
+    "name": "ロス",
+    "ruby": "ろす",
+    "kana": "ロス",
+    "romaji": [
+      "rosu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17Yaii",
+    "spotify_artist_id": "1ZJ9RKrUKQB5wEl5Liv4kL",
+    "official_site": null,
+    "description": "ロスの代表曲をまとめた公式のプレイリスト「This Is ロス」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1286",
+    "name": "ROSÉ",
+    "ruby": "ろぜ",
+    "kana": "ロゼ",
+    "romaji": [
+      "ros"
+    ],
+    "aliases": [
+      "ROSE",
+      "ロジ",
+      "로제"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Sq3v3",
+    "spotify_artist_id": "3eVa5w3URK5duf6eyVDbu9",
+    "official_site": null,
+    "description": "ROSÉの代表曲をまとめた公式のプレイリスト「This Is ROSÉ」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1287",
+    "name": "Roselia",
+    "ruby": "ろぜりあ",
+    "kana": "ロゼリア",
+    "romaji": [
+      "roselia"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0DEF0J",
+    "spotify_artist_id": "1bljHdc9g7V7ZLkYuf4yfy",
+    "official_site": null,
+    "description": "Roseliaの代表曲をまとめた公式のプレイリスト「This Is Roselia」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1288",
+    "name": "Rockon Social Club",
+    "ruby": "ろっくおんそーしゃるくらぶ",
+    "kana": "ロックオンソーシャルクラブ",
+    "romaji": [
+      "rockonsocialclub"
+    ],
+    "aliases": [
+      "RSC"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO31xoJm",
+    "spotify_artist_id": "597cgbM5AF6IgCGKlZLEru",
+    "official_site": null,
+    "description": "Rockon Social Clubの代表曲をまとめた公式のプレイリスト「This Is Rockon Social Club」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1289",
+    "name": "ロードオブメジャー",
+    "ruby": "ろーどおぶめじゃー",
+    "kana": "ロードオブメジャー",
+    "romaji": [
+      "roodoobumejaa",
+      "roodoobumezyaa"
+    ],
+    "aliases": [
+      "ROM"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO39iwQR",
+    "spotify_artist_id": "5m0p1hLwjTBVYdgUyQaNaQ",
+    "official_site": null,
+    "description": "ロードオブメジャーの代表曲をまとめた公式のプレイリスト「This Is ロードオブメジャー」",
+    "tags": [
+      "バンド",
       "J-POP"
     ],
     "status": "published",
