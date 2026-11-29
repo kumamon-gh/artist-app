@@ -1,5 +1,135 @@
 [
   {
+    "name": "LE SSERAFIM",
+    "ruby": "るせらふぃむ",
+    "aliases": [
+      "ルセ",
+      "ルセラ",
+"LSF",
+"르세라핌"
+
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX7pEH2GWGnSP",
+    "spotify_artist_id": "4SpbR6yFEvexJuaBpgAU5p",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+  {
+    "name": "LUNA SEA",
+    "ruby": "るなしー",
+    "aliases": [
+"LS"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3aG9OR",
+    "spotify_artist_id": "5oiTT9V0uAPYS8TABvvjnS",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "鷲尾伶菜",
+    "ruby": "わしおれいな",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3e069Z",
+    "spotify_artist_id": "5tPnjobKr6FSEmuXRrrWyf",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Rake",
+    "ruby": "れいく",
+    "aliases": [
+      "レイク",
+      "レク",
+"ラケ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO22BkE9",
+    "spotify_artist_id": "3vQ2DVwzWWorNTS3kObltH",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "RAINBOW",
+    "ruby": "れいんぼー",
+    "aliases": [
+      "레인보우"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sUidk",
+    "spotify_artist_id": "7xDyxRXgFgOZhdtLtkYR1y",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "ReoNa",
+    "ruby": "れおな",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1F3ObS",
+    "spotify_artist_id": "2SIBY7Jwq1kYng12Zguo3C",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Leola",
+    "ruby": "れおら",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3vctP2",
+    "spotify_artist_id": "5WpHAEOowRK9peCx0CIdMy",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "レキシ",
+    "ruby": "れきし",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0wI2qc",
+    "spotify_artist_id": "0ZNOGQWBmBxJPBQG0HS0mJ",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "RED WARRIORS",
+    "ruby": "れっどうぉーりあーず",
+    "aliases": [
+      "REDS",
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hSJhe",
+    "spotify_artist_id": "3VeUOhm905vlo5So83fEMv",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "RADIO FISH",
+    "ruby": "れでぃおふぃっしゅ",
+    "aliases": [
+      "ラジオフィッシュ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2FlF2V",
+    "spotify_artist_id": "4yeAONKBGVPSHkuBU4hDt6",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
