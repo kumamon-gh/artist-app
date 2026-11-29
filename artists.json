@@ -28953,6 +28953,7 @@
       "ルセ",
       "ルセラ",
       "LSF",
+      "レセラフィム",
       "르세라핌"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX7pEH2GWGnSP",
@@ -29414,39 +29415,5 @@
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
     "color": "#ff7163"
-  },
-  {
-    "id": "artist-198",
-    "name": "わテスト",
-    "ruby": "わテスト",
-    "aliases": [],
-    "url": "",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "わテストの代表曲をまとめた公式のプレイリスト「This Is わテスト」",
-    "tags": [],
-    "status": "published",
-    "added_date": "2026-10-19",
-    "updated_date": "2026-10-19",
-    "color": ""
-  },
-  {
-    "id": "artist-203",
-    "name": "WANDS",
-    "ruby": "わんず",
-    "kana": "ワンズ",
-    "romaji": [
-      "wands"
-    ],
-    "aliases": [],
-    "url": "",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "WANDSの代表曲をまとめた公式のプレイリスト「This Is WANDS」",
-    "tags": [],
-    "status": "published",
-    "added_date": "2026-10-19",
-    "updated_date": "2026-10-19",
-    "color": ""
   }
 ]
