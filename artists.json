@@ -1,5 +1,59 @@
 [
   {
+    "name": "ONE OK ROCK",
+    "ruby": "わんおくろっく",
+    "aliases": [
+      "ワンオク",
+      "OOR",
+"10969",
+"ワンオーケーロック",
+"ワンオッケーロック"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kLHt6",
+    "spotify_artist_id": "7k73EtZwoPs516ZxE72KsO",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "WANDS",
+    "ruby": "わんず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2vGttD",
+    "spotify_artist_id": "4iaPh4BzUKBQuunyMKVxU7",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ONE☆DRAFT",
+    "ruby": "わんどらふと",
+    "aliases": [
+      "ワンドラ"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO23lJOo",
+    "spotify_artist_id": "3x57ie4pExcYUjPJCOexrY",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "wotaku",
+    "ruby": "をたく",
+    "aliases": [
+      "オタク"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZZd61z",
+    "spotify_artist_id": "0685luDRQZRkN4JnhnRSKX",
+    "tags": [
+      "ボカロP",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
