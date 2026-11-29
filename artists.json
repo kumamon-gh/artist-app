@@ -1,59 +1,5 @@
 [
   {
-    "name": "ONE OK ROCK",
-    "ruby": "わんおくろっく",
-    "aliases": [
-      "ワンオク",
-      "OOR",
-"10969",
-"ワンオーケーロック",
-"ワンオッケーロック"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kLHt6",
-    "spotify_artist_id": "7k73EtZwoPs516ZxE72KsO",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "WANDS",
-    "ruby": "わんず",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2vGttD",
-    "spotify_artist_id": "4iaPh4BzUKBQuunyMKVxU7",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ONE☆DRAFT",
-    "ruby": "わんどらふと",
-    "aliases": [
-      "ワンドラ"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO23lJOo",
-    "spotify_artist_id": "3x57ie4pExcYUjPJCOexrY",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "wotaku",
-    "ruby": "をたく",
-    "aliases": [
-      "オタク"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZZd61z",
-    "spotify_artist_id": "0685luDRQZRkN4JnhnRSKX",
-    "tags": [
-      "ボカロP",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1",
     "name": "AI",
     "ruby": "あい",
@@ -29924,5 +29870,103 @@
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
     "color": "#f79bd2"
+  },
+  {
+    "id": "artist-1309",
+    "name": "ONE OK ROCK",
+    "ruby": "わんおくろっく",
+    "kana": "ワンオクロック",
+    "romaji": [
+      "oneokrock"
+    ],
+    "aliases": [
+      "ワンオク",
+      "OOR",
+      "10969",
+      "ワンオーケーロック",
+      "ワンオッケーロック"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4kLHt6",
+    "spotify_artist_id": "7k73EtZwoPs516ZxE72KsO",
+    "official_site": null,
+    "description": "ONE OK ROCKの代表曲をまとめた公式のプレイリスト「This Is ONE OK ROCK」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1310",
+    "name": "WANDS",
+    "ruby": "わんず",
+    "kana": "ワンズ",
+    "romaji": [
+      "wands"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2vGttD",
+    "spotify_artist_id": "4iaPh4BzUKBQuunyMKVxU7",
+    "official_site": null,
+    "description": "WANDSの代表曲をまとめた公式のプレイリスト「This Is WANDS」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1311",
+    "name": "ONE☆DRAFT",
+    "ruby": "わんどらふと",
+    "kana": "ワンドラフト",
+    "romaji": [
+      "onedraft"
+    ],
+    "aliases": [
+      "ワンドラ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO23lJOo",
+    "spotify_artist_id": "3x57ie4pExcYUjPJCOexrY",
+    "official_site": null,
+    "description": "ONE☆DRAFTの代表曲をまとめた公式のプレイリスト「This Is ONE☆DRAFT」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1312",
+    "name": "wotaku",
+    "ruby": "をたく",
+    "kana": "ヲタク",
+    "romaji": [
+      "wotaku"
+    ],
+    "aliases": [
+      "オタク"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZZd61z",
+    "spotify_artist_id": "0685luDRQZRkN4JnhnRSKX",
+    "official_site": null,
+    "description": "wotakuの代表曲をまとめた公式のプレイリスト「This Is wotaku」",
+    "tags": [
+      "ボカロP",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-11-30",
+    "updated_date": "2026-11-30",
+    "color": ""
   }
 ]
