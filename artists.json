@@ -1,5 +1,18 @@
 [
   {
+    "name": "AI",
+    "ruby": "あい",
+    "aliases": [
+      "エーアイ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO01V7ja",
+    "spotify_artist_id": "0aD7NQx7yauKlVDnqOxk6q",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-2",
     "name": "IVE",
     "ruby": "あいゔ",
