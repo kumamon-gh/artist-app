@@ -593,234 +593,121 @@
     "color": ""
   },
   {
-    "id": "artist-25",
     "name": "aoen",
     "ruby": "あおえん",
-    "kana": "アオエン",
-    "romaji": [
-      "aoen"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1b5cCT",
     "spotify_artist_id": "24TQYvsd9qzVdHU2j1zY5i",
-    "official_site": null,
-    "description": "aoenの代表曲をまとめた公式のプレイリスト「This Is aoen」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f036a4"
+    ]
   },
-  {
-    "id": "artist-26",
+{
     "name": "青木カレン",
     "ruby": "あおきかれん",
-    "kana": "アオキカレン",
-    "romaji": [
-      "aokikaren"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l20Km",
     "spotify_artist_id": "7ky9g1jEjCsjNjZbYuflUJ",
-    "official_site": null,
-    "description": "青木カレンの代表曲をまとめた公式のプレイリスト「This Is 青木カレン」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#16d1a6"
+    ]
   },
-  {
-    "id": "artist-27",
+{
     "name": "青木慶則",
     "ruby": "あおきよしのり",
-    "kana": "アオキヨシノリ",
-    "romaji": [
-      "aokiyoshinori",
-      "aokiyosinori"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0bSrHI",
     "spotify_artist_id": "0rb8Q1ctJ25z9P64TgKXWy",
-    "official_site": null,
-    "description": "青木慶則の代表曲をまとめた公式のプレイリスト「This Is 青木慶則」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-28",
+{
     "name": "青葉市子",
     "ruby": "あおばいちこ",
-    "kana": "アオバイチコ",
-    "romaji": [
-      "aobaichiko",
-      "aobaitiko"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3IlwME",
     "spotify_artist_id": "6ignRjbPmLvKdtMLj9a5Xs",
-    "official_site": null,
-    "description": "青葉市子の代表曲をまとめた公式のプレイリスト「This Is 青葉市子」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-29",
+{
     "name": "青山新",
     "ruby": "あおやましん",
-    "kana": "アオヤマシン",
-    "romaji": [
-      "aoyamashin",
-      "aoyamasin"
-    ],
     "aliases": [
-      "青山あらた"
+      "青山あらた",
+"あおやまあらた"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0FtXa3",
     "spotify_artist_id": "1enSFVO3NwZrlzH3yPBf22",
-    "official_site": null,
-    "description": "青山新の代表曲をまとめた公式のプレイリスト「This Is 青山新」",
     "tags": [
       "男性ソロ",
       "演歌"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+    ]
   },
-  {
-    "id": "artist-30",
+{
     "name": "青山テルマ",
     "ruby": "あおやまてるま",
-    "kana": "アオヤマテルマ",
-    "romaji": [
-      "aoyamathelma",
-      "aoyamateruma"
-    ],
     "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0T2kMr",
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0T2kMr?si=uxEIB2SyQeSNSOek7zNqBA&utm_source=copy-link",
     "spotify_artist_id": "1AU9Y5Y2Taxe4yh7AI6JRD",
-    "official_site": null,
-    "description": "青山テルマの代表曲をまとめた公式のプレイリスト「This Is 青山テルマ」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-31",
+{
     "name": "赤い公園",
     "ruby": "あかいこうえん",
-    "kana": "アカイコウエン",
-    "romaji": [
-      "akaikoen"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3hpcHD",
     "spotify_artist_id": "5ztM0WRyJguGFiLusqTBKs",
-    "official_site": null,
-    "description": "赤い公園の代表曲をまとめた公式のプレイリスト「This Is 赤い公園」",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+    ]
   },
-  {
-    "id": "artist-32",
+{
     "name": "赤い鳥",
     "ruby": "あかいとり",
-    "kana": "アカイトリ",
-    "romaji": [
-      "akaitori"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3WZDiV",
     "spotify_artist_id": "6GBiam0N6xsaAtsoqWvJE8",
-    "official_site": null,
-    "description": "赤い鳥の代表曲をまとめた公式のプレイリスト「This Is 赤い鳥」",
     "tags": [
-      "バンド",
+      "男女混成グループ",
       "J-POP",
       "歌謡曲"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f37e00"
+    ]
   },
-  {
-    "id": "artist-33",
+{
     "name": "赤えんぴつ",
     "ruby": "あかえんぴつ",
-    "kana": "アカエンピツ",
-    "romaji": [
-      "akaenpitsu",
-      "akaenpitu"
-    ],
     "aliases": [
-      "赤鉛筆"
-    ],
+"赤鉛筆"
+],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO00zeZB",
     "spotify_artist_id": "08nZAzlLuCOcYnl9WpMfsb",
-    "official_site": null,
-    "description": "赤えんぴつの代表曲をまとめた公式のプレイリスト「This Is 赤えんぴつ」",
     "tags": [
       "男性グループ",
+"J-POP",
       "邦楽"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ffc862"
+    ]
   },
-  {
-    "id": "artist-34",
+{
     "name": "AKASAKI",
     "ruby": "あかさき",
-    "kana": "アカサキ",
-    "romaji": [
-      "akasaki"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1GyKIT",
     "spotify_artist_id": "2VcWFvgGxVdma52qB5DSDw",
-    "official_site": null,
-    "description": "AKASAKIの代表曲をまとめた公式のプレイリスト「This Is AKASAKI」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+    ]
   },
   {
     "id": "artist-35",
