@@ -117,133 +117,73 @@
     "color": ""
   },
   {
-    "id": "artist-6",
     "name": "相川七瀬",
     "ruby": "あいかわななせ",
-    "kana": "アイカワナナセ",
-    "romaji": [
-      "aikawananase"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Evbph",
     "spotify_artist_id": "2RNdF99wgP5ikh7fIJ0DIk",
-    "official_site": null,
-    "description": "相川七瀬の代表曲をまとめた公式のプレイリスト「This Is 相川七瀬」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#95c90d"
+    ]
   },
-  {
-    "id": "artist-7",
+{
     "name": "aiko",
     "ruby": "あいこ",
-    "kana": "アイコ",
-    "romaji": [
-      "aiko"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO44PXNe",
     "spotify_artist_id": "6TDMbiQCWeMClsMr9ORLRK",
-    "official_site": null,
-    "description": "aikoの代表曲をまとめた公式のプレイリスト「This Is aiko」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#95c90d"
+    ]
   },
-  {
-    "id": "artist-8",
+{
     "name": "iKON",
     "ruby": "あいこん",
-    "kana": "アイコン",
-    "romaji": [
-      "ikon"
-    ],
     "aliases": [
       "icon",
       "아이콘"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3cdPy0",
     "spotify_artist_id": "5qRSs6mvI17zrkJpOHkCoM",
-    "official_site": null,
-    "description": "iKONの代表曲をまとめた公式のプレイリスト「This Is iKON」",
     "tags": [
       "男性グループ",
       "K-POP",
       "海外アーティスト"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#95c90d"
+    ]
   },
-  {
-    "id": "artist-9",
+{
     "name": "iScream",
     "ruby": "あいすくりーむ",
-    "kana": "アイスクリーム",
-    "romaji": [
-      "iscream"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0404Qq",
     "spotify_artist_id": "0e5pQ7WhkRfa6kEhzjQ9Bx",
-    "official_site": null,
-    "description": "iScreamの代表曲をまとめた公式のプレイリスト「This Is iScream」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+    ]
   },
-  {
-    "id": "artist-10",
+{
     "name": "IZ*ONE",
     "ruby": "あいずわん",
-    "kana": "アイズワン",
-    "romaji": [
-      "izone"
-    ],
     "aliases": [
       "アイゾーン",
       "아이즈원"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3cjKuF",
     "spotify_artist_id": "5r1tUTxVSgvBHnoDuDODPH",
-    "official_site": null,
-    "description": "IZ*ONEの代表曲をまとめた公式のプレイリスト「This Is IZ*ONE」",
     "tags": [
       "女性グループ",
       "K-POP",
       "海外アーティスト"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-520",
+{
     "name": "i-dle",
     "ruby": "あいどぅる",
-    "kana": "アイドゥル",
-    "romaji": [
-      "idle"
-    ],
     "aliases": [
-      "gidle",
+"gidle",
       "(G)I-DLE",
       "アイドル",
       "ジーアイドル",
@@ -251,109 +191,59 @@
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DXdRupnl9NVKn",
     "spotify_artist_id": "2AfmfGFbe0A0WsTYm0SDTx",
-    "official_site": null,
-    "description": "i-dleの代表曲をまとめた公式のプレイリスト「This Is i-dle」",
     "tags": [
       "女性グループ",
       "K-POP",
       "海外アーティスト"
-    ],
-    "status": "published",
-    "added_date": "2026-11-05",
-    "updated_date": "2026-11-05",
-    "color": "#8ac3b2"
+    ]
   },
-  {
-    "id": "artist-11",
+{
     "name": "IDOLiSH7",
     "ruby": "あいどりっしゅせぶん",
-    "kana": "アイドリッシュセブン",
-    "romaji": [
-      "idolish7"
-    ],
     "aliases": [
       "アイナナ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0m7EGe",
     "spotify_artist_id": "0IcPjyCeXNduddHImlSKLH",
-    "official_site": null,
-    "description": "IDOLiSH7の代表曲をまとめた公式のプレイリスト「This Is IDOLiSH7」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fea42a"
+    ]
   },
   {
-    "id": "artist-12",
     "name": "アイドリング!!!",
     "ruby": "あいどりんぐ",
-    "kana": "アイドリング",
-    "romaji": [
-      "idoling"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2O6ex2",
     "spotify_artist_id": "4MMquRKVnKJLWy1FW5vVKO",
-    "official_site": null,
-    "description": "アイドリング!!!の代表曲をまとめた公式のプレイリスト「This Is アイドリング!!!」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+    ]
   },
-  {
-    "id": "artist-13",
+{
     "name": "アイドルカレッジ",
     "ruby": "あいどるかれっじ",
-    "kana": "アイドルカレッジ",
-    "romaji": [
-      "idolcollege"
-    ],
     "aliases": [
       "アイカレ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3s5ZAs",
     "spotify_artist_id": "5RfwAwQxbmLcJnNxZzTpV7",
-    "official_site": null,
-    "description": "アイドルカレッジの代表曲をまとめた公式のプレイリスト「This Is アイドルカレッジ」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-14",
+{
     "name": "アイナ・ジ・エンド",
     "ruby": "あいなじえんど",
-    "kana": "アイナジエンド",
-    "romaji": [
-      "ainatheend"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38adNu",
     "spotify_artist_id": "5k7KS34gxQbzdQaXWSOVKC",
-    "official_site": null,
-    "description": "アイナ・ジ・エンドの代表曲をまとめた公式のプレイリスト「This Is アイナ・ジ・エンド」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fea42b"
+    ]
   },
   {
     "id": "artist-15",
