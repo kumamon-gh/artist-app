@@ -24,6 +24,32 @@
     "color": "#ffc863"
   },
   {
+    "id": "artist-1314",
+    "name": "IVE",
+    "ruby": "あいゔ",
+    "kana": "アイヴ",
+    "romaji": [
+      "ive"
+    ],
+    "aliases": [
+      "アイブ",
+      "아이브"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX6pLfLmbGM3d",
+    "spotify_artist_id": "6RHTUrRF63xao58xh9FXYJ",
+    "official_site": null,
+    "description": "IVEの代表曲をまとめた公式のプレイリスト「This Is IVE」",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
+  },
+  {
     "id": "artist-1315",
     "name": "I WiSH",
     "ruby": "あいうぃっしゅ",
@@ -350,32 +376,6 @@
     "added_date": "2026-04-27",
     "updated_date": "2026-04-27",
     "color": "#f036a4"
-  },
-  {
-    "id": "artist-1314",
-    "name": "IVE",
-    "ruby": "あいゔ",
-    "kana": "アイヴ",
-    "romaji": [
-      "ive"
-    ],
-    "aliases": [
-      "アイブ",
-      "아이브"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DX6pLfLmbGM3d",
-    "spotify_artist_id": "6RHTUrRF63xao58xh9FXYJ",
-    "official_site": null,
-    "description": "IVEの代表曲をまとめた公式のプレイリスト「This Is IVE」",
-    "tags": [
-      "女性グループ",
-      "K-POP",
-      "海外アーティスト"
-    ],
-    "status": "published",
-    "added_date": "2026-12-02",
-    "updated_date": "2026-12-02",
-    "color": ""
   },
   {
     "id": "artist-16",
