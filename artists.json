@@ -251,7 +251,7 @@
       "아이들"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DXdRupnl9NVKn",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "2AfmfGFbe0A0WsTYm0SDTx",
     "official_site": null,
     "description": "i-dleの代表曲をまとめた公式のプレイリスト「This Is i-dle」",
     "tags": [
@@ -274,11 +274,11 @@
       "アイナナ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0m7EGe",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "0IcPjyCeXNduddHImlSKLH",
     "official_site": null,
     "description": "IDOLiSH7の代表曲をまとめた公式のプレイリスト「This Is IDOLiSH7」",
     "tags": [
-      "男性グループ/ユニット",
+      "男性グループ",
       "J-POP"
     ],
     "status": "published",
@@ -291,14 +291,14 @@
     "name": "アイドリング!!!",
     "ruby": "あいどりんぐ",
     "kana": "アイドリング",
-    "romaji": "idoling!!!",
+    "romaji": "idoling",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2O6ex2",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "4MMquRKVnKJLWy1FW5vVKO",
     "official_site": null,
     "description": "アイドリング!!!の代表曲をまとめた公式のプレイリスト「This Is アイドリング!!!」",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
     ],
     "status": "published",
@@ -316,11 +316,11 @@
       "アイカレ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3s5ZAs",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "5RfwAwQxbmLcJnNxZzTpV7",
     "official_site": null,
     "description": "アイドルカレッジの代表曲をまとめた公式のプレイリスト「This Is アイドルカレッジ」",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
     ],
     "status": "published",
@@ -336,11 +336,11 @@
     "romaji": "ainatheend",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38adNu",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "5k7KS34gxQbzdQaXWSOVKC",
     "official_site": null,
     "description": "アイナ・ジ・エンドの代表曲をまとめた公式のプレイリスト「This Is アイナ・ジ・エンド」",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
     ],
     "status": "published",
@@ -354,16 +354,13 @@
     "ruby": "あいびー",
     "kana": "アイビー",
     "romaji": "ivvy",
-    "aliases": [
-      "アイヴィー",
-      "ivy"
-    ],
+    "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1r4eT6",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "2vt1pSDdswpATBUN6lPMre",
     "official_site": null,
     "description": "IVVYの代表曲をまとめた公式のプレイリスト「This Is IVVY」",
     "tags": [
-      "男性グループ/ユニット",
+      "男性グループ",
       "J-POP"
     ],
     "status": "published",
@@ -379,11 +376,11 @@
     "romaji": "aimyon",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38EC64",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "5kVZa4lFUmAQlBogl1fkd6",
     "official_site": null,
     "description": "あいみょんの代表曲をまとめた公式のプレイリスト「This Is あいみょん」",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
     ],
     "status": "published",
@@ -401,12 +398,13 @@
       "아이유"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX0y9CwEpdGpz",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "3HqSLMAZ3g3d5poNaI7GOU",
     "official_site": null,
     "description": "IUの代表曲をまとめた公式のプレイリスト「This Is IU」",
     "tags": [
-      "女性ボーカル/ソロ",
-      "K-POP"
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
     ],
     "status": "published",
     "added_date": "2026-04-27",
@@ -418,14 +416,14 @@
     "name": "iLiFE!",
     "ruby": "あいらいふ",
     "kana": "アイライフ",
-    "romaji": "ilife!",
+    "romaji": "ilife",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2XWWaj",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "539GTPlYhFLCL6eh4jnbYy",
     "official_site": null,
     "description": "iLiFE!の代表曲をまとめた公式のプレイリスト「This Is iLiFE!」",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
     ],
     "status": "published",
@@ -441,7 +439,7 @@
     "romaji": "island",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2dRAY0",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "3OyDvgIsQqiBBdVR5uSzuB",
     "official_site": null,
     "description": "Islandの代表曲をまとめた公式のプレイリスト「This Is Island」",
     "tags": [
