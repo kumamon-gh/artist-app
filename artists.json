@@ -960,7 +960,9 @@
     "name": "秋山黄色",
     "ruby": "あきやまきいろ",
     "kana": "アキヤマキイロ",
-    "romaji": "akiyamakiiro",
+    "romaji": [
+      "akiyamakiiro"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0n7wGs",
     "spotify_artist_id": null,
@@ -980,7 +982,9 @@
     "name": "Aqours",
     "ruby": "あくあ",
     "kana": "アクア",
-    "romaji": "aqours",
+    "romaji": [
+      "aqours"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3SKmtj",
     "spotify_artist_id": null,
@@ -1000,7 +1004,9 @@
     "name": "Aqua Timez",
     "ruby": "あくあたいむず",
     "kana": "アクアタイムズ",
-    "romaji": "aquatimez",
+    "romaji": [
+      "aquatimez"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1HO2aW",
     "spotify_artist_id": null,
@@ -1020,7 +1026,9 @@
     "name": "access",
     "ruby": "あくせす",
     "kana": "アクセス",
-    "romaji": "access",
+    "romaji": [
+      "access"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1WifGQ",
     "spotify_artist_id": null,
@@ -1040,7 +1048,9 @@
     "name": "アグネス・チャン",
     "ruby": "あぐねすちゃん",
     "kana": "アグネスチャン",
-    "romaji": "agneschan",
+    "romaji": [
+      "agneschan"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Mebe0",
     "spotify_artist_id": null,
@@ -1060,7 +1070,9 @@
     "name": "麻丘めぐみ",
     "ruby": "あさおかめぐみ",
     "kana": "アサオカメグミ",
-    "romaji": "asaokamegumi",
+    "romaji": [
+      "asaokamegumi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO21FUyJ",
     "spotify_artist_id": null,
@@ -1080,7 +1092,9 @@
     "name": "浅香唯",
     "ruby": "あさかゆい",
     "kana": "アサカユイ",
-    "romaji": "asakayui",
+    "romaji": [
+      "asakayui"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3N4VY4",
     "spotify_artist_id": null,
@@ -1100,7 +1114,9 @@
     "name": "朝倉さや",
     "ruby": "あさくらさや",
     "kana": "アサクラサヤ",
-    "romaji": "asakurasaya",
+    "romaji": [
+      "asakurasaya"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3UVnu8",
     "spotify_artist_id": null,
@@ -1120,7 +1136,9 @@
     "name": "麻倉未稀",
     "ruby": "あさくらみき",
     "kana": "アサクラミキ",
-    "romaji": "asakuramiki",
+    "romaji": [
+      "asakuramiki"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Ig1O2",
     "spotify_artist_id": null,
@@ -1140,7 +1158,9 @@
     "name": "杏沙子",
     "ruby": "あさこ",
     "kana": "アサコ",
-    "romaji": "asako",
+    "romaji": [
+      "asako"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v0EII",
     "spotify_artist_id": null,
