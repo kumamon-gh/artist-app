@@ -1,16 +1,27 @@
 [
   {
+    "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
+    "kana": "アイ",
+    "romaji": [
+      "ai"
+    ],
     "aliases": [
       "エーアイ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO01V7ja",
     "spotify_artist_id": "0aD7NQx7yauKlVDnqOxk6q",
+    "official_site": null,
+    "description": "AIの代表曲をまとめた公式のプレイリスト「This Is AI」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
   {
     "id": "artist-2",
