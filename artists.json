@@ -732,10 +732,12 @@
     "name": "赤い公園",
     "ruby": "あかいこうえん",
     "kana": "アカイコウエン",
-    "romaji": "akaikoen",
+    "romaji": [
+      "akaikoen"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3hpcHD",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "5ztM0WRyJguGFiLusqTBKs",
     "official_site": null,
     "description": "赤い公園の代表曲をまとめた公式のプレイリスト「This Is 赤い公園」",
     "tags": [
@@ -752,14 +754,17 @@
     "name": "赤い鳥",
     "ruby": "あかいとり",
     "kana": "アカイトリ",
-    "romaji": "akaitori",
+    "romaji": [
+      "akaitori"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3WZDiV",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "6GBiam0N6xsaAtsoqWvJE8",
     "official_site": null,
     "description": "赤い鳥の代表曲をまとめた公式のプレイリスト「This Is 赤い鳥」",
     "tags": [
       "バンド",
+      "J-POP",
       "歌謡曲"
     ],
     "status": "published",
@@ -772,16 +777,19 @@
     "name": "赤えんぴつ",
     "ruby": "あかえんぴつ",
     "kana": "アカエンピツ",
-    "romaji": "akaenpitsu",
+    "romaji": [
+      "akaenpitsu",
+    "akaenpitu"
+    ],
     "aliases": [
       "赤鉛筆"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO00zeZB",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "08nZAzlLuCOcYnl9WpMfsb",
     "official_site": null,
     "description": "赤えんぴつの代表曲をまとめた公式のプレイリスト「This Is 赤えんぴつ」",
     "tags": [
-      "デュオ/ペア",
+      "男性グループ",
       "邦楽"
     ],
     "status": "published",
@@ -799,11 +807,11 @@
     ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1GyKIT",
-    "spotify_artist_id": null,
+    "spotify_artist_id": "2VcWFvgGxVdma52qB5DSDw",
     "official_site": null,
     "description": "AKASAKIの代表曲をまとめた公式のプレイリスト「This Is AKASAKI」",
     "tags": [
-      "男性ボーカル/ソロ",
+      "男性ソロ",
       "J-POP"
     ],
     "status": "published",
@@ -816,7 +824,9 @@
     "name": "アカシック",
     "ruby": "あかしっく",
     "kana": "アカシック",
-    "romaji": "akashic",
+    "romaji": [
+      "akashic"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1CQAMN",
     "spotify_artist_id": null,
@@ -836,7 +846,12 @@
     "name": "赤西仁",
     "ruby": "あかにしじん",
     "kana": "アカニシジン",
-    "romaji": "akanishijin",
+    "romaji": [
+      "akanishijin",
+      "akanisijin",
+      "akanishizin",
+      "akanisizin"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO36dsD9",
     "spotify_artist_id": null,
@@ -856,7 +871,9 @@
     "name": "秋川雅史",
     "ruby": "あきかわまさふみ",
     "kana": "アキカワマサフミ",
-    "romaji": "akikawamasafumi",
+    "romaji": [
+      "akikawamasafumi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1VSgBb",
     "spotify_artist_id": null,
@@ -898,7 +915,9 @@
     "name": "秋庭豊",
     "ruby": "あきばゆたか",
     "kana": "アキバユタカ",
-    "romaji": "akibayutaka",
+    "romaji": [
+      "akibayutaka"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Ob9qc",
     "spotify_artist_id": null,
@@ -918,7 +937,10 @@
     "name": "秋元順子",
     "ruby": "あきもとじゅんこ",
     "kana": "アキモトジュンコ",
-    "romaji": "akimotojunko",
+    "romaji": [
+      "akimotojunko",
+      "akimotojyunko"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZZMFkf",
     "spotify_artist_id": null,
