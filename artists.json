@@ -269,7 +269,9 @@
     "name": "IDOLiSH7",
     "ruby": "あいどりっしゅせぶん",
     "kana": "アイドリッシュセブン",
-    "romaji": "idolish7",
+    "romaji": [
+      "idolish7"
+    ],
     "aliases": [
       "アイナナ"
     ],
@@ -291,7 +293,9 @@
     "name": "アイドリング!!!",
     "ruby": "あいどりんぐ",
     "kana": "アイドリング",
-    "romaji": "idoling",
+    "romaji": [
+      "idoling"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2O6ex2",
     "spotify_artist_id": "4MMquRKVnKJLWy1FW5vVKO",
@@ -311,7 +315,9 @@
     "name": "アイドルカレッジ",
     "ruby": "あいどるかれっじ",
     "kana": "アイドルカレッジ",
-    "romaji": "idolcollege",
+    "romaji": [
+      "idolcollege"
+    ],
     "aliases": [
       "アイカレ"
     ],
@@ -333,7 +339,9 @@
     "name": "アイナ・ジ・エンド",
     "ruby": "あいなじえんど",
     "kana": "アイナジエンド",
-    "romaji": "ainatheend",
+    "romaji": [
+      "ainatheend"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38adNu",
     "spotify_artist_id": "5k7KS34gxQbzdQaXWSOVKC",
@@ -353,7 +361,9 @@
     "name": "IVVY",
     "ruby": "あいびー",
     "kana": "アイビー",
-    "romaji": "ivvy",
+    "romaji": [
+      "ivvy"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1r4eT6",
     "spotify_artist_id": "2vt1pSDdswpATBUN6lPMre",
@@ -373,7 +383,9 @@
     "name": "あいみょん",
     "ruby": "あいみょん",
     "kana": "アイミョン",
-    "romaji": "aimyon",
+    "romaji": [
+      "aimyon"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38EC64",
     "spotify_artist_id": "5kVZa4lFUmAQlBogl1fkd6",
@@ -393,7 +405,9 @@
     "name": "IU",
     "ruby": "あいゆー",
     "kana": "アイユー",
-    "romaji": "iu",
+    "romaji": [
+      "iu"
+    ],
     "aliases": [
       "아이유"
     ],
@@ -416,7 +430,9 @@
     "name": "iLiFE!",
     "ruby": "あいらいふ",
     "kana": "アイライフ",
-    "romaji": "ilife",
+    "romaji": [
+      "ilife"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2XWWaj",
     "spotify_artist_id": "539GTPlYhFLCL6eh4jnbYy",
@@ -436,7 +452,9 @@
     "name": "Island",
     "ruby": "あいらんど",
     "kana": "アイランド",
-    "romaji": "island",
+    "romaji": [
+      "island"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2dRAY0",
     "spotify_artist_id": "3OyDvgIsQqiBBdVR5uSzuB",
@@ -456,14 +474,16 @@
     "name": "i☆Ris",
     "ruby": "あいりす",
     "kana": "アイリス",
-    "romaji": "i☆ris",
+    "romaji": [
+      "iris"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ifx0Q",
     "spotify_artist_id": "5AT0jKTq4D7IVlXsDscmQ1",
     "official_site": null,
     "description": "i☆Risの代表曲をまとめた公式のプレイリスト「This Is i☆Ris」",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
     ],
     "status": "published",
