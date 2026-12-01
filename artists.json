@@ -1,5 +1,55 @@
 [
   {
+    "name": "IVE",
+    "ruby": "あいぶ",
+    "aliases": [
+      "アイヴ",
+      "아이브"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX6pLfLmbGM3d",
+    "spotify_artist_id": "6RHTUrRF63xao58xh9FXYJ",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "I WiSH",
+    "ruby": "あいうぃっしゅ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2UniKg",
+    "spotify_artist_id": "4XdblOIqVvdJSX3e1zKRyZ",
+    "tags": [
+      "男女混成グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "INI",
+    "ruby": "あいえぬあい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4aFz6E",
+    "spotify_artist_id": "73kxDUq2Hl7Upy4o0yFxXv",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "IMP.",
+    "ruby": "アイエムピー",
+    "aliases": [
+      "インプ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ejFhq",
+    "spotify_artist_id": "2ahbTOVqWJKyj6TUXqFcf1",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
