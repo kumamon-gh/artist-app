@@ -1758,125 +1758,239 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1388",
     "name": "安部恭弘",
     "ruby": "あべやすひろ",
+    "kana": "アベヤスヒロ",
+    "romaji": [
+      "abeyasuhiro"
+    ],
     "aliases": [
       "安部やすひろ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32TIiD",
     "spotify_artist_id": "5bmZknkoIF6iJRvKRsMN7B",
+    "official_site": null,
+    "description": "安部恭弘の代表曲をまとめた公式のプレイリスト「This Is 安部恭弘」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1389",
     "name": "APOLLO",
     "ruby": "あぽろ",
+    "kana": "アポロ",
+    "romaji": [
+      "apollo"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2inwKV",
     "spotify_artist_id": "3W3Vp7LGhDnKmFsc8TftYb",
+    "official_site": null,
+    "description": "APOLLOの代表曲をまとめた公式のプレイリスト「This Is APOLLO」",
     "tags": [
       "男性ソロ",
       "邦楽"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1390",
     "name": "amazarashi",
     "ruby": "あまざらし",
+    "kana": "アマザラシ",
+    "romaji": [
+      "amazarashi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO44v4Aq",
     "spotify_artist_id": "6T4K8YuFc0JPDrYgABbxao",
+    "official_site": null,
+    "description": "amazarashiの代表曲をまとめた公式のプレイリスト「This Is amazarashi」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1391",
     "name": "天地真理",
     "ruby": "あまちまり",
+    "kana": "アマチマリ",
+    "romaji": [
+      "amachimari",
+      "amatimari"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3mwv4n",
     "spotify_artist_id": "5HZ36917KbcpewtJ2zOTcw",
+    "official_site": null,
+    "description": "天地真理の代表曲をまとめた公式のプレイリスト「This Is 天地真理」",
     "tags": [
       "女性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1392",
     "name": "天月",
     "ruby": "あまつき",
+    "kana": "アマツキ",
+    "romaji": [
+      "amatsuki",
+      "amatuki"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v4em4",
     "spotify_artist_id": "5WbJGPIGG5oCaVgMsfXZgu",
+    "official_site": null,
+    "description": "天月の代表曲をまとめた公式のプレイリスト「This Is 天月」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1393",
     "name": "天野月",
     "ruby": "あまのつき",
+    "kana": "アマノツキ",
+    "romaji": [
+      "amanotsuki",
+      "amanotuki"
+    ],
     "aliases": [
       "天野月子"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh",
     "spotify_artist_id": "7kB0Cgbgs32IvfllaWgJKV",
+    "official_site": null,
+    "description": "天野月の代表曲をまとめた公式のプレイリスト「This Is 天野月」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1394",
     "name": "雨良 Amala",
     "ruby": "あまら",
+    "kana": "アマラ",
+    "romaji": [
+      "amara",
+      "amala"
+    ],
     "aliases": [
       "あめら"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0nKQG9",
     "spotify_artist_id": "0KV9aMuLw3TDXZXBR1Fibl",
+    "official_site": null,
+    "description": "雨良 Amalaの代表曲をまとめた公式のプレイリスト「This Is 雨良 Amala」",
     "tags": [
       "ボカロP",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1395",
     "name": "あみん",
     "ruby": "あみん",
+    "kana": "アミン",
+    "romaji": [
+      "amin"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0vPAJT",
     "spotify_artist_id": "0Yl7iqZDKoqH1mtUrq1Qi0",
+    "official_site": null,
+    "description": "あみんの代表曲をまとめた公式のプレイリスト「This Is あみん」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1396",
     "name": "AMEFURASSHI",
     "ruby": "あめふらっし",
+    "kana": "アメフラッシ",
+    "romaji": [
+      "amefurasshi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO22jxC2",
     "spotify_artist_id": "3vmSN64D4uYxLbnniPtuoR",
+    "official_site": null,
+    "description": "AMEFURASSHIの代表曲をまとめた公式のプレイリスト「This Is AMEFURASSHI」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1397",
     "name": "AYA a.k.a. PANDA",
     "ruby": "あやえーけーえーぱんだ",
+    "kana": "アヤエーケーエーパンダ",
+    "romaji": [
+      "ayaakapanda"
+    ],
     "aliases": [
-"also known as",
-"あやぱんだ",
+      "also known as",
+      "あやぱんだ",
       "アヤアカパンダ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Xgzjc",
     "spotify_artist_id": "6H3niqx3EU1Cg14nMe0PhN",
+    "official_site": null,
+    "description": "AYA a.k.a. PANDAの代表曲をまとめた公式のプレイリスト「This Is AYA a.k.a. PANDA」",
     "tags": [
       "女性ソロ",
-"邦楽",
+      "邦楽",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
   {
     "id": "artist-85",
