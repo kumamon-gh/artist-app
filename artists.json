@@ -2224,210 +2224,125 @@
     "color": "#ffc863"
   },
   {
-    "id": "artist-95",
     "name": "アルカラ",
     "ruby": "あるから",
-    "kana": "アルカラ",
-    "romaji": "arukara",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO28B0oW",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "アルカラの代表曲をまとめた公式のプレイリスト「This Is アルカラ」",
+    "spotify_artist_id": "3FNVZovYeq27HeeJf3ogLU",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-96",
+{
     "name": "RCサクセション",
     "ruby": "あーるしーさくせしょん",
-    "kana": "アールシーサクセション",
-    "romaji": "rcsuccession",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0QkD6O",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "RCサクセションの代表曲をまとめた公式のプレイリスト「This Is RCサクセション」",
+    "spotify_artist_id": "1wpwIk5yi1Oy6zjjzF7ntw",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-97",
+{
     "name": "[Alexandros]",
     "ruby": "あれきさんどろす",
-    "kana": "アレキサンドロス",
-    "romaji": "alexandros",
-    "aliases": [
-      "ドロス"
-    ],
+    "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0JLqnD",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "[Alexandros]の代表曲をまとめた公式のプレイリスト「This Is [Alexandros]」",
+    "spotify_artist_id": "1luOe8HkZQ7zwuaO2wuJqI",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+    ]
   },
-  {
-    "id": "artist-98",
+{
     "name": "杏",
     "ruby": "あん",
-    "kana": "アン",
-    "romaji": "anne",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Ve4Ow",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "杏の代表曲をまとめた公式のプレイリスト「This Is 杏」",
+    "spotify_artist_id": "6DFoZlEPrlWz7bNXfNZr0i",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ffc863"
+    ]
   },
-  {
-    "id": "artist-99",
+{
     "name": "安斉かれん",
     "ruby": "あんざいかれん",
-    "kana": "アンザイカレン",
-    "romaji": "anzaikalen",
     "aliases": [
-      "安西かれん"
+      "安斎かれん",
+"安西かれん"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3CWBdt",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "安斉かれんの代表曲をまとめた公式のプレイリスト「This Is 安斉かれん」",
+    "spotify_artist_id": "69hIxBVhw5zdCXv01W3Mbd",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ffc862"
+    ]
   },
-  {
-    "id": "artist-100",
+{
     "name": "angela",
     "ruby": "あんじぇら",
-    "kana": "アンジェラ",
-    "romaji": "angela",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1B29M1",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "angelaの代表曲をまとめた公式のプレイリスト「This Is angela」",
+    "spotify_artist_id": "2M1CLA7j3jwJNs1s90nzdL",
     "tags": [
-      "デュオ/ペア",
+      "男女混成グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#16d1a6"
+    ]
   },
-  {
-    "id": "artist-101",
+{
     "name": "アンジェラ・アキ",
     "ruby": "あんじぇらあき",
-    "kana": "アンジェラアキ",
-    "romaji": "angelaaki",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4jDXw1",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "アンジェラ・アキの代表曲をまとめた公式のプレイリスト「This Is アンジェラ・アキ」",
+    "spotify_artist_id": "7if7UQ2RpiPgIvUkgomgR7",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f47e00"
+    ]
   },
-  {
-    "id": "artist-102",
+{
     "name": "アンジュルム",
     "ruby": "あんじゅるむ",
-    "kana": "アンジュルム",
-    "romaji": "angerme",
     "aliases": [
       "スマイレージ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PPHle",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "アンジュルムの代表曲をまとめた公式のプレイリスト「This Is アンジュルム」",
+    "spotify_artist_id": "6uHtmn2aE7qSTIvXLjfE0B",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f47e00"
+    ]
   },
-  {
-    "id": "artist-103",
+{
     "name": "安全地帯",
     "ruby": "あんぜんちたい",
-    "kana": "アンゼンチタイ",
-    "romaji": "anzenchitai",
-    "aliases": [],
+    "aliases": [
+"安地",
+"安置"
+],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO27Rz68",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "安全地帯の代表曲をまとめた公式のプレイリスト「This Is 安全地帯」",
+    "spotify_artist_id": "3EAqVJtaxnPcWYlHXkHcuC",
     "tags": [
       "バンド",
-      "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+      "J-POP",
+      "歌謡曲"
+    ]
   },
-  {
-    "id": "artist-104",
+{
     "name": "アンダーグラフ",
     "ruby": "あんだーぐらふ",
-    "kana": "アンダーグラフ",
-    "romaji": "undergraph",
-    "aliases": [],
+    "aliases": [
+"UG"
+],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1CxPsX",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "アンダーグラフの代表曲をまとめた公式のプレイリスト「This Is アンダーグラフ」",
+    "spotify_artist_id": "2Ox7XO5C0tbbk9pfZVDGA1",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#16d1a6"
+    ]
   },
   {
     "id": "artist-105",
