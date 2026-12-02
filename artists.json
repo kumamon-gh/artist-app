@@ -1055,124 +1055,236 @@
     "color": ""
   },
   {
+    "id": "artist-1358",
     "name": "アグネス・チャン",
     "ruby": "あぐねすちゃん",
+    "kana": "アグネスチャン",
+    "romaji": [
+      "agunesuchan",
+      "agunesutyan"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Mebe0",
     "spotify_artist_id": "34D1gINK6saexx2j9yXnG2",
+    "official_site": null,
+    "description": "アグネス・チャンの代表曲をまとめた公式のプレイリスト「This Is アグネス・チャン」",
     "tags": [
       "女性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1359",
     "name": "麻丘めぐみ",
     "ruby": "あさおかめぐみ",
+    "kana": "アサオカメグミ",
+    "romaji": [
+      "asaokamegumi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO21FUyJ",
     "spotify_artist_id": "3uikpkBLFRcFKyF0TH5iSC",
+    "official_site": null,
+    "description": "麻丘めぐみの代表曲をまとめた公式のプレイリスト「This Is 麻丘めぐみ」",
     "tags": [
       "女性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1360",
     "name": "浅香唯",
     "ruby": "あさかゆい",
+    "kana": "アサカユイ",
+    "romaji": [
+      "asakayui"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3N4VY4",
     "spotify_artist_id": "6q7VYbOYuldv0HBxlz1LPD",
+    "official_site": null,
+    "description": "浅香唯の代表曲をまとめた公式のプレイリスト「This Is 浅香唯」",
     "tags": [
       "女性ソロ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1361",
     "name": "朝倉さや",
     "ruby": "あさくらさや",
+    "kana": "アサクラサヤ",
+    "romaji": [
+      "asakurasaya"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3UVnu8",
     "spotify_artist_id": "6DaooYTL8BmVb55MqGiKYB",
+    "official_site": null,
+    "description": "朝倉さやの代表曲をまとめた公式のプレイリスト「This Is 朝倉さや」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1362",
     "name": "麻倉未稀",
     "ruby": "あさくらみき",
+    "kana": "アサクラミキ",
+    "romaji": [
+      "asakuramiki"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Ig1O2",
     "spotify_artist_id": "6i78fiwTmtgGhVeyQIdITv",
+    "official_site": null,
+    "description": "麻倉未稀の代表曲をまとめた公式のプレイリスト「This Is 麻倉未稀」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1363",
     "name": "杏沙子",
     "ruby": "あさこ",
+    "kana": "アサコ",
+    "romaji": [
+      "asako"
+    ],
     "aliases": [
       "あんさこ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v0EII",
     "spotify_artist_id": "5W5T6gpAEddvLwKsjgBhhO",
+    "official_site": null,
+    "description": "杏沙子の代表曲をまとめた公式のプレイリスト「This Is 杏沙子」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1364",
     "name": "浅田美代子",
     "ruby": "あさだみよこ",
+    "kana": "アサダミヨコ",
+    "romaji": [
+      "asadamiyoko"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2aOXpX",
     "spotify_artist_id": "3Jva2HCLhsCO3jFSXad6JY",
+    "official_site": null,
+    "description": "浅田美代子の代表曲をまとめた公式のプレイリスト「This Is 浅田美代子」",
     "tags": [
       "女性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1365",
     "name": "ASIAN KUNG-FU GENERATION",
     "ruby": "あじあんかんふーじぇねれーしょん",
+    "kana": "アジアンカンフージェネレーション",
+    "romaji": [
+      "asiankungfugeneration"
+    ],
     "aliases": [
       "アジカン",
       "AKG",
-"AKFG"
+      "AKFG"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0oQMfm",
     "spotify_artist_id": "0MK8l3nURwwQIjafvXoJJt",
+    "official_site": null,
+    "description": "ASIAN KUNG-FU GENERATIONの代表曲をまとめた公式のプレイリスト「This Is ASIAN KUNG-FU GENERATION」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1366",
     "name": "芦田愛菜",
     "ruby": "あしだまな",
+    "kana": "アシダマナ",
+    "romaji": [
+      "ashidamana",
+      "asidamana"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Qrn2E",
     "spotify_artist_id": "6vIb44giu9TY4lf4HpKuzm",
+    "official_site": null,
+    "description": "芦田愛菜の代表曲をまとめた公式のプレイリスト「This Is 芦田愛菜」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1367",
     "name": "Acid Black Cherry",
     "ruby": "あしっどぶらっくちぇりー",
+    "kana": "アシッドブラックチェリー",
+    "romaji": [
+      "acidblackcherry"
+    ],
     "aliases": [
       "ABC"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO49JmPZ",
     "spotify_artist_id": "71LKcHW1wWN6dbYWvsbQRh",
+    "official_site": null,
+    "description": "Acid Black Cherryの代表曲をまとめた公式のプレイリスト「This Is Acid Black Cherry」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
-  },  
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
+  },
   {
     "id": "artist-55",
     "name": "ACIDMAN",
