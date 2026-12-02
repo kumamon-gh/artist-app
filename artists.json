@@ -1520,129 +1520,242 @@
     "color": ""
   },
   {
+    "id": "artist-1378",
     "name": "Appare!",
     "ruby": "あっぱれ",
+    "kana": "アッパレ",
+    "romaji": [
+      "appare"
+    ],
     "aliases": [
       "天晴れ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1PLCfK",
     "spotify_artist_id": "3avXpwvPXKpP2AoUvd9pEe",
+    "official_site": null,
+    "description": "Appare!の代表曲をまとめた公式のプレイリスト「This Is Appare!」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1379",
     "name": "アップアップガールズ(仮)",
     "ruby": "あっぷあっぷがーるずかっこかり",
+    "kana": "アップアップガールズカッコカリ",
+    "romaji": [
+      "appuappugaaruzukakkokari"
+    ],
     "aliases": [
       "アプガ"
-],
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Ff6Q5",
     "spotify_artist_id": "4y3VgnCyFylFGTRf1ArDKE",
+    "official_site": null,
+    "description": "アップアップガールズ(仮)の代表曲をまとめた公式のプレイリスト「This Is アップアップガールズ(仮)」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1380",
     "name": "アップアップガールズ(2)",
     "ruby": "あっぷあっぷがーるずかっこにき",
+    "kana": "アップアップガールズカッコニキ",
+    "romaji": [
+      "appuappugaaruzukakkoniki"
+    ],
     "aliases": [
-"にきちゃん",
+      "にきちゃん",
       "アプガ2",
-"あぷがに",
-"アプガツー"
+      "あぷがに",
+      "アプガツー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3RwsYp",
     "spotify_artist_id": "6xvw6rS5kQf1zdhQshFDw0",
+    "official_site": null,
+    "description": "アップアップガールズ(2)の代表曲をまとめた公式のプレイリスト「This Is アップアップガールズ(2)」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1381",
     "name": "渥美二郎",
     "ruby": "あつみじろう",
+    "kana": "アツミジロウ",
+    "romaji": [
+      "atsumijirou",
+      "atumizirou"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0TDqdY",
     "spotify_artist_id": "1BTVwoXkNFQLZiOdKbKZM3",
+    "official_site": null,
+    "description": "渥美二郎の代表曲をまとめた公式のプレイリスト「This Is 渥美二郎」",
     "tags": [
       "男性ソロ",
       "演歌"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1382",
     "name": "adieu",
     "ruby": "あでゅー",
+    "kana": "アデュー",
+    "romaji": [
+      "adieu"
+    ],
     "aliases": [
       "アデュー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0BVY2g",
     "spotify_artist_id": "18tXnGJKmrSwXynnxWHy3Y",
+    "official_site": null,
+    "description": "adieuの代表曲をまとめた公式のプレイリスト「This Is adieu」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1383",
     "name": "Ado",
     "ruby": "あど",
+    "kana": "アド",
+    "romaji": [
+      "ado"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3KZGYU",
     "spotify_artist_id": "6mEQK9m2krja6X1cfsAjfl",
+    "official_site": null,
+    "description": "Adoの代表曲をまとめた公式のプレイリスト「This Is Ado」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1384",
     "name": "A夏目",
     "ruby": "あなつめ",
+    "kana": "アナツメ",
+    "romaji": [
+      "anatsume",
+      "anatume"
+    ],
     "aliases": [
       "エーなつめ"
-],
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1yyprB",
     "spotify_artist_id": "2HUc3XMRhQi0UBcSGGa0mH",
+    "official_site": null,
+    "description": "A夏目の代表曲をまとめた公式のプレイリスト「This Is A夏目」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1385",
     "name": "ano",
     "ruby": "あの",
+    "kana": "アノ",
+    "romaji": [
+      "ano"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4zlze9",
     "spotify_artist_id": "7Il739Q5W4yJUYC3hfnX6z",
+    "official_site": null,
+    "description": "anoの代表曲をまとめた公式のプレイリスト「This Is ano」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1386",
     "name": "安倍なつみ",
     "ruby": "あべなつみ",
+    "kana": "アベナツミ",
+    "romaji": [
+      "abenatsumi",
+      "abenatumi"
+    ],
     "aliases": [
       "なっち"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1xpsPi",
     "spotify_artist_id": "2G0vb4GYHFO8mIy9uGjQ4k",
+    "official_site": null,
+    "description": "安倍なつみの代表曲をまとめた公式のプレイリスト「This Is 安倍なつみ」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1387",
     "name": "阿部真央",
     "ruby": "あべまお",
+    "kana": "アベマオ",
+    "romaji": [
+      "abemao"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32fWEw",
     "spotify_artist_id": "5ajce5LoM5SK6a6zzyF4My",
+    "official_site": null,
+    "description": "阿部真央の代表曲をまとめた公式のプレイリスト「This Is 阿部真央」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
   {
     "id": "artist-75",
