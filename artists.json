@@ -2461,127 +2461,238 @@
     "color": ""
   },
   {
+    "id": "artist-1418",
     "name": "androp",
     "ruby": "あんどろっぷ",
+    "kana": "アンドロップ",
+    "romaji": [
+      "androp"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4mxMLk",
     "spotify_artist_id": "7n437ZdDaCzqjJDJ7WmbyX",
+    "official_site": null,
+    "description": "andropの代表曲をまとめた公式のプレイリスト「This Is androp」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
-    "name": "Anly",
-    "ruby": "あんりぃ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3gXeJq",
-    "spotify_artist_id": "5yJK9kmUG5wPAPDfaaandz",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
+  {
+    "id": "artist-1420",
     "name": "杏里",
     "ruby": "あんり",
+    "kana": "アンリ",
+    "romaji": [
+      "anri"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0fN0QF",
     "spotify_artist_id": "0xGtOrmB2hnrNRLG3vhpSo",
+    "official_site": null,
+    "description": "杏里の代表曲をまとめた公式のプレイリスト「This Is 杏里」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1419",
+    "name": "Anly",
+    "ruby": "あんりぃ",
+    "kana": "アンリィ",
+    "romaji": [
+      "anly"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3gXeJq",
+    "spotify_artist_id": "5yJK9kmUG5wPAPDfaaandz",
+    "official_site": null,
+    "description": "Anlyの代表曲をまとめた公式のプレイリスト「This Is Anly」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
+  },
+  {
+    "id": "artist-1421",
     "name": "アン・ルイス",
     "ruby": "あんるいす",
+    "kana": "アンルイス",
+    "romaji": [
+      "anruisu"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kFvOL",
     "spotify_artist_id": "0FMOVRQ8hFs1COI4IGwQuO",
+    "official_site": null,
+    "description": "アン・ルイスの代表曲をまとめた公式のプレイリスト「This Is アン・ルイス」",
     "tags": [
       "女性ソロ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1422",
     "name": "飯島真理",
     "ruby": "いいじままり",
+    "kana": "イイジママリ",
+    "romaji": [
+      "iijimamari",
+      "iizimamari"
+    ],
     "aliases": [
-"まりン"
-],
+      "まりン"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO03vTjT",
     "spotify_artist_id": "0dhvGf9gL3XEeRleaJ3xij",
+    "official_site": null,
+    "description": "飯島真理の代表曲をまとめた公式のプレイリスト「This Is 飯島真理」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1423",
     "name": "家入レオ",
     "ruby": "いえいりれお",
+    "kana": "イエイリレオ",
+    "romaji": [
+      "ieirireo"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO16J7Lu",
     "spotify_artist_id": "1XErHyc10VN8bfGKma1Yyc",
+    "official_site": null,
+    "description": "家入レオの代表曲をまとめた公式のプレイリスト「This Is 家入レオ」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1424",
     "name": "YeLLOW Generation",
     "ruby": "いえろーじぇねれーしょん",
+    "kana": "イエロージェネレーション",
+    "romaji": [
+      "yellowgeneration"
+    ],
     "aliases": [
       "イエジェネ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ybSKZ",
     "spotify_artist_id": "12gxozvsHyIrtWaF4c3MjT",
+    "official_site": null,
+    "description": "YeLLOW Generationの代表曲をまとめた公式のプレイリスト「This Is YeLLOW Generation」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1425",
     "name": "¥ellow Bucks",
     "ruby": "いえろーばっくす",
+    "kana": "イエローバックス",
+    "romaji": [
+      "ellowbucks"
+    ],
     "aliases": [
       "Yellow Bucks",
-"YB",
-"¥B"
+      "YB",
+      "¥B"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0VDrhv",
     "spotify_artist_id": "1Fe6FA7A57suR2KAaERpqH",
+    "official_site": null,
+    "description": "¥ellow Bucksの代表曲をまとめた公式のプレイリスト「This Is ¥ellow Bucks」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1426",
     "name": "Yellow Magic Orchestra",
     "ruby": "いえろーまじっくおーけすとら",
+    "kana": "イエローマジックオーケストラ",
+    "romaji": [
+      "yellowmagicorchestra"
+    ],
     "aliases": [
       "YMO"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1zDOLg",
     "spotify_artist_id": "2JIf5JxI3ypOSfrfNIIMQE",
+    "official_site": null,
+    "description": "Yellow Magic Orchestraの代表曲をまとめた公式のプレイリスト「This Is Yellow Magic Orchestra」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1427",
     "name": "YEN TOWN BAND",
     "ruby": "いぇんたうんばんど",
+    "kana": "イェンタウンバンド",
+    "romaji": [
+      "yentownband"
+    ],
     "aliases": [
       "YTB"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0BfTyi",
     "spotify_artist_id": "17mconkVcXRH2OR3vM7uuz",
+    "official_site": null,
+    "description": "YEN TOWN BANDの代表曲をまとめた公式のプレイリスト「This Is YEN TOWN BAND」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
   {
     "id": "artist-115",
