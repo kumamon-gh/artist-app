@@ -1993,123 +1993,235 @@
     "color": ""
   },
   {
+    "id": "artist-1398",
     "name": "絢香",
     "ruby": "あやか",
+    "kana": "アヤカ",
+    "romaji": [
+      "ayaka"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO19K0u3",
     "spotify_artist_id": "22FsmLO3ZyvgWBy5QbfcQi",
+    "official_site": null,
+    "description": "絢香の代表曲をまとめた公式のプレイリスト「This Is 絢香」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1399",
     "name": "Ayase",
     "ruby": "あやせ",
+    "kana": "アヤセ",
+    "romaji": [
+      "ayase"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO13pcY2",
     "spotify_artist_id": "1S8OQ9SqlLdD9l4paaZMuZ",
+    "official_site": null,
+    "description": "Ayaseの代表曲をまとめた公式のプレイリスト「This Is Ayase」",
     "tags": [
-"男性ソロ",
+      "男性ソロ",
       "ボカロP",
-"その他",
+      "その他",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1400",
     "name": "AYANE",
     "ruby": "あやね",
+    "kana": "アヤネ",
+    "romaji": [
+      "ayane"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1T3nuH",
     "spotify_artist_id": "3fYxdxiuKlZYMW9Pma6UBM",
+    "official_site": null,
+    "description": "AYANEの代表曲をまとめた公式のプレイリスト「This Is AYANE」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1401",
     "name": "鮎川麻弥",
     "ruby": "あゆかわまみ",
+    "kana": "アユカワマミ",
+    "romaji": [
+      "ayukawamami"
+    ],
     "aliases": [
       "あゆかわまや"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0yKNY5",
     "spotify_artist_id": "13chEUM1L3zoaoZ2UI1WpM",
+    "official_site": null,
+    "description": "鮎川麻弥の代表曲をまとめた公式のプレイリスト「This Is 鮎川麻弥」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1402",
     "name": "荒井由実",
     "ruby": "あらいゆみ",
+    "kana": "アライユミ",
+    "romaji": [
+      "araiyumi"
+    ],
     "aliases": [
       "ユーミン",
-"松任谷由実"
+      "松任谷由実"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v1KUM",
     "spotify_artist_id": "5W7F9IM2vsR9EDCk5T2Uqz",
+    "official_site": null,
+    "description": "荒井由実の代表曲をまとめた公式のプレイリスト「This Is 荒井由実」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1403",
     "name": "新垣結衣",
     "ruby": "あらがきゆい",
+    "kana": "アラガキユイ",
+    "romaji": [
+      "aragakiyui"
+    ],
     "aliases": [
       "ガッキー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3xtOXC",
     "spotify_artist_id": "60cIghPNfJZNrZpyKKfObj",
+    "official_site": null,
+    "description": "新垣結衣の代表曲をまとめた公式のプレイリスト「This Is 新垣結衣」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1404",
     "name": "荒木一郎",
     "ruby": "あらきいちろう",
+    "kana": "アラキイチロウ",
+    "romaji": [
+      "arakiichirou",
+      "arakiitirou"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3vKmSx",
     "spotify_artist_id": "5XjQvkEv5aNFEaazxnVXyD",
+    "official_site": null,
+    "description": "荒木一郎の代表曲をまとめた公式のプレイリスト「This Is 荒木一郎」",
     "tags": [
       "男性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1405",
     "name": "嵐",
     "ruby": "あらし",
+    "kana": "アラシ",
+    "romaji": [
+      "arashi",
+      "arasi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO16Vg9v",
     "spotify_artist_id": "1XYuC1vxinTjHCNd5clB8C",
+    "official_site": null,
+    "description": "嵐の代表曲をまとめた公式のプレイリスト「This Is 嵐」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1406",
     "name": "RSP",
     "ruby": "あーるえすぴー",
+    "kana": "アールエスピー",
+    "romaji": [
+      "rsp"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qa6go",
     "spotify_artist_id": "5O2mC2Qd9HSGuisFTl1FM8",
+    "official_site": null,
+    "description": "RSPの代表曲をまとめた公式のプレイリスト「This Is RSP」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1407",
     "name": "ARCANA PROJECT",
     "ruby": "あるかなぷろじぇくと",
+    "kana": "アルカナプロジェクト",
+    "romaji": [
+      "arcanaproject"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1LtqUA",
     "spotify_artist_id": "33nBmWfW7J3vL487uRL8Cz",
+    "official_site": null,
+    "description": "ARCANA PROJECTの代表曲をまとめた公式のプレイリスト「This Is ARCANA PROJECT」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
   {
     "id": "artist-95",
