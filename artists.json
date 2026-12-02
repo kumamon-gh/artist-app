@@ -2224,125 +2224,241 @@
     "color": "#ffc863"
   },
   {
+    "id": "artist-1408",
     "name": "アルカラ",
     "ruby": "あるから",
+    "kana": "アルカラ",
+    "romaji": [
+      "arukara"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO28B0oW",
     "spotify_artist_id": "3FNVZovYeq27HeeJf3ogLU",
+    "official_site": null,
+    "description": "アルカラの代表曲をまとめた公式のプレイリスト「This Is アルカラ」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1409",
     "name": "RCサクセション",
     "ruby": "あーるしーさくせしょん",
+    "kana": "アールシーサクセション",
+    "romaji": [
+      "aarushiisakuseshon",
+      "aarusiisakusesyon",
+      "rc"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0QkD6O",
     "spotify_artist_id": "1wpwIk5yi1Oy6zjjzF7ntw",
+    "official_site": null,
+    "description": "RCサクセションの代表曲をまとめた公式のプレイリスト「This Is RCサクセション」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1410",
     "name": "[Alexandros]",
     "ruby": "あれきさんどろす",
+    "kana": "アレキサンドロス",
+    "romaji": [
+      "alexandros"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0JLqnD",
     "spotify_artist_id": "1luOe8HkZQ7zwuaO2wuJqI",
+    "official_site": null,
+    "description": "[Alexandros]の代表曲をまとめた公式のプレイリスト「This Is [Alexandros]」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1411",
     "name": "杏",
     "ruby": "あん",
+    "kana": "アン",
+    "romaji": [
+      "an"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Ve4Ow",
     "spotify_artist_id": "6DFoZlEPrlWz7bNXfNZr0i",
+    "official_site": null,
+    "description": "杏の代表曲をまとめた公式のプレイリスト「This Is 杏」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1412",
     "name": "安斉かれん",
     "ruby": "あんざいかれん",
+    "kana": "アンザイカレン",
+    "romaji": [
+      "anzaikaren"
+    ],
     "aliases": [
       "安斎かれん",
-"安西かれん"
+      "安西かれん"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3CWBdt",
     "spotify_artist_id": "69hIxBVhw5zdCXv01W3Mbd",
+    "official_site": null,
+    "description": "安斉かれんの代表曲をまとめた公式のプレイリスト「This Is 安斉かれん」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1413",
     "name": "angela",
     "ruby": "あんじぇら",
+    "kana": "アンジェラ",
+    "romaji": [
+      "angela"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1B29M1",
     "spotify_artist_id": "2M1CLA7j3jwJNs1s90nzdL",
+    "official_site": null,
+    "description": "angelaの代表曲をまとめた公式のプレイリスト「This Is angela」",
     "tags": [
       "男女混成グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1414",
     "name": "アンジェラ・アキ",
     "ruby": "あんじぇらあき",
+    "kana": "アンジェラアキ",
+    "romaji": [
+      "anjeraaki",
+      "anzeraaki"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4jDXw1",
     "spotify_artist_id": "7if7UQ2RpiPgIvUkgomgR7",
+    "official_site": null,
+    "description": "アンジェラ・アキの代表曲をまとめた公式のプレイリスト「This Is アンジェラ・アキ」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1415",
     "name": "アンジュルム",
     "ruby": "あんじゅるむ",
+    "kana": "アンジュルム",
+    "romaji": [
+      "anjurumu",
+      "anzyurumu"
+    ],
     "aliases": [
       "スマイレージ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PPHle",
     "spotify_artist_id": "6uHtmn2aE7qSTIvXLjfE0B",
+    "official_site": null,
+    "description": "アンジュルムの代表曲をまとめた公式のプレイリスト「This Is アンジュルム」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1416",
     "name": "安全地帯",
     "ruby": "あんぜんちたい",
+    "kana": "アンゼンチタイ",
+    "romaji": [
+      "anzenchitai",
+      "anzentitai"
+    ],
     "aliases": [
-"安地",
-"安置"
-],
+      "安地",
+      "安置"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO27Rz68",
     "spotify_artist_id": "3EAqVJtaxnPcWYlHXkHcuC",
+    "official_site": null,
+    "description": "安全地帯の代表曲をまとめた公式のプレイリスト「This Is 安全地帯」",
     "tags": [
       "バンド",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1417",
     "name": "アンダーグラフ",
     "ruby": "あんだーぐらふ",
+    "kana": "アンダーグラフ",
+    "romaji": [
+      "andaagurafu",
+      "andaagurahu"
+    ],
     "aliases": [
-"UG"
-],
+      "UG"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1CxPsX",
     "spotify_artist_id": "2Ox7XO5C0tbbk9pfZVDGA1",
+    "official_site": null,
+    "description": "アンダーグラフの代表曲をまとめた公式のプレイリスト「This Is アンダーグラフ」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
   {
     "id": "artist-105",
