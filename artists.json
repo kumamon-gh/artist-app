@@ -2695,122 +2695,234 @@
     "color": "#fde64f"
   },
   {
+    "id": "artist-1428",
     "name": "IOSYS",
     "ruby": "いおしす",
+    "kana": "イオシス",
+    "romaji": [
+      "iosys"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4lBZPs",
     "spotify_artist_id": "7lw3txgTpihF2On2QVtldq",
+    "official_site": null,
+    "description": "IOSYSの代表曲をまとめた公式のプレイリスト「This Is IOSYS」",
     "tags": [
       "その他",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1429",
     "name": "五十嵐浩晃",
     "ruby": "いがらしひろあき",
+    "kana": "イガラシヒロアキ",
+    "romaji": [
+      "igarashihiroaki",
+      "igarasihiroaki"
+    ],
     "aliases": [
-"五十嵐ひろあき"
-],
+      "五十嵐ひろあき"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3IuBoJ",
     "spotify_artist_id": "6ivkFznCYVOgtXtGHmcwl3",
+    "official_site": null,
+    "description": "五十嵐浩晃の代表曲をまとめた公式のプレイリスト「This Is 五十嵐浩晃」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1430",
     "name": "E-girls",
     "ruby": "いーがーるず",
+    "kana": "イーガールズ",
+    "romaji": [
+      "egirls"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3UG6SM",
     "spotify_artist_id": "6CKN3GUiWMrESH1RKn3ecz",
+    "official_site": null,
+    "description": "E-girlsの代表曲をまとめた公式のプレイリスト「This Is E-girls」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1431",
     "name": "いぎなり東北産",
     "ruby": "いぎなりとうほくさん",
+    "kana": "イギナリトウホクサン",
+    "romaji": [
+      "iginaritouhokusan"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1YfVRu",
     "spotify_artist_id": "3oCvBi7xfOIEo0ZC494uV6",
+    "official_site": null,
+    "description": "いぎなり東北産の代表曲をまとめた公式のプレイリスト「This Is いぎなり東北産」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1432",
     "name": "いきものがかり",
     "ruby": "いきものがかり",
+    "kana": "イキモノガカリ",
+    "romaji": [
+      "ikimonogakari"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wnJH4",
     "spotify_artist_id": "5YneEA2nLtAhkD5t2769lZ",
+    "official_site": null,
+    "description": "いきものがかりの代表曲をまとめた公式のプレイリスト「This Is いきものがかり」",
     "tags": [
       "男女混成グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1433",
     "name": "生田絵梨花",
     "ruby": "いくたえりか",
+    "kana": "イクタエリカ",
+    "romaji": [
+      "ikutaerika"
+    ],
     "aliases": [
       "生田えりか"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0LFPr4",
     "spotify_artist_id": "1oFBCL5yLMgZBoXHsiE4JR",
+    "official_site": null,
+    "description": "生田絵梨花の代表曲をまとめた公式のプレイリスト「This Is 生田絵梨花」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1434",
     "name": "幾田りら",
     "ruby": "いくたりら",
+    "kana": "イクタリラ",
+    "romaji": [
+      "ikutarira"
+    ],
     "aliases": [
       "ikura"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0MWcnf",
     "spotify_artist_id": "1qM11R4ylJyQiPJ0DffE9z",
+    "official_site": null,
+    "description": "幾田りらの代表曲をまとめた公式のプレイリスト「This Is 幾田りら」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1435",
     "name": "イクマあきら",
     "ruby": "いくまあきら",
+    "kana": "イクマアキラ",
+    "romaji": [
+      "ikumaakira"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4aATh8",
     "spotify_artist_id": "73cIxsH0SC7MW9vHlLpkQV",
+    "official_site": null,
+    "description": "イクマあきらの代表曲をまとめた公式のプレイリスト「This Is イクマあきら」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1436",
     "name": "池田聡",
     "ruby": "いけださとし",
+    "kana": "イケダサトシ",
+    "romaji": [
+      "ikedasatoshi",
+      "ikedasatosi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO46sOSU",
     "spotify_artist_id": "6WkHx5NUEa8hlSvfYoS9TF",
+    "official_site": null,
+    "description": "池田聡の代表曲をまとめた公式のプレイリスト「This Is 池田聡」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1437",
     "name": "=LOVE",
     "ruby": "いこーるらぶ",
+    "kana": "イコールラブ",
+    "romaji": [
+      "equallove"
+    ],
     "aliases": [
       "イコラブ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ii17q",
     "spotify_artist_id": "1j2WhcTW00Zd2SjFYsJVc6",
+    "official_site": null,
+    "description": "=LOVEの代表曲をまとめた公式のプレイリスト「This Is =LOVE」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
   {
     "id": "artist-125",
