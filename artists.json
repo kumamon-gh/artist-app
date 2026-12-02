@@ -2461,208 +2461,127 @@
     "color": ""
   },
   {
-    "id": "artist-105",
     "name": "androp",
     "ruby": "あんどろっぷ",
-    "kana": "アンドロップ",
-    "romaji": "androp",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4mxMLk",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "andropの代表曲をまとめた公式のプレイリスト「This Is androp」",
+    "spotify_artist_id": "7n437ZdDaCzqjJDJ7WmbyX",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+    ]
   },
-  {
-    "id": "artist-107",
+{
     "name": "Anly",
-    "ruby": "あんり",
-    "kana": "アンリ",
-    "romaji": "anly",
+    "ruby": "あんりぃ",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3gXeJq",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "Anlyの代表曲をまとめた公式のプレイリスト「This Is Anly」",
+    "spotify_artist_id": "5yJK9kmUG5wPAPDfaaandz",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fea42a"
+    ]
   },
-  {
-    "id": "artist-106",
+{
     "name": "杏里",
     "ruby": "あんり",
-    "kana": "アンリ",
-    "romaji": "anri",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0fN0QF",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "杏里の代表曲をまとめた公式のプレイリスト「This Is 杏里」",
+    "spotify_artist_id": "0xGtOrmB2hnrNRLG3vhpSo",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#95c90d"
+    ]
   },
-  {
-    "id": "artist-108",
+{
     "name": "アン・ルイス",
     "ruby": "あんるいす",
-    "kana": "アンルイス",
-    "romaji": "annlewis",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kFvOL",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "アン・ルイスの代表曲をまとめた公式のプレイリスト「This Is アン・ルイス」",
+    "spotify_artist_id": "0FMOVRQ8hFs1COI4IGwQuO",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
+      "J-POP",
       "歌謡曲"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ffc863"
+    ]
   },
-  {
-    "id": "artist-109",
+{
     "name": "飯島真理",
     "ruby": "いいじままり",
-    "kana": "イイジママリ",
-    "romaji": "iijimamari",
-    "aliases": [],
+    "aliases": [
+"まりン"
+],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO03vTjT",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "飯島真理の代表曲をまとめた公式のプレイリスト「This Is 飯島真理」",
+    "spotify_artist_id": "0dhvGf9gL3XEeRleaJ3xij",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+    ]
   },
-  {
-    "id": "artist-110",
+{
     "name": "家入レオ",
     "ruby": "いえいりれお",
-    "kana": "イエイリレオ",
-    "romaji": "ieirileo",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO16J7Lu",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "家入レオの代表曲をまとめた公式のプレイリスト「This Is 家入レオ」",
+    "spotify_artist_id": "1XErHyc10VN8bfGKma1Yyc",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f036a5"
+    ]
   },
-  {
-    "id": "artist-111",
+{
     "name": "YeLLOW Generation",
     "ruby": "いえろーじぇねれーしょん",
-    "kana": "イエロージェネレーション",
-    "romaji": "yellowgeneration",
     "aliases": [
       "イエジェネ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ybSKZ",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "YeLLOW Generationの代表曲をまとめた公式のプレイリスト「This Is YeLLOW Generation」",
+    "spotify_artist_id": "12gxozvsHyIrtWaF4c3MjT",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#16d1a6"
+    ]
   },
-  {
-    "id": "artist-112",
+{
     "name": "¥ellow Bucks",
     "ruby": "いえろーばっくす",
-    "kana": "イエローバックス",
-    "romaji": "¥ellowbucks",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0VDrhv",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "¥ellow Bucksの代表曲をまとめた公式のプレイリスト「This Is ¥ellow Bucks」",
-    "tags": [
-      "男性ボーカル/ソロ",
-      "J-POP"
+    "aliases": [
+      "Yellow Bucks",
+"YB",
+"¥B"
     ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0VDrhv",
+    "spotify_artist_id": "1Fe6FA7A57suR2KAaERpqH",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-113",
+{
     "name": "Yellow Magic Orchestra",
     "ruby": "いえろーまじっくおーけすとら",
-    "kana": "イエローマジックオーケストラ",
-    "romaji": "yellowmagicorchestra",
     "aliases": [
       "YMO"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1zDOLg",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "Yellow Magic Orchestraの代表曲をまとめた公式のプレイリスト「This Is Yellow Magic Orchestra」",
+    "spotify_artist_id": "2JIf5JxI3ypOSfrfNIIMQE",
     "tags": [
-      "バンド",
-      "邦楽"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f036a4"
+      "男性グループ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-114",
+{
     "name": "YEN TOWN BAND",
-    "ruby": "いえんたうんばんど",
-    "kana": "イエンタウンバンド",
-    "romaji": "yentownband",
-    "aliases": [],
+    "ruby": "いぇんたうんばんど",
+    "aliases": [
+      "YTB"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0BfTyi",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "YEN TOWN BANDの代表曲をまとめた公式のプレイリスト「This Is YEN TOWN BAND」",
+    "spotify_artist_id": "17mconkVcXRH2OR3vM7uuz",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fde54f"
+    ]
   },
   {
     "id": "artist-115",
