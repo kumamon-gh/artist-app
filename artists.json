@@ -1967,7 +1967,7 @@
   },
   {
     "id": "artist-1397",
-    "name": "AYA a.k.a. PANDA",
+    "name": "AYA A.K.A. PANDA",
     "ruby": "あやえーけーえーぱんだ",
     "kana": "アヤエーケーエーパンダ",
     "romaji": [
@@ -1981,7 +1981,7 @@
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Xgzjc",
     "spotify_artist_id": "6H3niqx3EU1Cg14nMe0PhN",
     "official_site": null,
-    "description": "AYA a.k.a. PANDAの代表曲をまとめた公式のプレイリスト「This Is AYA a.k.a. PANDA」",
+    "description": "AYA A.K.A. PANDAの代表曲をまとめた公式のプレイリスト「This Is AYA a.k.a. PANDA」",
     "tags": [
       "女性ソロ",
       "邦楽",
@@ -2648,7 +2648,7 @@
   },
   {
     "id": "artist-1426",
-    "name": "Yellow Magic Orchestra",
+    "name": "YELLOW MAGIC ORCHESTRA",
     "ruby": "いえろーまじっくおーけすとら",
     "kana": "イエローマジックオーケストラ",
     "romaji": [
@@ -2660,7 +2660,7 @@
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1zDOLg",
     "spotify_artist_id": "2JIf5JxI3ypOSfrfNIIMQE",
     "official_site": null,
-    "description": "Yellow Magic Orchestraの代表曲をまとめた公式のプレイリスト「This Is Yellow Magic Orchestra」",
+    "description": "YELLOW MAGIC ORCHESTRAの代表曲をまとめた公式のプレイリスト「This Is Yellow Magic Orchestra」",
     "tags": [
       "男性グループ",
       "J-POP"
@@ -2695,206 +2695,122 @@
     "color": "#fde64f"
   },
   {
-    "id": "artist-115",
     "name": "IOSYS",
     "ruby": "いおしす",
-    "kana": "イオシス",
-    "romaji": "iosys",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4lBZPs",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "IOSYSの代表曲をまとめた公式のプレイリスト「This Is IOSYS」",
+    "spotify_artist_id": "7lw3txgTpihF2On2QVtldq",
     "tags": [
-      "男性グループ/ユニット",
-      "邦楽"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+      "その他",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-116",
+{
     "name": "五十嵐浩晃",
     "ruby": "いがらしひろあき",
-    "kana": "イガラシヒロアキ",
-    "romaji": "igarashihiroaki",
     "aliases": [
-      "五十嵐ひろあき"
-    ],
+"五十嵐ひろあき"
+],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3IuBoJ",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "五十嵐浩晃の代表曲をまとめた公式のプレイリスト「This Is 五十嵐浩晃」",
+    "spotify_artist_id": "6ivkFznCYVOgtXtGHmcwl3",
     "tags": [
-      "男性ボーカル/ソロ",
+      "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#16d1a6"
+    ]
   },
-  {
-    "id": "artist-117",
+{
     "name": "E-girls",
     "ruby": "いーがーるず",
-    "kana": "イーガールズ",
-    "romaji": "e-girls",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3UG6SM",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "E-girlsの代表曲をまとめた公式のプレイリスト「This Is E-girls」",
+    "spotify_artist_id": "6CKN3GUiWMrESH1RKn3ecz",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+    ]
   },
-  {
-    "id": "artist-118",
+{
     "name": "いぎなり東北産",
     "ruby": "いぎなりとうほくさん",
-    "kana": "イギナリトウホクサン",
-    "romaji": "iginaritohokusan",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1YfVRu",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "いぎなり東北産の代表曲をまとめた公式のプレイリスト「This Is いぎなり東北産」",
+    "spotify_artist_id": "3oCvBi7xfOIEo0ZC494uV6",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+    ]
   },
-  {
-    "id": "artist-119",
+{
     "name": "いきものがかり",
     "ruby": "いきものがかり",
-    "kana": "イキモノガカリ",
-    "romaji": "ikimonogakari",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wnJH4",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "いきものがかりの代表曲をまとめた公式のプレイリスト「This Is いきものがかり」",
+    "spotify_artist_id": "5YneEA2nLtAhkD5t2769lZ",
     "tags": [
-      "デュオ/ペア",
+      "男女混成グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fde54f"
+    ]
   },
-  {
-    "id": "artist-120",
+{
     "name": "生田絵梨花",
     "ruby": "いくたえりか",
-    "kana": "イクタエリカ",
-    "romaji": "ikutaerika",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0LFPr4",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "生田絵梨花の代表曲をまとめた公式のプレイリスト「This Is 生田絵梨花」",
-    "tags": [
-      "女性ボーカル/ソロ",
-      "J-POP"
+    "aliases": [
+      "生田えりか"
     ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ff7163"
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0LFPr4",
+    "spotify_artist_id": "1oFBCL5yLMgZBoXHsiE4JR",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-121",
+{
     "name": "幾田りら",
     "ruby": "いくたりら",
-    "kana": "イクタリラ",
-    "romaji": "ikutalilas",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0MWcnf",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "幾田りらの代表曲をまとめた公式のプレイリスト「This Is 幾田りら」",
-    "tags": [
-      "女性ボーカル/ソロ",
-      "J-POP"
+    "aliases": [
+      "ikura"
     ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#16d1a6"
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0MWcnf",
+    "spotify_artist_id": "1qM11R4ylJyQiPJ0DffE9z",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-122",
+{
     "name": "イクマあきら",
     "ruby": "いくまあきら",
-    "kana": "イクマアキラ",
-    "romaji": "ikumaakira",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4aATh8",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "イクマあきらの代表曲をまとめた公式のプレイリスト「This Is イクマあきら」",
+    "spotify_artist_id": "73cIxsH0SC7MW9vHlLpkQV",
     "tags": [
-      "男性ボーカル/ソロ",
+      "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#16d1a6"
+    ]
   },
-  {
-    "id": "artist-123",
+{
     "name": "池田聡",
     "ruby": "いけださとし",
-    "kana": "イケダサトシ",
-    "romaji": "ikedasatoshi",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO46sOSU",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "池田聡の代表曲をまとめた公式のプレイリスト「This Is 池田聡」",
+    "spotify_artist_id": "6WkHx5NUEa8hlSvfYoS9TF",
     "tags": [
-      "男性ボーカル/ソロ",
+      "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ffc862"
+    ]
   },
-  {
-    "id": "artist-124",
+{
     "name": "=LOVE",
     "ruby": "いこーるらぶ",
-    "kana": "イコールラブ",
-    "romaji": "=love",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ii17q",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "=LOVEの代表曲をまとめた公式のプレイリスト「This Is =LOVE」",
-    "tags": [
-      "女性グループ/ユニット",
-      "J-POP"
+    "aliases": [
+      "イコラブ"
     ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ii17q",
+    "spotify_artist_id": "1j2WhcTW00Zd2SjFYsJVc6",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
   },
   {
     "id": "artist-125",
