@@ -1286,125 +1286,238 @@
     "color": "#fec863"
   },
   {
+    "id": "artist-1368",
     "name": "ACIDMAN",
     "ruby": "あしっどまん",
+    "kana": "アシッドマン",
+    "romaji": [
+      "acidman"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0gYqFy",
     "spotify_artist_id": "0zEbGW70TQHSOf4Ip1oeVn",
+    "official_site": null,
+    "description": "ACIDMANの代表曲をまとめた公式のプレイリスト「This Is ACIDMAN」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1369",
     "name": "AZU",
     "ruby": "あず",
+    "kana": "アズ",
+    "romaji": [
+      "azu"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO33qiaZ",
     "spotify_artist_id": "5cfwQHc25w8JNzcXfxLNy5",
+    "official_site": null,
+    "description": "AZUの代表曲をまとめた公式のプレイリスト「This Is AZU」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1370",
     "name": "ASKA",
     "ruby": "あすか",
+    "kana": "アスカ",
+    "romaji": [
+      "aska"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wkSlk",
     "spotify_artist_id": "5YisC3plS6fF010vtGUSdu",
+    "official_site": null,
+    "description": "ASKAの代表曲をまとめた公式のプレイリスト「This Is ASKA」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1371",
     "name": "東野純直",
     "ruby": "あずまのすみただ",
+    "kana": "アズマノスミタダ",
+    "romaji": [
+      "azumanosumitada"
+    ],
     "aliases": [
       "東野すみなお",
       "ひがしのすみなお",
-"ひがしのすみただ"
+      "ひがしのすみただ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Qt2EO",
     "spotify_artist_id": "4QIC8bQUoHTgJrlEqoBm0W",
+    "official_site": null,
+    "description": "東野純直の代表曲をまとめた公式のプレイリスト「This Is 東野純直」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1372",
     "name": "asmi",
     "ruby": "あすみ",
+    "kana": "アスミ",
+    "romaji": [
+      "asmi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hIyt6",
     "spotify_artist_id": "3UY1KK0iXeC0mpaK0ltFza",
+    "official_site": null,
+    "description": "asmiの代表曲をまとめた公式のプレイリスト「This Is asmi」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1373",
     "name": "足立佳奈",
     "ruby": "あだちかな",
+    "kana": "アダチカナ",
+    "romaji": [
+      "adachikana",
+      "adatikana"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO44qWlj",
     "spotify_artist_id": "6SY4uTql6IMmzbAJH9oAsJ",
+    "official_site": null,
+    "description": "足立佳奈の代表曲をまとめた公式のプレイリスト「This Is 足立佳奈」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1374",
     "name": "新しい学校のリーダーズ",
     "ruby": "あたらしいがっこうのりーだーず",
+    "kana": "アタラシイガッコウノリーダーズ",
+    "romaji": [
+      "atarashiigakkounoriidaazu",
+      "atarasiigakkounoriidaazu"
+    ],
     "aliases": [
       "AG",
       "リダズ"
-],
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2OZck1",
     "spotify_artist_id": "4OfU76YhPU04wlmbVFFgTJ",
+    "official_site": null,
+    "description": "新しい学校のリーダーズの代表曲をまとめた公式のプレイリスト「This Is 新しい学校のリーダーズ」",
     "tags": [
       "女性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1375",
     "name": "あたらよ",
     "ruby": "あたらよ",
+    "kana": "アタラヨ",
+    "romaji": [
+      "atarayo"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1t70qY",
     "spotify_artist_id": "2yRnjWtHzmDELwYaUiX0Yh",
+    "official_site": null,
+    "description": "あたらよの代表曲をまとめた公式のプレイリスト「This Is あたらよ」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1376",
     "name": "中孝介",
     "ruby": "あたりこうすけ",
+    "kana": "アタリコウスケ",
+    "romaji": [
+      "atarikousuke"
+    ],
     "aliases": [
       "なかこうすけ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4fmUrM",
     "spotify_artist_id": "7b8ldacdKpE3AtFaXQu1AG",
+    "official_site": null,
+    "description": "中孝介の代表曲をまとめた公式のプレイリスト「This Is 中孝介」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1377",
     "name": "梓みちよ",
     "ruby": "あづさみちよ",
+    "kana": "アヅサミチヨ",
+    "romaji": [
+      "azusamichiyo",
+      "azusamitiyo"
+    ],
     "aliases": [
       "あずさみちよ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3mHC7g",
     "spotify_artist_id": "5Ii2mXp0ylXqmRcJwXHD9i",
+    "official_site": null,
+    "description": "梓みちよの代表曲をまとめた公式のプレイリスト「This Is 梓みちよ」",
     "tags": [
       "女性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-02",
+    "updated_date": "2026-12-02",
+    "color": ""
   },
   {
     "id": "artist-65",
