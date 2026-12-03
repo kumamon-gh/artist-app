@@ -3399,121 +3399,233 @@
     "color": ""
   },
   {
+    "id": "artist-1458",
     "name": "五輪真弓",
     "ruby": "いつわまゆみ",
+    "kana": "イツワマユミ",
+    "romaji": [
+      "itsuwamayumi",
+      "ituwamayumi"
+    ],
     "aliases": [
       "五輪まゆみ",
       "ごりんまゆみ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1mxfnO",
     "spotify_artist_id": "2nVXKyk0tpwNNdD8BBcqvH",
+    "official_site": null,
+    "description": "五輪真弓の代表曲をまとめた公式のプレイリスト「This Is 五輪真弓」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1459",
     "name": "いとうかなこ",
     "ruby": "いとうかなこ",
+    "kana": "イトウカナコ",
+    "romaji": [
+      "itoukanako"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1fXXtm",
     "spotify_artist_id": "2d12dVIZQZk9CKhEsezaoN",
+    "official_site": null,
+    "description": "いとうかなこの代表曲をまとめた公式のプレイリスト「This Is いとうかなこ」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1460",
     "name": "伊藤咲子",
     "ruby": "いとうさきこ",
+    "kana": "イトウサキコ",
+    "romaji": [
+      "itousakiko"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3LikLh",
     "spotify_artist_id": "6n9DtUCcCmRS4Lge7Ckpqo",
+    "official_site": null,
+    "description": "伊藤咲子の代表曲をまとめた公式のプレイリスト「This Is 伊藤咲子」",
     "tags": [
       "女性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1461",
     "name": "伊藤さやか",
     "ruby": "いとうさやか",
+    "kana": "イトウサヤカ",
+    "romaji": [
+      "itousayaka"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3LEodL",
     "spotify_artist_id": "6nKujzNF0kB0rt5ybWy0Qc",
+    "official_site": null,
+    "description": "伊藤さやかの代表曲をまとめた公式のプレイリスト「This Is 伊藤さやか」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1462",
     "name": "伊東ゆかり",
     "ruby": "いとうゆかり",
+    "kana": "イトウユカリ",
+    "romaji": [
+      "itouyukari"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ax4A0",
     "spotify_artist_id": "169DGunGY07QDcCJk0Tbe8",
+    "official_site": null,
+    "description": "伊東ゆかりの代表曲をまとめた公式のプレイリスト「This Is 伊東ゆかり」",
     "tags": [
       "女性ソロ",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1463",
     "name": "伊藤由奈",
     "ruby": "いとうゆな",
+    "kana": "イトウユナ",
+    "romaji": [
+      "itouyuna"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0gqzSM",
     "spotify_artist_id": "0yKgtrXFlFG2rbA5vamkC5",
+    "official_site": null,
+    "description": "伊藤由奈の代表曲をまとめた公式のプレイリスト「This Is 伊藤由奈」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1464",
     "name": "伊藤蘭",
     "ruby": "いとうらん",
+    "kana": "イトウラン",
+    "romaji": [
+      "itouran"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2MWHPh",
     "spotify_artist_id": "4KRqPsYKtYo44aNpJf0Db2",
+    "official_site": null,
+    "description": "伊藤蘭の代表曲をまとめた公式のプレイリスト「This Is 伊藤蘭」",
     "tags": [
       "女性ソロ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1465",
     "name": "稲垣潤一",
     "ruby": "いながきじゅんいち",
+    "kana": "イナガキジュンイチ",
+    "romaji": [
+      "inagakijunichi",
+      "inagakizyuniti"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4qI3hO",
     "spotify_artist_id": "7tZ4vIF5bfR7cI1VOVPvpy",
+    "official_site": null,
+    "description": "稲垣潤一の代表曲をまとめた公式のプレイリスト「This Is 稲垣潤一」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1466",
     "name": "175R",
     "ruby": "いなごらいだー",
+    "kana": "イナゴライダー",
+    "romaji": [
+      "175r"
+    ],
     "aliases": [
       "イナゴアール"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2l4Ius",
     "spotify_artist_id": "40y1P1mpPSpiRxL5LDv6aI",
+    "official_site": null,
+    "description": "175Rの代表曲をまとめた公式のプレイリスト「This Is 175R」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1467",
     "name": "因幡晃",
     "ruby": "いなばあきら",
+    "kana": "イナバアキラ",
+    "romaji": [
+      "inabaakira"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0O0ta2",
     "spotify_artist_id": "1sy2mmwbQ06Vziecs9pLTF",
+    "official_site": null,
+    "description": "因幡晃の代表曲をまとめた公式のプレイリスト「This Is 因幡晃」",
     "tags": [
       "男性ソロ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-03",
+    "updated_date": "2026-12-03",
+    "color": ""
   },
   {
     "id": "artist-887",
