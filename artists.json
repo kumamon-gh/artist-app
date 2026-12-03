@@ -3164,208 +3164,126 @@
     "color": "#e5ad89"
   },
   {
-    "id": "artist-135",
     "name": "izna",
     "ruby": "いずな",
-    "kana": "イズナ",
-    "romaji": "izna",
     "aliases": [
+"いづな",
       "이즈나"
     ],
-    "url": null,
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "iznaの代表曲をまとめた公式のプレイリスト「This Is izna」",
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3VMIYA",
+    "spotify_artist_id": "6EB5QC7lGAu7bSuWQ416d4",
     "tags": [
-      "女性グループ/ユニット",
-      "K-POP"
-    ],
-    "status": "draft",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e935b0"
+      "女性グループ",
+      "K-POP",
+"海外アーティスト"
+    ]
   },
-  {
-    "id": "artist-136",
+{
     "name": "泉谷しげる",
     "ruby": "いずみやしげる",
-    "kana": "イズミヤシゲル",
-    "romaji": "izumiyashigeru",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1fKxZJ",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "泉谷しげるの代表曲をまとめた公式のプレイリスト「This Is 泉谷しげる」",
+    "spotify_artist_id": "2cEudNpRawXl3CAGMNYsLS",
     "tags": [
-      "男性ボーカル/ソロ",
-      "邦楽"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#95c90d"
+      "男性ソロ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-137",
+{
     "name": "板野友美",
     "ruby": "いたのともみ",
-    "kana": "イタノトモミ",
-    "romaji": "itanotomomi",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1KF2ck",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "板野友美の代表曲をまとめた公式のプレイリスト「This Is 板野友美」",
-    "tags": [
-      "女性ボーカル/ソロ",
-      "J-POP"
+    "aliases": [
+      "ともちん"
     ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fea42a"
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1KF2ck",
+    "spotify_artist_id": "321nhiiH5SXtp1UQ8441au",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-138",
+{
     "name": "市川由紀乃",
     "ruby": "いちかわゆきの",
-    "kana": "イチカワユキノ",
-    "romaji": "ichikawayukino",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO005fZ7",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "市川由紀乃の代表曲をまとめた公式のプレイリスト「This Is 市川由紀乃」",
+    "spotify_artist_id": "07zD2XvyztLvcgnACZExoN",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "演歌"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fea42a"
+    ]
   },
-  {
-    "id": "artist-139",
+{
     "name": "164",
     "ruby": "いちろくよん",
-    "kana": "イチロクヨン",
-    "romaji": "164",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Ap3vW",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "164の代表曲をまとめた公式のプレイリスト「This Is 164」",
-    "tags": [
-      "男性ボーカル/ソロ",
-      "J-POP"
+    "aliases": [
+      "ひゃくろくじゅうよん"
     ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f036a4"
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Ap3vW",
+    "spotify_artist_id": "4q1k4Y6SroqGJopNP90hYQ",
+    "tags": [
+      "ボカロP",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-140",
+{
     "name": "五木ひろし",
     "ruby": "いつきひろし",
-    "kana": "イツキヒロシ",
-    "romaji": "itsukihiroshi",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0CNwpO",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "五木ひろしの代表曲をまとめた公式のプレイリスト「This Is 五木ひろし」",
+    "spotify_artist_id": "19UvGbujplb8Ra8xV5yeds",
     "tags": [
-      "男性ボーカル/ソロ",
-      "演歌"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+      "男性ソロ",
+      "演歌",
+      "歌謡曲"
+    ]
   },
-  {
-    "id": "artist-141",
+{
     "name": "IS:SUE",
     "ruby": "いっしゅ",
-    "kana": "イッシュ",
-    "romaji": "is:sue",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2xyw7j",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "IS:SUEの代表曲をまとめた公式のプレイリスト「This Is IS:SUE」",
+    "spotify_artist_id": "4lhRqhIMRnKrmZkEAlxkCw",
     "tags": [
-      "女性グループ/ユニット",
+      "女性グループ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+    ]
   },
-  {
-    "id": "artist-142",
+{
     "name": "弌誠",
     "ruby": "いっせい",
-    "kana": "イッセイ",
-    "romaji": "issei",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO41kJ9L",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "弌誠の代表曲をまとめた公式のプレイリスト「This Is 弌誠」",
+    "spotify_artist_id": "6NOuhUhXshepSHcBqwwZJt",
     "tags": [
-      "男性ボーカル/ソロ",
+      "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fde54f"
+    ]
   },
-  {
-    "id": "artist-143",
+{
     "name": "ITZY",
     "ruby": "いっち",
-    "kana": "イッチ",
-    "romaji": "itzy",
     "aliases": [
       "있지"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX7ZHn4SQHDIn",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "ITZYの代表曲をまとめた公式のプレイリスト「This Is ITZY」",
+    "spotify_artist_id": "2KC9Qb60EaY0kW4eH68vr3",
     "tags": [
-      "女性グループ/ユニット",
-      "K-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#a9c361"
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ]
   },
-  {
-    "id": "artist-144",
+{
     "name": "一風堂",
     "ruby": "いっぷうどう",
-    "kana": "イップウドウ",
-    "romaji": "ippu-do",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Osb85",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "一風堂の代表曲をまとめた公式のプレイリスト「This Is 一風堂」",
+    "spotify_artist_id": "6spBI2ueYjGHoTzRJ9fcAR",
     "tags": [
       "バンド",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fea42a"
+    ]
   },
   {
     "id": "artist-145",
