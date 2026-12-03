@@ -3627,213 +3627,122 @@
     "updated_date": "2026-12-03",
     "color": "#ffc863"
   },
-  {
-    "id": "artist-887",
+{
     "name": "稲葉浩志",
-    "ruby": "いなばこうじ",
-    "kana": "イナバコウジ",
-    "romaji": [
-      "inabakouji",
-      "inabakouzi"
-    ],
+    "ruby": "いなばこうし",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0jTC81",
     "spotify_artist_id": "0EvnQ89Ry2DPyn2xYAH9Ls",
-    "official_site": null,
-    "description": "稲葉浩志の代表曲をまとめた公式のプレイリスト「This Is 稲葉浩志」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-11-18",
-    "updated_date": "2026-11-18",
-    "color": "#f79bd2"
+    ]
   },
-  {
-    "id": "artist-155",
+{
     "name": "井上あずみ",
     "ruby": "いのうえあずみ",
-    "kana": "イノウエアズミ",
-    "romaji": "inoueazumi",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1WudlC",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "井上あずみの代表曲をまとめた公式のプレイリスト「This Is 井上あずみ」",
+    "spotify_artist_id": "3lG7z36cCcA64i1S4CBgqp",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f37e00"
+    ]
   },
-  {
-    "id": "artist-156",
+{
     "name": "井上苑子",
     "ruby": "いのうえそのこ",
-    "kana": "イノウエソノコ",
-    "romaji": "inouesonoko",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO49rDLP",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "井上苑子の代表曲をまとめた公式のプレイリスト「This Is 井上苑子」",
+    "spotify_artist_id": "71hQB5jxdNiHk5gzZRhicQ",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+    ]
   },
-  {
-    "id": "artist-157",
+{
     "name": "井上大輔",
     "ruby": "いのうえだいすけ",
-    "kana": "イノウエダイスケ",
-    "romaji": "inouedaisuke",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1VOpUM",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "井上大輔の代表曲をまとめた公式のプレイリスト「This Is 井上大輔」",
+    "spotify_artist_id": "3kyDvSFMl3B0U59KuJUB5g",
     "tags": [
-      "男性ボーカル/ソロ",
-      "歌謡曲"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+      "男性ソロ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-158",
+{
     "name": "井上陽水",
     "ruby": "いのうえようすい",
-    "kana": "イノウエヨウスイ",
-    "romaji": "inoueyosui",
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2HwrzW",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "井上陽水の代表曲をまとめた公式のプレイリスト「This Is 井上陽水」",
+    "spotify_artist_id": "4BQT8wAPy5SGtRnfstMzbA",
     "tags": [
-      "男性ボーカル/ソロ",
+      "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#f89bd2"
+    ]
   },
-  {
-    "id": "artist-159",
+{
     "name": "井上芳雄",
     "ruby": "いのうえよしお",
-    "kana": "イノウエヨシオ",
-    "romaji": "inoueyoshio",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0uAjZL",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "井上芳雄の代表曲をまとめた公式のプレイリスト「This Is 井上芳雄」",
-    "tags": [
-      "男性ボーカル/ソロ",
-      "邦楽"
+    "aliases": [
+      "井上よしお"
     ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ffc862"
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0uAjZL",
+    "spotify_artist_id": "0WgVF1Mknyhy5PjTOKmolM",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
   },
-  {
-    "id": "artist-160",
+{
     "name": "Eve",
     "ruby": "いぶ",
-    "kana": "イブ",
-    "romaji": "eve",
-    "aliases": [],
+    "aliases": [
+      "イヴ"
+],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO316IZa",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "Eveの代表曲をまとめた公式のプレイリスト「This Is Eve」",
+    "spotify_artist_id": "58oPVy7oihAEXE0Ott6JOf",
     "tags": [
-      "男性ボーカル/ソロ",
+      "ボカロP",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#ffc862"
+    ]
   },
-  {
-    "id": "artist-161",
+{
     "name": "EPEX",
-    "ruby": "いぺっくす",
-    "kana": "イペックス",
-    "romaji": "epex",
+    "ruby": "いーぺっくす",
     "aliases": [
       "이펙스"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2tcd2y",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "EPEXの代表曲をまとめた公式のプレイリスト「This Is EPEX」",
+    "spotify_artist_id": "4e2umhzNHTSeQnSCWPN0uT",
     "tags": [
-      "男性グループ/ユニット",
-      "K-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#e4ac89"
+      "男性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ]
   },
-  {
-    "id": "artist-1255",
+{
     "name": "今市隆二",
     "ruby": "いまいちりゅうじ",
-    "kana": "イマイチリュウジ",
-    "romaji": [
-      "imaichiryuuji",
-      "imaitiryuuzi"
-    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO499NqE",
     "spotify_artist_id": "70OLJdY31J0j1JgNcLsvSc",
-    "official_site": null,
-    "description": "今市隆二の代表曲をまとめた公式のプレイリスト「This Is 今市隆二」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-11-29",
-    "updated_date": "2026-11-29",
-    "color": "#e5ac89"
+    ]
   },
-  {
-    "id": "artist-162",
+{
     "name": "今井美樹",
     "ruby": "いまいみき",
-    "kana": "イマイミキ",
-    "romaji": "Imai Miki",
-    "aliases": [],
+    "aliases": [ ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3AlKLy",
-    "spotify_artist_id": null,
-    "official_site": null,
-    "description": "今井美樹の代表曲をまとめた公式のプレイリスト「This Is 今井美樹」",
+    "spotify_artist_id": "64Y8hjY7esLUC8ucjtHYwZ",
     "tags": [
-      "女性ボーカル/ソロ",
+      "女性ソロ",
       "J-POP"
-    ],
-    "status": "published",
-    "added_date": "2026-04-27",
-    "updated_date": "2026-04-27",
-    "color": "#fea42a"
+    ]
   },
   {
     "id": "artist-163",
