@@ -3858,122 +3858,233 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1478",
     "name": "今井優子",
     "ruby": "いまいゆうこ",
+    "kana": "イマイユウコ",
+    "romaji": [
+      "imaiyuuko"
+    ],
     "aliases": [
       "今井ゆうこ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2VjSa4",
     "spotify_artist_id": "4YMuXk2Q6sKh3ZBorVDwA6",
+    "official_site": null,
+    "description": "今井優子の代表曲をまとめた公式のプレイリスト「This Is 今井優子」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1479",
     "name": "imase",
     "ruby": "いませ",
+    "kana": "イマセ",
+    "romaji": [
+      "imase"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RWBWx",
     "spotify_artist_id": "4TaSvnT5o4REFwhqfrmK27",
+    "official_site": null,
+    "description": "imaseの代表曲をまとめた公式のプレイリスト「This Is imase」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1480",
     "name": "いよわ",
     "ruby": "いよわ",
+    "kana": "イヨワ",
+    "romaji": [
+      "iyowa"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Go38A",
     "spotify_artist_id": "1fSVE9lefGUq0ZGexaMWMU",
+    "official_site": null,
+    "description": "いよわの代表曲をまとめた公式のプレイリスト「This Is いよわ」",
     "tags": [
       "ボカロP",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1481",
     "name": "iri",
     "ruby": "いり",
+    "kana": "イリ",
+    "romaji": [
+      "iri"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0KxYOR",
     "spotify_artist_id": "1mN9lPKzTRTOop4u7S1Uy9",
+    "official_site": null,
+    "description": "iriの代表曲をまとめた公式のプレイリスト「This Is iri」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1482",
     "name": "illion",
     "ruby": "いりおん",
+    "kana": "イリオン",
+    "romaji": [
+      "illion"
+    ],
     "aliases": [
       "野田洋次郎",
-"のだようじろう"
+      "のだようじろう"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42aqlV",
     "spotify_artist_id": "6PcCgi0ladfogWN4ZEAwn1",
+    "official_site": null,
+    "description": "illionの代表曲をまとめた公式のプレイリスト「This Is illion」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1483",
     "name": "イルカ",
     "ruby": "いるか",
+    "kana": "イルカ",
+    "romaji": [
+      "iruka"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pyqyY",
     "spotify_artist_id": "5N1X0nepldoU4h73rk4J7j",
+    "official_site": null,
+    "description": "イルカの代表曲をまとめた公式のプレイリスト「This Is イルカ」",
     "tags": [
       "女性ソロ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1484",
     "name": "いれいす",
     "ruby": "いれいす",
+    "kana": "イレイス",
+    "romaji": [
+      "ireisu"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0978eB",
     "spotify_artist_id": "0mAjhSSPDLbVaBpSXGJDbu",
+    "official_site": null,
+    "description": "いれいすの代表曲をまとめた公式のプレイリスト「This Is いれいす」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1485",
     "name": "岩崎宏美",
     "ruby": "いわさきひろみ",
+    "kana": "イワサキヒロミ",
+    "romaji": [
+      "iwasakihiromi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4hezA8",
     "spotify_artist_id": "7ef2Bdyd1lXJmutAbN4ZyO",
+    "official_site": null,
+    "description": "岩崎宏美の代表曲をまとめた公式のプレイリスト「This Is 岩崎宏美」",
     "tags": [
       "女性ソロ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1486",
     "name": "岩崎良美",
     "ruby": "いわさきよしみ",
+    "kana": "イワサキヨシミ",
+    "romaji": [
+      "iwasakiyoshimi",
+      "iwasakiyosimi"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4mfSWJ",
     "spotify_artist_id": "7mAczrzrX3yC9yix8DM1YV",
+    "official_site": null,
+    "description": "岩崎良美の代表曲をまとめた公式のプレイリスト「This Is 岩崎良美」",
     "tags": [
       "女性ソロ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1487",
     "name": "indigo la End",
     "ruby": "いんでぃごらえんど",
+    "kana": "インディゴラエンド",
+    "romaji": [
+      "indigolaend"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1clwyD",
     "spotify_artist_id": "26ZBeXl5Gqr3TAv2itmyCU",
+    "official_site": null,
+    "description": "indigo la Endの代表曲をまとめた公式のプレイリスト「This Is indigo la End」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
   {
     "id": "artist-173",
