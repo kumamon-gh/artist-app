@@ -4087,107 +4087,195 @@
     "color": ""
   },
   {
+    "id": "artist-1488",
     "name": "INFINITY16",
     "ruby": "いんふぃにてぃしっくすてぃーん",
+    "kana": "インフィニティシックスティーン",
+    "romaji": [
+      "infinity16"
+    ],
     "aliases": [
       "インフィニティ16"
-],
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO36AtSQ",
     "spotify_artist_id": "5hvasLxUvRusaACBxd4gDm",
+    "official_site": null,
+    "description": "INFINITY16の代表曲をまとめた公式のプレイリスト「This Is INFINITY16」",
     "tags": [
       "その他",
       "J-POP",
-"邦楽"
-    ]
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1489",
     "name": "UA",
     "ruby": "うーあ",
+    "kana": "ウーア",
+    "romaji": [
+      "ua"
+    ],
     "aliases": [
       "ユーエー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2n8l8F",
     "spotify_artist_id": "43XHGbWVe5qKVCuI0HMep0",
+    "official_site": null,
+    "description": "UAの代表曲をまとめた公式のプレイリスト「This Is UA」",
     "tags": [
       "女性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1490",
     "name": "VAMPS",
     "ruby": "ゔぁんぷす",
+    "kana": "ヴァンプス",
+    "romaji": [
+      "vamps"
+    ],
     "aliases": [
       "バンプス"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0dRAyu",
     "spotify_artist_id": "0utgKNVmlFL9Hp1bAMfDzF",
+    "official_site": null,
+    "description": "VAMPSの代表曲をまとめた公式のプレイリスト「This Is VAMPS」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1491",
     "name": "vividboooy",
     "ruby": "ゔぃゔぃっどぼーい",
+    "kana": "ヴィヴィッドボーイ",
+    "romaji": [
+      "vividboooy"
+    ],
     "aliases": [
       "ビビッドボーイ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1y8PTC",
     "spotify_artist_id": "2HdFwTHtgBqm7EdJsViK6F",
+    "official_site": null,
+    "description": "vividboooyの代表曲をまとめた公式のプレイリスト「This Is vividboooy」",
     "tags": [
       "男性ソロ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1492",
     "name": "WINNER",
     "ruby": "うぃなー",
+    "kana": "ウィナー",
+    "romaji": [
+      "winner"
+    ],
     "aliases": [
       "위너"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3jOBhe",
     "spotify_artist_id": "5DuzBeOgFwViFcv00Q5PFb",
+    "official_site": null,
+    "description": "WINNERの代表曲をまとめた公式のプレイリスト「This Is WINNER」",
     "tags": [
       "男性グループ",
       "K-POP",
       "海外アーティスト"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1493",
     "name": "WEAVER",
     "ruby": "うぃーばー",
+    "kana": "ウィーバー",
+    "romaji": [
+      "weaver"
+    ],
     "aliases": [
       "ウェーバー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0bNodg",
     "spotify_artist_id": "0r2CfjmaWc0FMbbmsb4zgD",
+    "official_site": null,
+    "description": "WEAVERの代表曲をまとめた公式のプレイリスト「This Is WEAVER」",
     "tags": [
       "バンド",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1494",
     "name": "Wink",
     "ruby": "うぃんく",
+    "kana": "ウィンク",
+    "romaji": [
+      "wink"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2mPmHi",
     "spotify_artist_id": "43sb4bVUPB5mWHAsm9bdT5",
+    "official_site": null,
+    "description": "Winkの代表曲をまとめた公式のプレイリスト「This Is Wink」",
     "tags": [
       "女性グループ",
       "J-POP",
       "歌謡曲"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
-{
+  {
+    "id": "artist-1495",
     "name": "w-inds.",
     "ruby": "うぃんず",
+    "kana": "ウィンズ",
+    "romaji": [
+      "winds"
+    ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1GdSVx",
     "spotify_artist_id": "2UEnhov0KDPYU2dmGUjfcn",
+    "official_site": null,
+    "description": "w-inds.の代表曲をまとめた公式のプレイリスト「This Is w-inds.」",
     "tags": [
       "男性グループ",
       "J-POP"
-    ]
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
   {
     "id": "artist-204",
