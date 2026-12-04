@@ -1,5 +1,19 @@
 [
   {
+    "name": "AKINO with bless4",
+    "ruby": "あきのうぃずぶれすふぉー",
+    "aliases": [
+"AKINO from bless4",
+"アキノフロムブレスフォー"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wJ5Yk",
+    "spotify_artist_id": "4jUxrlyv1d5I4Zw4gN72P8",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -896,17 +910,20 @@
   },
   {
     "id": "artist-1351",
-    "name": "AKINO",
-    "ruby": "あきの",
-    "kana": "アキノ",
+    "name": "AKINO from bless4",
+    "ruby": "あきのふろむぶれすふぉー",
+    "kana": "アキノフロムブレスフォー",
     "romaji": [
-      "akino"
+      "akinofrombless4"
     ],
-    "aliases": [],
+    "aliases": [
+      "AKINO with bless4",
+      "アキノウィズブレスフォー"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO18EvPd",
     "spotify_artist_id": "20RpnyBvpyBQVSABHEokTd",
     "official_site": null,
-    "description": "AKINOの代表曲をまとめた公式のプレイリスト「This Is AKINO」",
+    "description": "AKINO from bless4の代表曲をまとめた公式のプレイリスト「This Is AKINO from bless4」",
     "tags": [
       "女性ソロ",
       "J-POP"
@@ -3960,6 +3977,12 @@
       "のだようじろう"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42aqlV",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ": "野田洋次郎"
+    },
     "spotify_artist_id": "6PcCgi0ladfogWN4ZEAwn1",
     "official_site": null,
     "description": "illionの代表曲をまとめた公式のプレイリスト「This Is illion」",
@@ -19538,9 +19561,17 @@
       "nodayouzirou"
     ],
     "aliases": [
-      "野田洋二郎"
+      "野田洋二郎",
+      "illion",
+      "イリオン"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42aqlV"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42aqlV": "illion"
+    },
     "spotify_artist_id": "1HAuPdrX1EKL7rtAdb1ZQY",
     "official_site": null,
     "description": "野田洋次郎の代表曲をまとめた公式のプレイリスト「This Is 野田洋次郎」",
