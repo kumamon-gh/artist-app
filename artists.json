@@ -5629,7 +5629,8 @@
     ],
     "aliases": [
       "エイマー",
-      "アイマー"
+      "アイマー",
+      "アイメア"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO02uS96",
     "spotify_artist_id": "0bAsR2unSRpn6BQPEnNlZm",
@@ -22695,18 +22696,18 @@
   },
   {
     "id": "artist-975",
-    "name": "藤井風",
-    "ruby": "ふじいかぜ",
-    "kana": "フジイカゼ",
+    "name": "藤井風-Fujii Kaze-",
+    "ruby": "ふじいかぜふじいかぜ",
+    "kana": "フジイカゼフジイカゼ",
     "romaji": [
-      "fujiikaze",
+      "fujiikazefujiikaze",
       "huziikaze"
     ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWSgrQDsmAXok",
     "spotify_artist_id": "6bDWAcdtVR3WHz2xtiIPUi",
     "official_site": null,
-    "description": "藤井風の代表曲をまとめた公式のプレイリスト「This Is 藤井風」",
+    "description": "藤井風-Fujii Kaze-の代表曲をまとめた公式のプレイリスト「This Is 藤井風-Fujii Kaze-」",
     "tags": [
       "男性ソロ",
       "J-POP"
