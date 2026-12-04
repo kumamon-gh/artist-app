@@ -910,6 +910,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO18EvPd"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO18EvPd": "#fec863"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO18EvPd": "AKINO from bless4"
     },
@@ -923,7 +926,7 @@
     "status": "published",
     "added_date": "2026-12-04",
     "updated_date": "2026-12-04",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1351",
@@ -941,6 +944,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wJ5Yk"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wJ5Yk": "#fe7163"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wJ5Yk": "AKINO with bless4"
     },
@@ -1550,6 +1556,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1JguyC"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1JguyC": "#f89bd2"
+    },
     "spotify_artist_id": "5Ii2mXp0ylXqmRcJwXHD9i",
     "official_site": null,
     "description": "梓みちよの代表曲をまとめた公式のプレイリスト「This Is 梓みちよ」",
@@ -2144,6 +2153,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ZCGRG"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ZCGRG": "#e4ac89"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ZCGRG": "松任谷由実"
     },
@@ -2449,6 +2461,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2h3j8j"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2h3j8j": "#e5ad89"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2h3j8j": "スマイレージ"
     },
@@ -4019,6 +4034,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ": "#f036a5"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ": "野田洋次郎"
     },
@@ -19612,6 +19630,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42aqlV"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42aqlV": "#e4ac89"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42aqlV": "illion"
     },
@@ -19625,7 +19646,7 @@
     "status": "published",
     "added_date": "2026-12-04",
     "updated_date": "2026-12-04",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-843",
@@ -24802,6 +24823,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v1KUM"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v1KUM": "#ffc863"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v1KUM": "荒井由実"
     },
