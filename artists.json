@@ -1,18 +1,5 @@
 [
   {
-    "name": "野田洋次郎",
-    "ruby": "のだようじろう",
-    "aliases": [
-"野田洋二郎"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ",
-    "spotify_artist_id": "1HAuPdrX1EKL7rtAdb1ZQY",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -19540,6 +19527,31 @@
     "added_date": "2026-11-15",
     "updated_date": "2026-11-15",
     "color": "#e5ad8a"
+  },
+  {
+    "id": "artist-1496",
+    "name": "野田洋次郎",
+    "ruby": "のだようじろう",
+    "kana": "ノダヨウジロウ",
+    "romaji": [
+      "nodayoujirou",
+      "nodayouzirou"
+    ],
+    "aliases": [
+      "野田洋二郎"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0X3qVQ",
+    "spotify_artist_id": "1HAuPdrX1EKL7rtAdb1ZQY",
+    "official_site": null,
+    "description": "野田洋次郎の代表曲をまとめた公式のプレイリスト「This Is 野田洋次郎」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-04",
+    "updated_date": "2026-12-04",
+    "color": ""
   },
   {
     "id": "artist-843",
