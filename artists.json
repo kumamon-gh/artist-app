@@ -907,6 +907,12 @@
       "アキノフロムブレスフォー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wJ5Yk",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO18EvPd"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO18EvPd": "AKINO from bless4"
+    },
     "spotify_artist_id": "4jUxrlyv1d5I4Zw4gN72P8",
     "official_site": null,
     "description": "AKINO with bless4の代表曲をまとめた公式のプレイリスト「This Is AKINO with bless4」",
@@ -932,6 +938,12 @@
       "アキノウィズブレスフォー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO18EvPd",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wJ5Yk"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2wJ5Yk": "AKINO with bless4"
+    },
     "spotify_artist_id": "20RpnyBvpyBQVSABHEokTd",
     "official_site": null,
     "description": "AKINO from bless4の代表曲をまとめた公式のプレイリスト「This Is AKINO from bless4」",
@@ -1535,6 +1547,9 @@
       "あずさみちよ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3mHC7g",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1JguyC"
+    ],
     "spotify_artist_id": "5Ii2mXp0ylXqmRcJwXHD9i",
     "official_site": null,
     "description": "梓みちよの代表曲をまとめた公式のプレイリスト「This Is 梓みちよ」",
@@ -2125,6 +2140,12 @@
       "松任谷由実"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v1KUM",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ZCGRG"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ZCGRG": "松任谷由実"
+    },
     "spotify_artist_id": "5W7F9IM2vsR9EDCk5T2Uqz",
     "official_site": null,
     "description": "荒井由実の代表曲をまとめた公式のプレイリスト「This Is 荒井由実」",
@@ -2424,6 +2445,12 @@
       "スマイレージ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PPHle",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2h3j8j"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2h3j8j": "スマイレージ"
+    },
     "spotify_artist_id": "6uHtmn2aE7qSTIvXLjfE0B",
     "official_site": null,
     "description": "アンジュルムの代表曲をまとめた公式のプレイリスト「This Is アンジュルム」",
@@ -9357,7 +9384,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qniBZ": "#f036a5"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qniBZ": "現：GRe4N BOYZ"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qniBZ": "GRe4N BOYZ"
     },
     "spotify_artist_id": "14T8NkbwXVZgbOvwnuGV89",
     "official_site": null,
@@ -9390,7 +9417,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0zLRq1": "#f47e01"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0zLRq1": "旧：GReeeeN"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0zLRq1": "GReeeeN"
     },
     "spotify_artist_id": "5OodWcD7f7OOXvNUG2HqbC",
     "official_site": null,
@@ -9748,6 +9775,7 @@
     ],
     "aliases": [
       "櫻坂46",
+      "さくらざか46",
       "けやきざかよんじゅーろく"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZXIDEU",
@@ -9758,7 +9786,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0sNeeM": "#fe7163"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0sNeeM": "現：櫻坂46"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0sNeeM": "櫻坂46"
     },
     "spotify_artist_id": "03E7w8NrBr4lNCK33TQyil",
     "official_site": null,
@@ -11103,6 +11131,7 @@
     ],
     "aliases": [
       "欅坂46",
+      "けやきざか46",
       "さくらざかよんじゅーろく",
       "桜坂46"
     ],
@@ -11114,7 +11143,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZXIDEU": "#16d1a6"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZXIDEU": "旧：欅坂46"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZXIDEU": "欅坂46"
     },
     "spotify_artist_id": "0Ti7MfCiVVQAK8zLSiqlto",
     "official_site": null,
@@ -12453,8 +12482,9 @@
       "sibasakikou"
     ],
     "aliases": [
-      "柴咲こう",
-      "koshibasaki"
+      "紫咲コウ",
+      "Rui",
+      "ルイ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wkUfc",
     "extra_urls": [
@@ -13935,7 +13965,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2qrrFu": "#95c90d"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2qrrFu": "ボカロP：バルーン"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2qrrFu": "バルーン"
     },
     "spotify_artist_id": "5dWE3G7COO82G6vRy2Hpum",
     "official_site": null,
@@ -14469,7 +14499,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PPHle": "#f47e00"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PPHle": "現：アンジュルム"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PPHle": "アンジュルム"
     },
     "spotify_artist_id": "3TRwLsWRE4FD8OWW7vbwB5",
     "official_site": null,
@@ -17606,7 +17636,8 @@
     ],
     "aliases": [
       "どうざんいれぶん",
-      "三木道三"
+      "三木道三",
+      "みきどうざん"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1PCgAK",
     "extra_urls": [
@@ -17616,7 +17647,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2mc0OE": "#ffc863"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2mc0OE": "旧：三木道三"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2mc0OE": "三木道三"
     },
     "spotify_artist_id": "3aglRurNU9EduFw1mZivzE",
     "official_site": null,
@@ -24762,9 +24793,16 @@
       "matutouyayumi"
     ],
     "aliases": [
-      "ユーミン"
+      "ユーミン",
+      "荒井由実"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ZCGRG",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v1KUM"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3v1KUM": "荒井由実"
+    },
     "spotify_artist_id": "1LQQtqc1vQ1neUgZrjYlEU",
     "official_site": null,
     "description": "松任谷由実の代表曲をまとめた公式のプレイリスト「This Is 松任谷由実」",
@@ -25315,7 +25353,9 @@
       "mikidouzan"
     ],
     "aliases": [
-      "Dozan11"
+      "Dozan11",
+      "ドーザン11",
+      "ドーザンイレブン"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2mc0OE",
     "extra_urls": [
@@ -25325,7 +25365,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1PCgAK": "#fea42a"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1PCgAK": "現：Dozan11"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1PCgAK": "Dozan11"
     },
     "spotify_artist_id": "42oPyMDh3Fk3k2uINNKUxU",
     "official_site": null,
@@ -28587,7 +28627,7 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3MGsCc": "#ff7163"
     },
     "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3MGsCc": "ボカロP：ハチ"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3MGsCc": "ハチ"
     },
     "spotify_artist_id": "1snhtMLeb2DYoMOcVbb8iB",
     "official_site": null,
@@ -29467,7 +29507,10 @@
     "romaji": [
       "rui"
     ],
-    "aliases": [],
+    "aliases": [
+      "柴咲コウ",
+      "しばさきこう"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2JDiib",
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wkUfc"
