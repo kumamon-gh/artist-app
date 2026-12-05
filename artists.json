@@ -1,5 +1,79 @@
 [
   {
+    "name": "三宅健",
+    "ruby": "みやけけん",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3J7nim",
+    "spotify_artist_id": "6jxv5njEC0TQ7R6zYvcmHb",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "清春",
+    "ruby": "きよはる",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0YbCAo",
+    "spotify_artist_id": "1Jt0plJvCjpJ956Y8p1E7A",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "道重さゆみ",
+    "ruby": "みちしげさゆみ",
+    "aliases": [
+"さゆ"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ELTmG",
+    "spotify_artist_id": "6cjJkgFmYi0JLQzsRrDos4",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "チェッカーズ",
+    "ruby": "ちぇっかーず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO392u8D",
+    "spotify_artist_id": "5lA50TmLEmo7BkEYBu7hS1",
+    "tags": [
+      "バンド",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "G-DRAGON",
+    "ruby": "じーどらごん",
+    "aliases": [
+      "GD",
+      "지드래곤",
+"지디"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Jy5Gw",
+    "spotify_artist_id": "30b9WulBM8sFuBo17nNq9c",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "STARGLOW",
+    "ruby": "すたーぐろう",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0HYdB9",
+    "spotify_artist_id": "1iw2iFU0Tpq7xvkX4VZyfZ",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -4490,6 +4564,9 @@
       "ノビヨ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hOiea",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2n0BOw"
+    ],
     "spotify_artist_id": "3V79CTgRnsDdJSTqKitROv",
     "official_site": null,
     "description": "植松伸夫の代表曲をまとめた公式のプレイリスト「This Is 植松伸夫」",
