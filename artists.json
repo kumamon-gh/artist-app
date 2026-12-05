@@ -1,108 +1,5 @@
 [
   {
-    "name": "サトシ(CV:松本梨香)",
-    "ruby": "さとししーぶいまつもとりか",
-    "aliases": [
-      "松本梨香"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2TEKP3",
-    "spotify_artist_id": "4W1d1c48W1NQZArFVHyQO8",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "二宮和也",
-    "ruby": "にのみやかずなり",
-    "aliases": [
-      "ニノ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kjJM8",
-    "spotify_artist_id": "0FcX6LktU0zirOd1u2cgpR",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "アリス",
-    "ruby": "ありす",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2IReNF",
-    "spotify_artist_id": "4E4iezRaf9PoT4yV2NYz0c",
-    "tags": [
-      "男性グループ",
-      "J-POP",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "吉井和哉",
-    "ruby": "よしいかずや",
-    "aliases": [
-      "吉井かずや",
-    "ロビン",
-"LOVIN"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CmbQ6",
-    "spotify_artist_id": "4tgnOBWTNWUtp3uhUiLCkj",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "R-指定",
-    "ruby": "あーるしてい",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kMSXy",
-    "spotify_artist_id": "0FZn92qmQ4tpWLbGR26dBb",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "錦戸亮",
-    "ruby": "にしきどりょう",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qPTHj",
-    "spotify_artist_id": "5Pa4tZXFWzL6PUD6nAh1Js",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "シャネルズ",
-    "ruby": "しゃねるず",
-    "aliases": [
-      "ラッツ&スター"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4",
-    "spotify_artist_id": "11B3d9x2J59NnHRsyoo4xA",
-    "tags": [
-      "男性グループ",
-      "J-POP",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "石井竜也",
-    "ruby": "いしいたつや",
-    "aliases": [
-      "カールスモーキー石井",
-"テッペイちゃん"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO003WPl",
-    "spotify_artist_id": "07xwiTdCD7TbFYdwXcgr5V",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -2373,6 +2270,29 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1525",
+    "name": "アリス",
+    "ruby": "ありす",
+    "kana": "アリス",
+    "romaji": [
+      "arisu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2IReNF",
+    "spotify_artist_id": "4E4iezRaf9PoT4yV2NYz0c",
+    "official_site": null,
+    "description": "アリスの代表曲をまとめた公式のプレイリスト「This Is アリス」",
+    "tags": [
+      "男性グループ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-1406",
     "name": "RSP",
     "ruby": "あーるえすぴー",
@@ -2461,6 +2381,29 @@
     "added_date": "2026-12-03",
     "updated_date": "2026-12-03",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1527",
+    "name": "R-指定",
+    "ruby": "あーるしてい",
+    "kana": "アールシテイ",
+    "romaji": [
+      "aarushitei",
+      "aarusitei"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kMSXy",
+    "spotify_artist_id": "0FZn92qmQ4tpWLbGR26dBb",
+    "official_site": null,
+    "description": "R-指定の代表曲をまとめた公式のプレイリスト「This Is R-指定」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-1410",
@@ -3148,6 +3091,32 @@
     "added_date": "2026-12-03",
     "updated_date": "2026-12-03",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1530",
+    "name": "石井竜也",
+    "ruby": "いしいたつや",
+    "kana": "イシイタツヤ",
+    "romaji": [
+      "ishiitatsuya",
+      "isiitatuya"
+    ],
+    "aliases": [
+      "カールスモーキー石井",
+      "テッペイちゃん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO003WPl",
+    "spotify_artist_id": "07xwiTdCD7TbFYdwXcgr5V",
+    "official_site": null,
+    "description": "石井竜也の代表曲をまとめた公式のプレイリスト「This Is 石井竜也」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-1439",
@@ -11944,6 +11913,32 @@
     "color": "#fec863"
   },
   {
+    "id": "artist-1523",
+    "name": "サトシ(CV:松本梨香)",
+    "ruby": "さとししーぶいまつもとりか",
+    "kana": "サトシシーブイマツモトリカ",
+    "romaji": [
+      "satoshishiibuimatsumotorika",
+      "satosisiibuimatumotorika",
+      "cv"
+    ],
+    "aliases": [
+      "松本梨香"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2TEKP3",
+    "spotify_artist_id": "4W1d1c48W1NQZArFVHyQO8",
+    "official_site": null,
+    "description": "サトシ(CV:松本梨香)の代表曲をまとめた公式のプレイリスト「This Is サトシ(CV:松本梨香)」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-500",
     "name": "THE 虎舞竜",
     "ruby": "ざとらぶりゅう",
@@ -13316,6 +13311,32 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1529",
+    "name": "シャネルズ",
+    "ruby": "しゃねるず",
+    "kana": "シャネルズ",
+    "romaji": [
+      "shaneruzu",
+      "syaneruzu"
+    ],
+    "aliases": [
+      "ラッツ&スター"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4",
+    "spotify_artist_id": "11B3d9x2J59NnHRsyoo4xA",
+    "official_site": null,
+    "description": "シャネルズの代表曲をまとめた公式のプレイリスト「This Is シャネルズ」",
+    "tags": [
+      "男性グループ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-556",
@@ -19688,6 +19709,29 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1528",
+    "name": "錦戸亮",
+    "ruby": "にしきどりょう",
+    "kana": "ニシキドリョウ",
+    "romaji": [
+      "nishikidoryou",
+      "nisikidoryou"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qPTHj",
+    "spotify_artist_id": "5Pa4tZXFWzL6PUD6nAh1Js",
+    "official_site": null,
+    "description": "錦戸亮の代表曲をまとめた公式のプレイリスト「This Is 錦戸亮」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-822",
     "name": "西島三重子",
     "ruby": "にしじまみえこ",
@@ -19935,6 +19979,30 @@
     "added_date": "2026-11-15",
     "updated_date": "2026-11-15",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1524",
+    "name": "二宮和也",
+    "ruby": "にのみやかずなり",
+    "kana": "ニノミヤカズナリ",
+    "romaji": [
+      "ninomiyakazunari"
+    ],
+    "aliases": [
+      "ニノ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kjJM8",
+    "spotify_artist_id": "0FcX6LktU0zirOd1u2cgpR",
+    "official_site": null,
+    "description": "二宮和也の代表曲をまとめた公式のプレイリスト「This Is 二宮和也」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-832",
@@ -29229,6 +29297,33 @@
     "added_date": "2026-11-28",
     "updated_date": "2026-11-28",
     "color": "#fde64f"
+  },
+  {
+    "id": "artist-1526",
+    "name": "吉井和哉",
+    "ruby": "よしいかずや",
+    "kana": "ヨシイカズヤ",
+    "romaji": [
+      "yoshiikazuya",
+      "yosiikazuya"
+    ],
+    "aliases": [
+      "吉井かずや",
+      "ロビン",
+      "LOVIN"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CmbQ6",
+    "spotify_artist_id": "4tgnOBWTNWUtp3uhUiLCkj",
+    "official_site": null,
+    "description": "吉井和哉の代表曲をまとめた公式のプレイリスト「This Is 吉井和哉」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-1218",
