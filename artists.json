@@ -1,121 +1,5 @@
 [
   {
-    "name": "小林武史",
-    "ruby": "こばやしたけし",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4BkL8A",
-    "spotify_artist_id": "7LE7ux5ekXsfcYyHdC5SGz",
-    "tags": [
-      "その他",
-      "J-POP"
-    ]
-  },
-{
-    "name": "武部聡志",
-    "ruby": "たけべさとし",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0b8fug",
-    "spotify_artist_id": "0pWDwAU3grBQc9GAIQOP2N",
-    "tags": [
-      "その他",
-      "J-POP"
-    ]
-  },
-{
-    "name": "上杉昇",
-    "ruby": "うえすぎしょう",
-    "aliases": [
-"上杉のぼる",
-      "うえすぎのぼる"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1wrf7f",
-    "spotify_artist_id": "2EobIJV47Lxe26ys1fdI8c",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "岸谷香",
-    "ruby": "きしたにかおり",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew",
-    "spotify_artist_id": "5NAceZ4EkRueKHIUtgIde9",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "チームしゃちほこ",
-    "ruby": "ちーむしゃちほこ",
-    "aliases": [
-      "しゃち",
-"TEAM SHACHI"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3U2Sby",
-    "spotify_artist_id": "6BHbR0Nd5D3BT1oucUy9xn",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "忌野清志郎",
-    "ruby": "いまわのきよしろう",
-    "aliases": [
-      "忌野きよしろう",
-      "忌野清志朗",
-"忌野清史郎",
-"今はの"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ADZwd",
-    "spotify_artist_id": "65su2o6jvWfsVRK5uRfvF9",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Ayumu Imazu",
-    "ruby": "あゆむいまづ",
-    "aliases": [
-      "今津渉",
-      "いまづあゆむ",
-"あゆむいまず",
-"今津歩",
-"いまずあゆむ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2WNZxU",
-    "spotify_artist_id": "51fH9mmZDwz1mSgUmgQIjM",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Kroi",
-    "ruby": "くろい",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Rk760",
-    "spotify_artist_id": "4S8J8Nct8lHsbzAeNJXcJa",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "KinKi Kids",
-    "ruby": "きんききっず",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38ggSh",
-    "spotify_artist_id": "5ki9pRkPNIXLjuiqG1Jh84",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -2253,6 +2137,34 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1520",
+    "name": "Ayumu Imazu",
+    "ruby": "あゆむいまづ",
+    "kana": "アユムイマヅ",
+    "romaji": [
+      "ayumuimazu"
+    ],
+    "aliases": [
+      "今津渉",
+      "いまづあゆむ",
+      "あゆむいまず",
+      "今津歩",
+      "いまずあゆむ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2WNZxU",
+    "spotify_artist_id": "51fH9mmZDwz1mSgUmgQIjM",
+    "official_site": null,
+    "description": "Ayumu Imazuの代表曲をまとめた公式のプレイリスト「This Is Ayumu Imazu」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-1402",
     "name": "荒井由実",
     "ruby": "あらいゆみ",
@@ -4091,6 +4003,34 @@
     "color": "#ff7163"
   },
   {
+    "id": "artist-1519",
+    "name": "忌野清志郎",
+    "ruby": "いまわのきよしろう",
+    "kana": "イマワノキヨシロウ",
+    "romaji": [
+      "imawanokiyoshirou",
+      "imawanokiyosirou"
+    ],
+    "aliases": [
+      "忌野きよしろう",
+      "忌野清志朗",
+      "忌野清史郎",
+      "今はの"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ADZwd",
+    "spotify_artist_id": "65su2o6jvWfsVRK5uRfvF9",
+    "official_site": null,
+    "description": "忌野清志郎の代表曲をまとめた公式のプレイリスト「This Is 忌野清志郎」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-1480",
     "name": "いよわ",
     "ruby": "いよわ",
@@ -4500,6 +4440,32 @@
     "added_date": "2026-10-20",
     "updated_date": "2026-10-20",
     "color": "#ff7163"
+  },
+  {
+    "id": "artist-1516",
+    "name": "上杉昇",
+    "ruby": "うえすぎしょう",
+    "kana": "ウエスギショウ",
+    "romaji": [
+      "uesugishou",
+      "uesugisyou"
+    ],
+    "aliases": [
+      "上杉のぼる",
+      "うえすぎのぼる"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1wrf7f",
+    "spotify_artist_id": "2EobIJV47Lxe26ys1fdI8c",
+    "official_site": null,
+    "description": "上杉昇の代表曲をまとめた公式のプレイリスト「This Is 上杉昇」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-205",
@@ -8359,6 +8325,29 @@
     "color": "#f47e01"
   },
   {
+    "id": "artist-1517",
+    "name": "岸谷香",
+    "ruby": "きしたにかおり",
+    "kana": "キシタニカオリ",
+    "romaji": [
+      "kishitanikaori",
+      "kisitanikaori"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew",
+    "spotify_artist_id": "5NAceZ4EkRueKHIUtgIde9",
+    "official_site": null,
+    "description": "岸谷香の代表曲をまとめた公式のプレイリスト「This Is 岸谷香」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-363",
     "name": "氣志團",
     "ruby": "きしだん",
@@ -9156,6 +9145,28 @@
     "color": "#fde54f"
   },
   {
+    "id": "artist-1522",
+    "name": "KinKi Kids",
+    "ruby": "きんききっず",
+    "kana": "キンキキッズ",
+    "romaji": [
+      "kinkikids"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38ggSh",
+    "spotify_artist_id": "5ki9pRkPNIXLjuiqG1Jh84",
+    "official_site": null,
+    "description": "KinKi Kidsの代表曲をまとめた公式のプレイリスト「This Is KinKi Kids」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-396",
     "name": "King & Prince",
     "ruby": "きんぐあんどぷりんす",
@@ -9812,6 +9823,28 @@
     "added_date": "2026-11-03",
     "updated_date": "2026-11-03",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1521",
+    "name": "Kroi",
+    "ruby": "くろい",
+    "kana": "クロイ",
+    "romaji": [
+      "kroi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Rk760",
+    "spotify_artist_id": "4S8J8Nct8lHsbzAeNJXcJa",
+    "official_site": null,
+    "description": "Kroiの代表曲をまとめた公式のプレイリスト「This Is Kroi」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-1502",
@@ -10694,6 +10727,29 @@
     "added_date": "2026-11-04",
     "updated_date": "2026-11-04",
     "color": "#fec863"
+  },
+  {
+    "id": "artist-1514",
+    "name": "小林武史",
+    "ruby": "こばやしたけし",
+    "kana": "コバヤシタケシ",
+    "romaji": [
+      "kobayashitakeshi",
+      "kobayasitakesi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4BkL8A",
+    "spotify_artist_id": "7LE7ux5ekXsfcYyHdC5SGz",
+    "official_site": null,
+    "description": "小林武史の代表曲をまとめた公式のプレイリスト「This Is 小林武史」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-456",
@@ -15781,6 +15837,29 @@
     "color": "#fec863"
   },
   {
+    "id": "artist-1515",
+    "name": "武部聡志",
+    "ruby": "たけべさとし",
+    "kana": "タケベサトシ",
+    "romaji": [
+      "takebesatoshi",
+      "takebesatosi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0b8fug",
+    "spotify_artist_id": "0pWDwAU3grBQc9GAIQOP2N",
+    "official_site": null,
+    "description": "武部聡志の代表曲をまとめた公式のプレイリスト「This Is 武部聡志」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-663",
     "name": "たこやきレインボー",
     "ruby": "たこやきれいんぼー",
@@ -16320,6 +16399,32 @@
     "added_date": "2026-11-09",
     "updated_date": "2026-11-09",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1518",
+    "name": "チームしゃちほこ",
+    "ruby": "ちーむしゃちほこ",
+    "kana": "チームシャチホコ",
+    "romaji": [
+      "chiimushachihoko",
+      "tiimusyatihoko"
+    ],
+    "aliases": [
+      "しゃち",
+      "TEAM SHACHI"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3U2Sby",
+    "spotify_artist_id": "6BHbR0Nd5D3BT1oucUy9xn",
+    "official_site": null,
+    "description": "チームしゃちほこの代表曲をまとめた公式のプレイリスト「This Is チームしゃちほこ」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-687",
