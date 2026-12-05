@@ -1,5 +1,140 @@
 [
   {
+    "name": "Hearts2Hearts",
+    "ruby": "はーつとぅーはーつ",
+    "aliases": [
+"H2H",
+"ハトゥハ",
+      "ハーツ2ハーツ",
+      "ハート2ハート",
+      "하츠투하츠",
+"하투하"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17ZOAt",
+    "spotify_artist_id": "1ZLU77nRzQIaP23mVSYpCQ",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "小室哲哉",
+    "ruby": "こむろてつや",
+    "aliases": [
+      "TK"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0wd0LV",
+    "spotify_artist_id": "0YXSqOpIseLknz8JjcX0UH",
+    "tags": [
+      "その他",
+      "J-POP"
+    ]
+  },
+  {
+    "name": "きゅるりんってしてみて",
+    "ruby": "きゅるりんってしてみて",
+    "aliases": [
+      "きゅるして"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0OIbWf",
+    "spotify_artist_id": "1tIFdPigPQapjr9pOEDP7d",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "植松伸夫",
+    "ruby": "うえまつのぶお",
+    "aliases": [
+      "ノビヨ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hOiea",
+    "spotify_artist_id": "3V79CTgRnsDdJSTqKitROv",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "黒木メイサ",
+    "ruby": "くろきめいさ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PklLq",
+    "spotify_artist_id": "6tRpIhMvzzxwaMtczCdGNk",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Hiromitsu Kitayama",
+    "ruby": "ひろみつきたやま",
+    "aliases": [
+      "北山宏光",
+      "きたやまひろみつ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32fWED",
+    "spotify_artist_id": "5aj6oLCY3WS8HZ7zd5VWQ9",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "WOLF HOWL HARMONY",
+    "ruby": "うるふはうるはーもにー",
+    "aliases": [
+      "WHH",
+      "ウルハウ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0scnGz",
+    "spotify_artist_id": "0SiKVvyHQlgxrfkCH45DVn",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "早坂好恵",
+    "ruby": "はやさかよしえ",
+    "aliases": [
+      "早坂よしえ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4lRTBc",
+    "spotify_artist_id": "7lWqHF10pN6PLkKy7xpKrA",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ジブリ・サウンド",
+    "ruby": "じぶりさうんど",
+    "aliases": [
+"スタジオジブリ",
+"STUDIOGHIBLI "
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2PtIKF",
+    "spotify_artist_id": "4P4o0fRlyzUoM7nDtfZQyH",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "由紀さおり",
+    "ruby": "ゆきさおり",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2F4myC",
+    "spotify_artist_id": "4xMe6s0HgL2CSpUpJO5bd6",
+    "tags": [
+      "女性ソロ",
+      "歌謡曲"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
