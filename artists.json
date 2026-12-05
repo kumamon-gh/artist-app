@@ -1,5 +1,108 @@
 [
   {
+    "name": "サトシ(CV:松本梨香)",
+    "ruby": "さとししーぶいまつもとりか",
+    "aliases": [
+      "松本梨香"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2TEKP3",
+    "spotify_artist_id": "4W1d1c48W1NQZArFVHyQO8",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "二宮和也",
+    "ruby": "にのみやかずなり",
+    "aliases": [
+      "ニノ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kjJM8",
+    "spotify_artist_id": "0FcX6LktU0zirOd1u2cgpR",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "アリス",
+    "ruby": "ありす",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2IReNF",
+    "spotify_artist_id": "4E4iezRaf9PoT4yV2NYz0c",
+    "tags": [
+      "男性グループ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "吉井和哉",
+    "ruby": "よしいかずや",
+    "aliases": [
+      "吉井かずや",
+    "ロビン",
+"LOVIN"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CmbQ6",
+    "spotify_artist_id": "4tgnOBWTNWUtp3uhUiLCkj",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "R-指定",
+    "ruby": "あーるしてい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kMSXy",
+    "spotify_artist_id": "0FZn92qmQ4tpWLbGR26dBb",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "錦戸亮",
+    "ruby": "にしきどりょう",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qPTHj",
+    "spotify_artist_id": "5Pa4tZXFWzL6PUD6nAh1Js",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "シャネルズ",
+    "ruby": "しゃねるず",
+    "aliases": [
+      "ラッツ&スター"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4",
+    "spotify_artist_id": "11B3d9x2J59NnHRsyoo4xA",
+    "tags": [
+      "男性グループ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "石井竜也",
+    "ruby": "いしいたつや",
+    "aliases": [
+      "カールスモーキー石井",
+"テッペイちゃん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO003WPl",
+    "spotify_artist_id": "07xwiTdCD7TbFYdwXcgr5V",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
