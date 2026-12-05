@@ -4493,6 +4493,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2n0BOw"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2n0BOw": "#95c90d"
+    },
     "spotify_artist_id": "3V79CTgRnsDdJSTqKitROv",
     "official_site": null,
     "description": "植松伸夫の代表曲をまとめた公式のプレイリスト「This Is 植松伸夫」",
@@ -4503,7 +4506,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fde54f"
   },
   {
     "id": "artist-226",
@@ -4806,7 +4809,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-220",
@@ -8941,7 +8944,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#e5ac89"
   },
   {
     "id": "artist-393",
@@ -9009,7 +9012,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-395",
@@ -9711,7 +9714,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-421",
@@ -10710,7 +10713,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-461",
@@ -12616,7 +12619,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-540",
@@ -12749,7 +12752,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#ffc863"
   },
   {
     "id": "artist-544",
@@ -14186,7 +14189,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fec863"
   },
   {
     "id": "artist-603",
@@ -16102,7 +16105,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-683",
@@ -20578,7 +20581,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-871",
@@ -21017,7 +21020,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-890",
@@ -22503,7 +22506,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f79bd2"
   },
   {
     "id": "artist-953",
@@ -26059,7 +26062,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f47e00"
   },
   {
     "id": "artist-1100",
@@ -26436,7 +26439,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f47e00"
   },
   {
     "id": "artist-1115",
@@ -28666,7 +28669,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-1208",
