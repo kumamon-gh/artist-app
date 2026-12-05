@@ -1,5 +1,121 @@
 [
   {
+    "name": "小林武史",
+    "ruby": "こばやしたけし",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4BkL8A",
+    "spotify_artist_id": "7LE7ux5ekXsfcYyHdC5SGz",
+    "tags": [
+      "その他",
+      "J-POP"
+    ]
+  },
+{
+    "name": "武部聡志",
+    "ruby": "たけべさとし",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0b8fug",
+    "spotify_artist_id": "0pWDwAU3grBQc9GAIQOP2N",
+    "tags": [
+      "その他",
+      "J-POP"
+    ]
+  },
+{
+    "name": "上杉昇",
+    "ruby": "うえすぎしょう",
+    "aliases": [
+"上杉のぼる",
+      "うえすぎのぼる"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1wrf7f",
+    "spotify_artist_id": "2EobIJV47Lxe26ys1fdI8c",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "岸谷香",
+    "ruby": "きしたにかおり",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew",
+    "spotify_artist_id": "5NAceZ4EkRueKHIUtgIde9",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "チームしゃちほこ",
+    "ruby": "ちーむしゃちほこ",
+    "aliases": [
+      "しゃち",
+"TEAM SHACHI"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3U2Sby",
+    "spotify_artist_id": "6BHbR0Nd5D3BT1oucUy9xn",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "忌野清志郎",
+    "ruby": "いまわのきよしろう",
+    "aliases": [
+      "忌野きよしろう",
+      "忌野清志朗",
+"忌野清史郎",
+"今はの"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ADZwd",
+    "spotify_artist_id": "65su2o6jvWfsVRK5uRfvF9",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Ayumu Imazu",
+    "ruby": "あゆむいまづ",
+    "aliases": [
+      "今津渉",
+      "いまづあゆむ",
+"あゆむいまず",
+"今津歩",
+"いまずあゆむ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2WNZxU",
+    "spotify_artist_id": "51fH9mmZDwz1mSgUmgQIjM",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Kroi",
+    "ruby": "くろい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Rk760",
+    "spotify_artist_id": "4S8J8Nct8lHsbzAeNJXcJa",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "KinKi Kids",
+    "ruby": "きんききっず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38ggSh",
+    "spotify_artist_id": "5ki9pRkPNIXLjuiqG1Jh84",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -4588,6 +4704,9 @@
       "ヒッキー"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DX6CW8azhr2xT",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1R9pvP"
+    ],
     "spotify_artist_id": "7lbSsjYACZHn1MSDXPxNF2",
     "official_site": null,
     "description": "宇多田ヒカルの代表曲をまとめた公式のプレイリスト「This Is 宇多田ヒカル」",
