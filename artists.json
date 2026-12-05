@@ -1,140 +1,5 @@
 [
   {
-    "name": "Hearts2Hearts",
-    "ruby": "はーつとぅーはーつ",
-    "aliases": [
-"H2H",
-"ハトゥハ",
-      "ハーツ2ハーツ",
-      "ハート2ハート",
-      "하츠투하츠",
-"하투하"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17ZOAt",
-    "spotify_artist_id": "1ZLU77nRzQIaP23mVSYpCQ",
-    "tags": [
-      "女性グループ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-{
-    "name": "小室哲哉",
-    "ruby": "こむろてつや",
-    "aliases": [
-      "TK"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0wd0LV",
-    "spotify_artist_id": "0YXSqOpIseLknz8JjcX0UH",
-    "tags": [
-      "その他",
-      "J-POP"
-    ]
-  },
-  {
-    "name": "きゅるりんってしてみて",
-    "ruby": "きゅるりんってしてみて",
-    "aliases": [
-      "きゅるして"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0OIbWf",
-    "spotify_artist_id": "1tIFdPigPQapjr9pOEDP7d",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "植松伸夫",
-    "ruby": "うえまつのぶお",
-    "aliases": [
-      "ノビヨ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hOiea",
-    "spotify_artist_id": "3V79CTgRnsDdJSTqKitROv",
-    "tags": [
-      "その他",
-      "邦楽"
-    ]
-  },
-{
-    "name": "黒木メイサ",
-    "ruby": "くろきめいさ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PklLq",
-    "spotify_artist_id": "6tRpIhMvzzxwaMtczCdGNk",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Hiromitsu Kitayama",
-    "ruby": "ひろみつきたやま",
-    "aliases": [
-      "北山宏光",
-      "きたやまひろみつ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32fWED",
-    "spotify_artist_id": "5aj6oLCY3WS8HZ7zd5VWQ9",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "WOLF HOWL HARMONY",
-    "ruby": "うるふはうるはーもにー",
-    "aliases": [
-      "WHH",
-      "ウルハウ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0scnGz",
-    "spotify_artist_id": "0SiKVvyHQlgxrfkCH45DVn",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "早坂好恵",
-    "ruby": "はやさかよしえ",
-    "aliases": [
-      "早坂よしえ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4lRTBc",
-    "spotify_artist_id": "7lWqHF10pN6PLkKy7xpKrA",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ジブリ・サウンド",
-    "ruby": "じぶりさうんど",
-    "aliases": [
-"スタジオジブリ",
-"STUDIOGHIBLI "
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2PtIKF",
-    "spotify_artist_id": "4P4o0fRlyzUoM7nDtfZQyH",
-    "tags": [
-      "その他",
-      "邦楽"
-    ]
-  },
-{
-    "name": "由紀さおり",
-    "ruby": "ゆきさおり",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2F4myC",
-    "spotify_artist_id": "4xMe6s0HgL2CSpUpJO5bd6",
-    "tags": [
-      "女性ソロ",
-      "歌謡曲"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -4613,6 +4478,31 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1501",
+    "name": "植松伸夫",
+    "ruby": "うえまつのぶお",
+    "kana": "ウエマツノブオ",
+    "romaji": [
+      "uematsunobuo",
+      "uematunobuo"
+    ],
+    "aliases": [
+      "ノビヨ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hOiea",
+    "spotify_artist_id": "3V79CTgRnsDdJSTqKitROv",
+    "official_site": null,
+    "description": "植松伸夫の代表曲をまとめた公式のプレイリスト「This Is 植松伸夫」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-226",
     "name": "植村花菜",
     "ruby": "うえむらかな",
@@ -4889,6 +4779,31 @@
     "added_date": "2026-10-21",
     "updated_date": "2026-10-21",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1504",
+    "name": "WOLF HOWL HARMONY",
+    "ruby": "うるふはうるはーもにー",
+    "kana": "ウルフハウルハーモニー",
+    "romaji": [
+      "wolfhowlharmony"
+    ],
+    "aliases": [
+      "WHH",
+      "ウルハウ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0scnGz",
+    "spotify_artist_id": "0SiKVvyHQlgxrfkCH45DVn",
+    "official_site": null,
+    "description": "WOLF HOWL HARMONYの代表曲をまとめた公式のプレイリスト「This Is WOLF HOWL HARMONY」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-220",
@@ -9001,6 +8916,31 @@
     "color": "#f47e01"
   },
   {
+    "id": "artist-1500",
+    "name": "きゅるりんってしてみて",
+    "ruby": "きゅるりんってしてみて",
+    "kana": "キュルリンッテシテミテ",
+    "romaji": [
+      "kyururintteshitemite",
+      "kyururinttesitemite"
+    ],
+    "aliases": [
+      "きゅるして"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0OIbWf",
+    "spotify_artist_id": "1tIFdPigPQapjr9pOEDP7d",
+    "official_site": null,
+    "description": "きゅるりんってしてみての代表曲をまとめた公式のプレイリスト「This Is きゅるりんってしてみて」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-393",
     "name": "清木場俊介",
     "ruby": "きよきばしゅんすけ",
@@ -9725,6 +9665,28 @@
     "added_date": "2026-11-03",
     "updated_date": "2026-11-03",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1502",
+    "name": "黒木メイサ",
+    "ruby": "くろきめいさ",
+    "kana": "クロキメイサ",
+    "romaji": [
+      "kurokimeisa"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PklLq",
+    "spotify_artist_id": "6tRpIhMvzzxwaMtczCdGNk",
+    "official_site": null,
+    "description": "黒木メイサの代表曲をまとめた公式のプレイリスト「This Is 黒木メイサ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-421",
@@ -10699,6 +10661,31 @@
     "added_date": "2026-11-04",
     "updated_date": "2026-11-04",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1499",
+    "name": "小室哲哉",
+    "ruby": "こむろてつや",
+    "kana": "コムロテツヤ",
+    "romaji": [
+      "komurotetsuya",
+      "komurotetuya"
+    ],
+    "aliases": [
+      "TK"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0wd0LV",
+    "spotify_artist_id": "0YXSqOpIseLknz8JjcX0UH",
+    "official_site": null,
+    "description": "小室哲哉の代表曲をまとめた公式のプレイリスト「This Is 小室哲哉」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-461",
@@ -12685,6 +12672,32 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1506",
+    "name": "ジブリ・サウンド",
+    "ruby": "じぶりさうんど",
+    "kana": "ジブリサウンド",
+    "romaji": [
+      "jiburisaundo",
+      "ziburisaundo"
+    ],
+    "aliases": [
+      "スタジオジブリ",
+      "STUDIOGHIBLI "
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2PtIKF",
+    "spotify_artist_id": "4P4o0fRlyzUoM7nDtfZQyH",
+    "official_site": null,
+    "description": "ジブリ・サウンドの代表曲をまとめた公式のプレイリスト「This Is ジブリ・サウンド」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-544",
@@ -20440,6 +20453,36 @@
     "color": "#f37e01"
   },
   {
+    "id": "artist-1498",
+    "name": "Hearts2Hearts",
+    "ruby": "はーつとぅーはーつ",
+    "kana": "ハーツトゥーハーツ",
+    "romaji": [
+      "hearts2hearts"
+    ],
+    "aliases": [
+      "H2H",
+      "ハトゥハ",
+      "ハーツ2ハーツ",
+      "ハート2ハート",
+      "하츠투하츠",
+      "하투하"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17ZOAt",
+    "spotify_artist_id": "1ZLU77nRzQIaP23mVSYpCQ",
+    "official_site": null,
+    "description": "Hearts2Heartsの代表曲をまとめた公式のプレイリスト「This Is Hearts2Hearts」",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-871",
     "name": "服部隆之",
     "ruby": "はっとりたかゆき",
@@ -20852,6 +20895,31 @@
     "added_date": "2026-11-18",
     "updated_date": "2026-11-18",
     "color": "#ff7163"
+  },
+  {
+    "id": "artist-1505",
+    "name": "早坂好恵",
+    "ruby": "はやさかよしえ",
+    "kana": "ハヤサカヨシエ",
+    "romaji": [
+      "hayasakayoshie",
+      "hayasakayosie"
+    ],
+    "aliases": [
+      "早坂よしえ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4lRTBc",
+    "spotify_artist_id": "7lWqHF10pN6PLkKy7xpKrA",
+    "official_site": null,
+    "description": "早坂好恵の代表曲をまとめた公式のプレイリスト「This Is 早坂好恵」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-890",
@@ -22313,6 +22381,31 @@
     "added_date": "2026-11-19",
     "updated_date": "2026-11-19",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1503",
+    "name": "Hiromitsu Kitayama",
+    "ruby": "ひろみつきたやま",
+    "kana": "ヒロミツキタヤマ",
+    "romaji": [
+      "hiromitsukitayama"
+    ],
+    "aliases": [
+      "北山宏光",
+      "きたやまひろみつ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32fWED",
+    "spotify_artist_id": "5aj6oLCY3WS8HZ7zd5VWQ9",
+    "official_site": null,
+    "description": "Hiromitsu Kitayamaの代表曲をまとめた公式のプレイリスト「This Is Hiromitsu Kitayama」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-953",
@@ -28407,6 +28500,28 @@
     "added_date": "2026-11-27",
     "updated_date": "2026-11-27",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1507",
+    "name": "由紀さおり",
+    "ruby": "ゆきさおり",
+    "kana": "ユキサオリ",
+    "romaji": [
+      "yukisaori"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2F4myC",
+    "spotify_artist_id": "4xMe6s0HgL2CSpUpJO5bd6",
+    "official_site": null,
+    "description": "由紀さおりの代表曲をまとめた公式のプレイリスト「This Is 由紀さおり」",
+    "tags": [
+      "女性ソロ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-1208",
