@@ -13331,7 +13331,7 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nDC6Y"
     ],
-"extra_labels": {
+    "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nDC6Y": "ラッツ & スター"
     },
     "spotify_artist_id": "11B3d9x2J59NnHRsyoo4xA",
@@ -29740,13 +29740,13 @@
       "and"
     ],
     "aliases": [
-"シャネルズ"
+      "シャネルズ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nDC6Y",
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4"
     ],
-"extra_labels": {
+    "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4": "シャネルズ"
     },
     "spotify_artist_id": "7oT2BTGNyrXyoE3CLlepMk",
