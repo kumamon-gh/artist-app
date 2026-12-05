@@ -1,136 +1,5 @@
 [
   {
-    "name": "大友康平",
-    "ruby": "おおともこうへい",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4AXW4W",
-    "spotify_artist_id": "7L2aPw2o4ZQRdNYkt2iHRf",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "堂珍嘉邦",
-    "ruby": "どうちんよしくに",
-    "aliases": [
-      "堂珍よしくに"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CHuQI",
-    "spotify_artist_id": "4tPPQOFohkihITgZWbn2dx",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "串田アキラ",
-    "ruby": "くしだあきら",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO02FRdM",
-    "spotify_artist_id": "0bSMYtPqoMqQoRNtZLoqMD",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "キンモクセイ",
-    "ruby": "きんもくせい",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0zMIfb",
-    "spotify_artist_id": "14UjZg0MdiVjAkbqWNFsIt",
-    "tags": [
-"男性グループ",
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "東京ディズニーランド",
-    "ruby": "とうきょうでぃずにーらんど",
-    "aliases": [
-      "TDL",
-      "ディズニーランド"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3kCNdh",
-    "spotify_artist_id": "5EPQb0h5U2AWk8OxzEWxx2",
-    "tags": [
-      "その他",
-      "邦楽"
-    ]
-  },
-{
-    "name": "東京ディズニーシー",
-    "ruby": "とうきょうでぃずにーしー",
-    "aliases": [
-      "TDS",
-      "ディズニーシー"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1hR8VJ",
-    "spotify_artist_id": "2g9DwrKeZdqfveNl05NfBV",
-    "tags": [
-      "その他",
-      "邦楽"
-    ]
-  },
-{
-    "name": "藍坊主",
-    "ruby": "あおぼうず",
-    "aliases": [
-"あいぼうず"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2chqop",
-    "spotify_artist_id": "3LVkOYKVMTJGOY1vuYh6He",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "さユり",
-    "ruby": "さゆり",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17opW1",
-    "spotify_artist_id": "1YLxQZIGsaZq9rvFu8zeRz",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "TAEYEON",
-    "ruby": "てよん",
-    "aliases": [
-      "TY",
-"テング",
-      "태연",
-"탱구"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DXcNVMy4Nf9Si",
-    "spotify_artist_id": "3qNVuliS40BLgXGxhdBdqu",
-    "tags": [
-      "女性ソロ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-{
-    "name": "NAYEON",
-    "ruby": "なよん",
-    "aliases": [
-      "NY",
-      "나연"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO15rqpP",
-    "spotify_artist_id": "1VwDG9aBflQupaFNjUru9A",
-    "tags": [
-      "女性ソロ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -812,6 +681,30 @@
     "added_date": "2026-12-02",
     "updated_date": "2026-12-02",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1547",
+    "name": "藍坊主",
+    "ruby": "あおぼうず",
+    "kana": "アオボウズ",
+    "romaji": [
+      "aobouzu"
+    ],
+    "aliases": [
+      "あいぼうず"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2chqop",
+    "spotify_artist_id": "3LVkOYKVMTJGOY1vuYh6He",
+    "official_site": null,
+    "description": "藍坊主の代表曲をまとめた公式のプレイリスト「This Is 藍坊主」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
   },
   {
     "id": "artist-1342",
@@ -6548,6 +6441,28 @@
     "color": "#fe7163"
   },
   {
+    "id": "artist-1541",
+    "name": "大友康平",
+    "ruby": "おおともこうへい",
+    "kana": "オオトモコウヘイ",
+    "romaji": [
+      "ootomokouhei"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4AXW4W",
+    "spotify_artist_id": "7L2aPw2o4ZQRdNYkt2iHRf",
+    "official_site": null,
+    "description": "大友康平の代表曲をまとめた公式のプレイリスト「This Is 大友康平」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
+  },
+  {
     "id": "artist-295",
     "name": "大橋純子",
     "ruby": "おおはしじゅんこ",
@@ -9590,6 +9505,52 @@
     "color": "#fda42a"
   },
   {
+    "id": "artist-1544",
+    "name": "キンモクセイ",
+    "ruby": "きんもくせい",
+    "kana": "キンモクセイ",
+    "romaji": [
+      "kinmokusei"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0zMIfb",
+    "spotify_artist_id": "14UjZg0MdiVjAkbqWNFsIt",
+    "official_site": null,
+    "description": "キンモクセイの代表曲をまとめた公式のプレイリスト「This Is キンモクセイ」",
+    "tags": [
+      "男性グループ",
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
+  },
+  {
+    "id": "artist-1543",
+    "name": "串田アキラ",
+    "ruby": "くしだあきら",
+    "kana": "クシダアキラ",
+    "romaji": [
+      "kushidaakira",
+      "kusidaakira"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO02FRdM",
+    "spotify_artist_id": "0bSMYtPqoMqQoRNtZLoqMD",
+    "official_site": null,
+    "description": "串田アキラの代表曲をまとめた公式のプレイリスト「This Is 串田アキラ」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
+  },
+  {
     "id": "artist-400",
     "name": "九州男",
     "ruby": "くすお",
@@ -12438,6 +12399,28 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1548",
+    "name": "さユり",
+    "ruby": "さゆり",
+    "kana": "サユリ",
+    "romaji": [
+      "sayuri"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17opW1",
+    "spotify_artist_id": "1YLxQZIGsaZq9rvFu8zeRz",
+    "official_site": null,
+    "description": "さユりの代表曲をまとめた公式のプレイリスト「This Is さユり」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
   },
   {
     "id": "artist-512",
@@ -17783,6 +17766,34 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1549",
+    "name": "TAEYEON",
+    "ruby": "てよん",
+    "kana": "テヨン",
+    "romaji": [
+      "taeyeon"
+    ],
+    "aliases": [
+      "TY",
+      "テング",
+      "태연",
+      "탱구"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DXcNVMy4Nf9Si",
+    "spotify_artist_id": "3qNVuliS40BLgXGxhdBdqu",
+    "official_site": null,
+    "description": "TAEYEONの代表曲をまとめた公式のプレイリスト「This Is TAEYEON」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
+  },
+  {
     "id": "artist-727",
     "name": "寺尾聰",
     "ruby": "てらおあきら",
@@ -18117,6 +18128,57 @@
     "color": "#f79bd2"
   },
   {
+    "id": "artist-1546",
+    "name": "東京ディズニーシー",
+    "ruby": "とうきょうでぃずにーしー",
+    "kana": "トウキョウディズニーシー",
+    "romaji": [
+      "toukyoudizuniishii",
+      "toukyoudizuniisii"
+    ],
+    "aliases": [
+      "TDS",
+      "ディズニーシー"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1hR8VJ",
+    "spotify_artist_id": "2g9DwrKeZdqfveNl05NfBV",
+    "official_site": null,
+    "description": "東京ディズニーシーの代表曲をまとめた公式のプレイリスト「This Is 東京ディズニーシー」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
+  },
+  {
+    "id": "artist-1545",
+    "name": "東京ディズニーランド",
+    "ruby": "とうきょうでぃずにーらんど",
+    "kana": "トウキョウディズニーランド",
+    "romaji": [
+      "toukyoudizuniirando"
+    ],
+    "aliases": [
+      "TDL",
+      "ディズニーランド"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3kCNdh",
+    "spotify_artist_id": "5EPQb0h5U2AWk8OxzEWxx2",
+    "official_site": null,
+    "description": "東京ディズニーランドの代表曲をまとめた公式のプレイリスト「This Is 東京ディズニーランド」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
+  },
+  {
     "id": "artist-741",
     "name": "東京パフォーマンスドール",
     "ruby": "とうきょうぱふぉーまんすどーる",
@@ -18202,6 +18264,31 @@
     "added_date": "2026-11-10",
     "updated_date": "2026-11-10",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1542",
+    "name": "堂珍嘉邦",
+    "ruby": "どうちんよしくに",
+    "kana": "ドウチンヨシクニ",
+    "romaji": [
+      "douchinyoshikuni",
+      "doutinyosikuni"
+    ],
+    "aliases": [
+      "堂珍よしくに"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CHuQI",
+    "spotify_artist_id": "4tPPQOFohkihITgZWbn2dx",
+    "official_site": null,
+    "description": "堂珍嘉邦の代表曲をまとめた公式のプレイリスト「This Is 堂珍嘉邦」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
   },
   {
     "id": "artist-744",
@@ -19807,6 +19894,32 @@
     "added_date": "2026-11-14",
     "updated_date": "2026-11-14",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1550",
+    "name": "NAYEON",
+    "ruby": "なよん",
+    "kana": "ナヨン",
+    "romaji": [
+      "nayeon"
+    ],
+    "aliases": [
+      "NY",
+      "나연"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO15rqpP",
+    "spotify_artist_id": "1VwDG9aBflQupaFNjUru9A",
+    "official_site": null,
+    "description": "NAYEONの代表曲をまとめた公式のプレイリスト「This Is NAYEON」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-06",
+    "updated_date": "2026-12-06",
+    "color": ""
   },
   {
     "id": "artist-814",
