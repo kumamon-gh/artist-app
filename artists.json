@@ -1,5 +1,133 @@
 [
   {
+    "name": "大友康平",
+    "ruby": "おおともこうへい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4AXW4W",
+    "spotify_artist_id": "7L2aPw2o4ZQRdNYkt2iHRf",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "堂珍嘉邦",
+    "ruby": "どうちんよしくに",
+    "aliases": [
+      "堂珍よしくに"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CHuQI",
+    "spotify_artist_id": "4tPPQOFohkihITgZWbn2dx",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "串田アキラ",
+    "ruby": "くしだあきら",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO02FRdM",
+    "spotify_artist_id": "0bSMYtPqoMqQoRNtZLoqMD",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "キンモクセイ",
+    "ruby": "きんもくせい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0zMIfb",
+    "spotify_artist_id": "14UjZg0MdiVjAkbqWNFsIt",
+    "tags": [
+"男性グループ",
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "東京ディズニーランド",
+    "ruby": "とうきょうでぃずにーらんど",
+    "aliases": [
+      "TDL",
+      "ディズニーランド"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3kCNdh",
+    "spotify_artist_id": "5EPQb0h5U2AWk8OxzEWxx2",
+    "tags": [
+      "その他",
+{
+    "name": "東京ディズニーシー",
+    "ruby": "とうきょうでぃずにーしー",
+    "aliases": [
+      "TDS",
+      "ディズニーシー"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1hR8VJ",
+    "spotify_artist_id": "2g9DwrKeZdqfveNl05NfBV",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "藍坊主",
+    "ruby": "あおぼうず",
+    "aliases": [
+"あいぼうず"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2chqop",
+    "spotify_artist_id": "3LVkOYKVMTJGOY1vuYh6He",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "さユり",
+    "ruby": "さゆり",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17opW1",
+    "spotify_artist_id": "1YLxQZIGsaZq9rvFu8zeRz",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "TAEYEON",
+    "ruby": "てよん",
+    "aliases": [
+      "TY",
+"テング",
+      "태연",
+"탱구"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DXcNVMy4Nf9Si",
+    "spotify_artist_id": "3qNVuliS40BLgXGxhdBdqu",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "NAYEON",
+    "ruby": "なよん",
+    "aliases": [
+      "NY",
+      "나연"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO15rqpP",
+    "spotify_artist_id": "1VwDG9aBflQupaFNjUru9A",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
