@@ -13328,6 +13328,12 @@
       "ラッツ&スター"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nDC6Y"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nDC6Y": "ラッツ & スター"
+    },
     "spotify_artist_id": "11B3d9x2J59NnHRsyoo4xA",
     "official_site": null,
     "description": "シャネルズの代表曲をまとめた公式のプレイリスト「This Is シャネルズ」",
@@ -29733,8 +29739,16 @@
       "rattuandosutaa",
       "and"
     ],
-    "aliases": [],
+    "aliases": [
+"シャネルズ"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4nDC6Y",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8m4": "シャネルズ"
+    },
     "spotify_artist_id": "7oT2BTGNyrXyoE3CLlepMk",
     "official_site": null,
     "description": "ラッツ & スターの代表曲をまとめた公式のプレイリスト「This Is ラッツ & スター」",
