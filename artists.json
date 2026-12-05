@@ -1,79 +1,5 @@
 [
   {
-    "name": "三宅健",
-    "ruby": "みやけけん",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3J7nim",
-    "spotify_artist_id": "6jxv5njEC0TQ7R6zYvcmHb",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "清春",
-    "ruby": "きよはる",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0YbCAo",
-    "spotify_artist_id": "1Jt0plJvCjpJ956Y8p1E7A",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "道重さゆみ",
-    "ruby": "みちしげさゆみ",
-    "aliases": [
-"さゆ"
-],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ELTmG",
-    "spotify_artist_id": "6cjJkgFmYi0JLQzsRrDos4",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "チェッカーズ",
-    "ruby": "ちぇっかーず",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO392u8D",
-    "spotify_artist_id": "5lA50TmLEmo7BkEYBu7hS1",
-    "tags": [
-      "バンド",
-      "J-POP",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "G-DRAGON",
-    "ruby": "じーどらごん",
-    "aliases": [
-      "GD",
-      "지드래곤",
-"지디"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Jy5Gw",
-    "spotify_artist_id": "30b9WulBM8sFuBo17nNq9c",
-    "tags": [
-      "男性ソロ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-{
-    "name": "STARGLOW",
-    "ruby": "すたーぐろう",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0HYdB9",
-    "spotify_artist_id": "1iw2iFU0Tpq7xvkX4VZyfZ",
-    "tags": [
-      "男性グループ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -9064,6 +8990,28 @@
     "color": "#f37e01"
   },
   {
+    "id": "artist-1509",
+    "name": "清春",
+    "ruby": "きよはる",
+    "kana": "キヨハル",
+    "romaji": [
+      "kiyoharu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0YbCAo",
+    "spotify_artist_id": "1Jt0plJvCjpJ956Y8p1E7A",
+    "official_site": null,
+    "description": "清春の代表曲をまとめた公式のプレイリスト「This Is 清春」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-395",
     "name": "Kiroro",
     "ruby": "きろろ",
@@ -12644,6 +12592,33 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1512",
+    "name": "G-DRAGON",
+    "ruby": "じーどらごん",
+    "kana": "ジードラゴン",
+    "romaji": [
+      "gdragon"
+    ],
+    "aliases": [
+      "GD",
+      "지드래곤",
+      "지디"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Jy5Gw",
+    "spotify_artist_id": "30b9WulBM8sFuBo17nNq9c",
+    "official_site": null,
+    "description": "G-DRAGONの代表曲をまとめた公式のプレイリスト「This Is G-DRAGON」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-540",
     "name": "篠原ともえ",
     "ruby": "しのはらともえ",
@@ -14190,6 +14165,28 @@
     "added_date": "2026-11-07",
     "updated_date": "2026-11-07",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1513",
+    "name": "STARGLOW",
+    "ruby": "すたーぐろう",
+    "kana": "スターグロウ",
+    "romaji": [
+      "starglow"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0HYdB9",
+    "spotify_artist_id": "1iw2iFU0Tpq7xvkX4VZyfZ",
+    "official_site": null,
+    "description": "STARGLOWの代表曲をまとめた公式のプレイリスト「This Is STARGLOW」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-603",
@@ -16082,6 +16079,30 @@
     "added_date": "2026-11-09",
     "updated_date": "2026-11-09",
     "color": "#fec863"
+  },
+  {
+    "id": "artist-1511",
+    "name": "チェッカーズ",
+    "ruby": "ちぇっかーず",
+    "kana": "チェッカーズ",
+    "romaji": [
+      "chekkaazu",
+      "tekkaazu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO392u8D",
+    "spotify_artist_id": "5lA50TmLEmo7BkEYBu7hS1",
+    "official_site": null,
+    "description": "チェッカーズの代表曲をまとめた公式のプレイリスト「This Is チェッカーズ」",
+    "tags": [
+      "バンド",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-683",
@@ -26016,6 +26037,31 @@
     "color": "#f47e01"
   },
   {
+    "id": "artist-1510",
+    "name": "道重さゆみ",
+    "ruby": "みちしげさゆみ",
+    "kana": "ミチシゲサユミ",
+    "romaji": [
+      "michishigesayumi",
+      "mitisigesayumi"
+    ],
+    "aliases": [
+      "さゆ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ELTmG",
+    "spotify_artist_id": "6cjJkgFmYi0JLQzsRrDos4",
+    "official_site": null,
+    "description": "道重さゆみの代表曲をまとめた公式のプレイリスト「This Is 道重さゆみ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
+  },
+  {
     "id": "artist-1100",
     "name": "観月ありさ",
     "ruby": "みづきありさ",
@@ -26369,6 +26415,28 @@
     "added_date": "2026-11-25",
     "updated_date": "2026-11-25",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1508",
+    "name": "三宅健",
+    "ruby": "みやけけん",
+    "kana": "ミヤケケン",
+    "romaji": [
+      "miyakeken"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3J7nim",
+    "spotify_artist_id": "6jxv5njEC0TQ7R6zYvcmHb",
+    "official_site": null,
+    "description": "三宅健の代表曲をまとめた公式のプレイリスト「This Is 三宅健」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-05",
+    "updated_date": "2026-12-05",
+    "color": ""
   },
   {
     "id": "artist-1115",
