@@ -2162,7 +2162,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1402",
@@ -2290,7 +2290,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-1406",
@@ -2403,7 +2403,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-1410",
@@ -3116,7 +3116,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1439",
@@ -4100,7 +4100,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1480",
@@ -4537,7 +4537,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f47e00"
   },
   {
     "id": "artist-205",
@@ -4745,6 +4745,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1R9pvP"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1R9pvP": "#fe7163"
+    },
     "spotify_artist_id": "7lbSsjYACZHn1MSDXPxNF2",
     "official_site": null,
     "description": "宇多田ヒカルの代表曲をまとめた公式のプレイリスト「This Is 宇多田ヒカル」",
@@ -8417,7 +8420,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-363",
@@ -9236,7 +9239,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-396",
@@ -9916,7 +9919,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-1502",
@@ -10821,7 +10824,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#ffc863"
   },
   {
     "id": "artist-456",
@@ -11936,7 +11939,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#f37e01"
   },
   {
     "id": "artist-500",
@@ -13336,7 +13339,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#ff7163"
   },
   {
     "id": "artist-556",
@@ -15981,7 +15984,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-663",
@@ -16515,6 +16518,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3U2Sby"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3U2Sby": "#16d1a6"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3U2Sby": "チームしゃちほこ"
     },
@@ -16547,6 +16553,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42Cci8"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42Cci8": "#fea42a"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO42Cci8": "TEAM SHACHI"
     },
@@ -16560,7 +16569,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-687",
@@ -19729,7 +19738,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fda42a"
   },
   {
     "id": "artist-822",
@@ -20002,7 +20011,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-832",
@@ -29323,7 +29332,7 @@
     "status": "published",
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1218",
