@@ -1,5 +1,16 @@
 [
   {
+    "name": "天野月子",
+    "ruby": "あまのつきこ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90",
+    "spotify_artist_id": "0BFjmwTaZOQD7KM2STt4rq",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -1957,9 +1968,13 @@
       "amanotuki"
     ],
     "aliases": [
-      "天野月子"
+      "天野月子",
+      "あまのつきこ"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36"
+    ],
     "spotify_artist_id": "7kB0Cgbgs32IvfllaWgJKV",
     "official_site": null,
     "description": "天野月の代表曲をまとめた公式のプレイリスト「This Is 天野月」",
@@ -9171,7 +9186,7 @@
     "status": "published",
     "added_date": "2026-11-01",
     "updated_date": "2026-11-01",
-    "color": "#523129"
+    "color": ""
   },
   {
     "id": "artist-383",
@@ -12290,21 +12305,21 @@
   },
   {
     "id": "artist-1523",
-    "name": "サトシ(CV:松本梨香)",
-    "ruby": "さとししーぶいまつもとりか",
-    "kana": "サトシシーブイマツモトリカ",
+    "name": "サトシ",
+    "ruby": "さとし",
+    "kana": "サトシ",
     "romaji": [
-      "satoshishiibuimatsumotorika",
-      "satosisiibuimatumotorika",
-      "cv"
+      "satoshi",
+      "satosi"
     ],
     "aliases": [
-      "松本梨香"
+      "松本梨香",
+      "まつもとりか"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2TEKP3",
     "spotify_artist_id": "4W1d1c48W1NQZArFVHyQO8",
     "official_site": null,
-    "description": "サトシ(CV:松本梨香)の代表曲をまとめた公式のプレイリスト「This Is サトシ(CV:松本梨香)」",
+    "description": "サトシの代表曲をまとめた公式のプレイリスト「This Is サトシ」",
     "tags": [
       "女性ソロ",
       "J-POP"
@@ -15239,7 +15254,7 @@
     "status": "published",
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
-    "color": "#16d1a6"
+    "color": ""
   },
   {
     "id": "artist-612",
@@ -20619,19 +20634,22 @@
   },
   {
     "id": "artist-830",
-    "name": "Nissy(西島隆弘)",
-    "ruby": "にっしーにしじまたかひろ",
+    "name": "Nissy",
+    "ruby": "にっしー",
     "kana": "ニッシーニシジマタカヒロ",
     "romaji": [
-      "nisshiinishijimatakahiro",
-      "nissiinisizimatakahiro",
+      "nisshii",
+      "nissii",
       "nissy"
     ],
-    "aliases": [],
+    "aliases": [
+      "西島隆弘",
+      "にしじまたかひろ"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2N7HMs",
     "spotify_artist_id": "4L9VSeE7K3BTBndqEL9A6q",
     "official_site": null,
-    "description": "Nissy(西島隆弘)の代表曲をまとめた公式のプレイリスト「This Is Nissy(西島隆弘)」",
+    "description": "Nissyの代表曲をまとめた公式のプレイリスト「This Is Nissy」",
     "tags": [
       "男性ソロ",
       "J-POP"
@@ -21061,18 +21079,21 @@
   },
   {
     "id": "artist-1134",
-    "name": "ののちゃん(村方乃々佳)",
-    "ruby": "ののちゃんむらかたののか",
-    "kana": "ノノチャンムラカタノノカ",
+    "name": "ののちゃん",
+    "ruby": "ののちゃん",
+    "kana": "ノノチャン",
     "romaji": [
-      "nonochanmurakatanonoka",
-      "nonotyanmurakatanonoka"
+      "nonochan",
+      "nonotyan"
     ],
-    "aliases": [],
+    "aliases": [
+      "村方乃々佳",
+      "むらかたののか"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0i3dMD",
     "spotify_artist_id": "0BrwNfE1F5grSe7ZDtwOQ1",
     "official_site": null,
-    "description": "ののちゃん(村方乃々佳)の代表曲をまとめた公式のプレイリスト「This Is ののちゃん(村方乃々佳)」",
+    "description": "ののちゃんの代表曲をまとめた公式のプレイリスト「This Is ののちゃん」",
     "tags": [
       "女性ソロ",
       "J-POP"
@@ -24286,18 +24307,18 @@
   },
   {
     "id": "artist-975",
-    "name": "藤井風-Fujii Kaze-",
-    "ruby": "ふじいかぜふじいかぜ",
-    "kana": "フジイカゼフジイカゼ",
+    "name": "藤井風",
+    "ruby": "ふじいかぜ",
+    "kana": "フジイカゼ",
     "romaji": [
-      "fujiikazefujiikaze",
+      "fujiikaze",
       "huziikaze"
     ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DWSgrQDsmAXok",
     "spotify_artist_id": "6bDWAcdtVR3WHz2xtiIPUi",
     "official_site": null,
-    "description": "藤井風-Fujii Kaze-の代表曲をまとめた公式のプレイリスト「This Is 藤井風-Fujii Kaze-」",
+    "description": "藤井風の代表曲をまとめた公式のプレイリスト「This Is 藤井風」",
     "tags": [
       "男性ソロ",
       "J-POP"
