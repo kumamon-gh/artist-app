@@ -1,16 +1,5 @@
 [
   {
-    "name": "天野月子",
-    "ruby": "あまのつきこ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90",
-    "spotify_artist_id": "0BFjmwTaZOQD7KM2STt4rq",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -1986,6 +1975,29 @@
     "added_date": "2026-12-03",
     "updated_date": "2026-12-03",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1571",
+    "name": "天野月子",
+    "ruby": "あまのつきこ",
+    "kana": "アマノツキコ",
+    "romaji": [
+      "amanotsukiko",
+      "amanotukiko"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90",
+    "spotify_artist_id": "0BFjmwTaZOQD7KM2STt4rq",
+    "official_site": null,
+    "description": "天野月子の代表曲をまとめた公式のプレイリスト「This Is 天野月子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
   },
   {
     "id": "artist-1394",
