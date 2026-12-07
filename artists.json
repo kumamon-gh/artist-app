@@ -1,123 +1,5 @@
 [
   {
-    "name": "鈴木杏奈",
-    "ruby": "すずきあんな",
-    "aliases": [
-      "鈴木あんな"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0NmS7s",
-    "spotify_artist_id": "1rurXiTSARlQc9Q3ybRuwX",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "クラッシュギャルズ",
-    "ruby": "くらっしゅぎゃるず",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uvSza",
-    "spotify_artist_id": "4getlmHU5EdLQe5Bueopda",
-    "tags": [
-      "女性グループ",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "はるちゃん",
-    "ruby": "はるちゃん",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pFQST",
-    "spotify_artist_id": "5NeajkwBOWsGNFvk9YMa82",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "菅原紗由理",
-    "ruby": "すがわらさゆり",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3lzuE1",
-    "spotify_artist_id": "5GpBU9V9SOJoWjZ6l1VMNa",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "HAN-KUN",
-    "ruby": "はんくん",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Jooqs",
-    "spotify_artist_id": "1kS9d3zMyMUdfjL0nII5Kq",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "萩原健一",
-    "ruby": "はぎわらけんいち",
-    "aliases": [
-      "ショーケン"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0JSbzW",
-    "spotify_artist_id": "1lGatnyO6rFF6NzlXvjvDV",
-    "tags": [
-      "男性ソロ",
-      "J-POP",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "沢田聖子",
-    "ruby": "さわだしょうこ",
-    "aliases": [
-      "さわだせいこ",
-      "澤田聖子"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3QxYdi",
-    "spotify_artist_id": "6vT1iz1bV6fPXBrOYwG83c",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "白井貴子",
-    "ruby": "しらいたかこ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Rmm8p",
-    "spotify_artist_id": "1y7GP5VhHWlUs12HH8H5kO",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "YU-A",
-    "ruby": "ゆあ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CLlx6",
-    "spotify_artist_id": "4tWnapoBJtIYcRyCeCRzBv",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "さかいゆう",
-    "ruby": "さかいゆう",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1oxSTN",
-    "spotify_artist_id": "2rgC29v3ZYaGgbzPGh3d9Y",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -9954,6 +9836,29 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1562",
+    "name": "クラッシュギャルズ",
+    "ruby": "くらっしゅぎゃるず",
+    "kana": "クラッシュギャルズ",
+    "romaji": [
+      "kurasshugyaruzu",
+      "kurassyugyaruzu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uvSza",
+    "spotify_artist_id": "4getlmHU5EdLQe5Bueopda",
+    "official_site": null,
+    "description": "クラッシュギャルズの代表曲をまとめた公式のプレイリスト「This Is クラッシュギャルズ」",
+    "tags": [
+      "女性グループ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
+  },
+  {
     "id": "artist-408",
     "name": "ClariS",
     "ruby": "くらりす",
@@ -11798,6 +11703,28 @@
     "color": "#ffc863"
   },
   {
+    "id": "artist-1570",
+    "name": "さかいゆう",
+    "ruby": "さかいゆう",
+    "kana": "サカイユウ",
+    "romaji": [
+      "sakaiyuu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1oxSTN",
+    "spotify_artist_id": "2rgC29v3ZYaGgbzPGh3d9Y",
+    "official_site": null,
+    "description": "さかいゆうの代表曲をまとめた公式のプレイリスト「This Is さかいゆう」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
+  },
+  {
     "id": "artist-478",
     "name": "サカナクション",
     "ruby": "さかなくしょん",
@@ -12756,6 +12683,32 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1567",
+    "name": "沢田聖子",
+    "ruby": "さわだしょうこ",
+    "kana": "サワダショウコ",
+    "romaji": [
+      "sawadashouko",
+      "sawadasyouko"
+    ],
+    "aliases": [
+      "さわだせいこ",
+      "澤田聖子"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3QxYdi",
+    "spotify_artist_id": "6vT1iz1bV6fPXBrOYwG83c",
+    "official_site": null,
+    "description": "沢田聖子の代表曲をまとめた公式のプレイリスト「This Is 沢田聖子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
   },
   {
     "id": "artist-516",
@@ -14391,6 +14344,29 @@
     "color": "#f37e00"
   },
   {
+    "id": "artist-1568",
+    "name": "白井貴子",
+    "ruby": "しらいたかこ",
+    "kana": "シライタカコ",
+    "romaji": [
+      "shiraitakako",
+      "siraitakako"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Rmm8p",
+    "spotify_artist_id": "1y7GP5VhHWlUs12HH8H5kO",
+    "official_site": null,
+    "description": "白井貴子の代表曲をまとめた公式のプレイリスト「This Is 白井貴子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
+  },
+  {
     "id": "artist-580",
     "name": "私立恵比寿中学",
     "ruby": "しりつえびすちゅうがく",
@@ -14640,6 +14616,28 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1564",
+    "name": "菅原紗由理",
+    "ruby": "すがわらさゆり",
+    "kana": "スガワラサユリ",
+    "romaji": [
+      "sugawarasayuri"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3lzuE1",
+    "spotify_artist_id": "5GpBU9V9SOJoWjZ6l1VMNa",
+    "official_site": null,
+    "description": "菅原紗由理の代表曲をまとめた公式のプレイリスト「This Is 菅原紗由理」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
+  },
+  {
     "id": "artist-589",
     "name": "菅原都々子",
     "ruby": "すがわらつづこ",
@@ -14877,6 +14875,30 @@
     "added_date": "2026-11-07",
     "updated_date": "2026-11-07",
     "color": "#e4ac8a"
+  },
+  {
+    "id": "artist-1561",
+    "name": "鈴木杏奈",
+    "ruby": "すずきあんな",
+    "kana": "スズキアンナ",
+    "romaji": [
+      "suzukianna"
+    ],
+    "aliases": [
+      "鈴木あんな"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0NmS7s",
+    "spotify_artist_id": "1rurXiTSARlQc9Q3ybRuwX",
+    "official_site": null,
+    "description": "鈴木杏奈の代表曲をまとめた公式のプレイリスト「This Is 鈴木杏奈」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
   },
   {
     "id": "artist-1560",
@@ -21315,6 +21337,32 @@
     "color": "#95c90d"
   },
   {
+    "id": "artist-1566",
+    "name": "萩原健一",
+    "ruby": "はぎわらけんいち",
+    "kana": "ハギワラケンイチ",
+    "romaji": [
+      "hagiwarakenichi",
+      "hagiwarakeniti"
+    ],
+    "aliases": [
+      "ショーケン"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0JSbzW",
+    "spotify_artist_id": "1lGatnyO6rFF6NzlXvjvDV",
+    "official_site": null,
+    "description": "萩原健一の代表曲をまとめた公式のプレイリスト「This Is 萩原健一」",
+    "tags": [
+      "男性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
+  },
+  {
     "id": "artist-858",
     "name": "BUCK-TICK",
     "ruby": "ばくちく",
@@ -22350,6 +22398,29 @@
     "color": "#ff7163"
   },
   {
+    "id": "artist-1563",
+    "name": "はるちゃん",
+    "ruby": "はるちゃん",
+    "kana": "ハルチャン",
+    "romaji": [
+      "haruchan",
+      "harutyan"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pFQST",
+    "spotify_artist_id": "5NeajkwBOWsGNFvk9YMa82",
+    "official_site": null,
+    "description": "はるちゃんの代表曲をまとめた公式のプレイリスト「This Is はるちゃん」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
+  },
+  {
     "id": "artist-898",
     "name": "春畑道哉",
     "ruby": "はるはたみちや",
@@ -22418,6 +22489,28 @@
     "added_date": "2026-11-18",
     "updated_date": "2026-11-18",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1565",
+    "name": "HAN-KUN",
+    "ruby": "はんくん",
+    "kana": "ハンクン",
+    "romaji": [
+      "hankun"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Jooqs",
+    "spotify_artist_id": "1kS9d3zMyMUdfjL0nII5Kq",
+    "official_site": null,
+    "description": "HAN-KUNの代表曲をまとめた公式のプレイリスト「This Is HAN-KUN」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
   },
   {
     "id": "artist-900",
@@ -29676,6 +29769,28 @@
     "added_date": "2026-11-27",
     "updated_date": "2026-11-27",
     "color": "#f47e01"
+  },
+  {
+    "id": "artist-1569",
+    "name": "YU-A",
+    "ruby": "ゆあ",
+    "kana": "ユア",
+    "romaji": [
+      "yua"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CLlx6",
+    "spotify_artist_id": "4tWnapoBJtIYcRyCeCRzBv",
+    "official_site": null,
+    "description": "YU-Aの代表曲をまとめた公式のプレイリスト「This Is YU-A」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-07",
+    "updated_date": "2026-12-07",
+    "color": ""
   },
   {
     "id": "artist-1201",
