@@ -1,5 +1,124 @@
 [
   {
+    "name": "尾崎亜美",
+    "ruby": "おざきあみ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ihRzM",
+    "spotify_artist_id": "0BPn2k0BoBN6XceavMVCTj",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "しまじろう",
+    "ruby": "しまじろう",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3bSnJv",
+    "spotify_artist_id": "5qiiphHyD1tvreudXExTgL",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "しまじろうのわお!",
+    "ruby": "しまじろうのわお",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO142fUB",
+    "spotify_artist_id": "1TbLToGHZVgqMI2A6U6uaW",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "ツイスト",
+    "ruby": "ついすと",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2vzSiV",
+    "spotify_artist_id": "4hZPOAxi6owjlwhmiAovMc",
+    "tags": [
+      "バンド",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "松浦航大",
+    "ruby": "まつうらこうだい",
+    "aliases": [
+      "松浦こうだい"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1389W8",
+    "spotify_artist_id": "1RGb47INbYgJlwD94YeSto",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "SOUL'd OUT",
+    "ruby": "そうるどあうと",
+    "aliases": [
+      "S.O"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0PC2DS",
+    "spotify_artist_id": "1vdERZ9WP3Uyx4FNkT4hqK",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "MORISAKI WIN",
+    "ruby": "もりさきうぃん",
+    "aliases": [
+      "森崎ウィン"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1d2Kf6",
+    "spotify_artist_id": "289Ot2yPeAD9g1epQ6NBwi",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "アキシブproject",
+    "ruby": "あきしぶぷろじぇくと",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26D6cp",
+    "spotify_artist_id": "3CxxKxNRwPA17HmV5FejRv",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "SUPER★DRAGON",
+    "ruby": "すーぱーどらごん",
+    "aliases": [
+      "スパドラ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1CiuIM",
+    "spotify_artist_id": "2O86rYMEuvyrkOhyooK87W",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "辰巳ゆうと",
+    "ruby": "たつみゆうと",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0neFXn",
+    "spotify_artist_id": "0K3JOW8WPi8dQNPEd4kXzo",
+    "tags": [
+      "男性ソロ",
+      "演歌"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
