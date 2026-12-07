@@ -1962,8 +1962,12 @@
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh",
     "extra_urls": [
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36"
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90"
     ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90": "天野月子"
+    },
     "spotify_artist_id": "7kB0Cgbgs32IvfllaWgJKV",
     "official_site": null,
     "description": "天野月の代表曲をまとめた公式のプレイリスト「This Is 天野月」",
@@ -1987,6 +1991,14 @@
     ],
     "aliases": [],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh": "天野月 1",
+  "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36": "天野月 2"
+    },
     "spotify_artist_id": "0BFjmwTaZOQD7KM2STt4rq",
     "official_site": null,
     "description": "天野月子の代表曲をまとめた公式のプレイリスト「This Is 天野月子」",
