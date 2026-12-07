@@ -1,5 +1,130 @@
 [
   {
+    "name": "ハロプロ研修生",
+    "ruby": "はろぷろけんしゅうせい",
+    "aliases": [
+      "ハロ研"
+],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3M3XLM",
+    "spotify_artist_id": "6or0gUJ5Vhxg56YxzkcVAH",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "冠二郎",
+    "ruby": "かんむりじろう",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO27ROQp",
+    "spotify_artist_id": "3EAVheCcEXlnkEd9B3mVen",
+    "tags": [
+      "男性ソロ",
+      "演歌"
+    ]
+  },
+{
+    "name": "クレンチ&ブリスタ",
+    "ruby": "くれんちあんどぶりすた",
+    "aliases": [
+      "クレブリ",
+"C&B"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0SDPgK",
+    "spotify_artist_id": "1AfHhWwkG0uL5lVgnJok8O",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "若旦那",
+    "ruby": "わかだんな",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0QwVZm",
+    "spotify_artist_id": "1wKhIWJZOmQco45YegsUHD",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "綾戸智恵",
+    "ruby": "あやどちえ",
+    "aliases": [
+      "綾戸ちえ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO00auAw",
+    "spotify_artist_id": "07IC6dD4wixeMza24LhKoU",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "大槻ケンヂ",
+    "ruby": "おおつきけんじ",
+    "aliases": [
+      "大月けんじ",
+      "オーケン"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0EwPE6",
+    "spotify_artist_id": "1cNwl0vOII9InMg1QWiW1W",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "大野雄大",
+    "ruby": "おおのゆうだい",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2VqchT",
+    "spotify_artist_id": "4YX4877oTbkuhiKnanhWux",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "花田ゆういちろう",
+    "ruby": "はなだゆういちろう",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1l0l21",
+    "spotify_artist_id": "  2lo1OijCkqep3G9sJexvLh",
+    "tags": [
+      "男性ソロ",
+      "邦楽"
+    ]
+  },
+{
+    "name": "横山輝一",
+    "ruby": "よこやまきいち",
+    "aliases": [
+      "横山てるかず",
+"よこやまてるかず"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1YePFr",
+    "spotify_artist_id": "3oAThuPJYxvndO0yfmdDvo",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "鈴木瑛美子",
+    "ruby": "すずきえみこ",
+    "aliases": [
+      "鈴木えみこ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4cpUnp",
+    "spotify_artist_id": "76epfImetf9M3joFnNTrlJ",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
