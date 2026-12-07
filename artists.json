@@ -940,7 +940,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1497",
@@ -1989,6 +1989,10 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36": "#ffc863",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90": "#e4ac89"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ibV90": "天野月子"
     },
@@ -2019,6 +2023,10 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh": "#f89bd2",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36": "#ffc863"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4l3zEh": "天野月 1",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1sru36": "天野月 2"
@@ -2033,7 +2041,7 @@
     "status": "published",
     "added_date": "2026-12-07",
     "updated_date": "2026-12-07",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-1394",
@@ -6966,7 +6974,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-304",
@@ -9256,7 +9264,7 @@
     "status": "published",
     "added_date": "2026-11-01",
     "updated_date": "2026-11-01",
-    "color": ""
+    "color": "#523129"
   },
   {
     "id": "artist-383",
@@ -13581,7 +13589,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-1574",
@@ -13604,7 +13612,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#fea52a"
   },
   {
     "id": "artist-545",
@@ -15370,7 +15378,7 @@
     "status": "published",
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
-    "color": ""
+    "color": "#fde650"
   },
   {
     "id": "artist-612",
@@ -15585,7 +15593,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#e5ac89"
   },
   {
     "id": "artist-620",
@@ -16050,7 +16058,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-638",
@@ -16808,7 +16816,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-666",
@@ -17600,7 +17608,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-698",
@@ -26436,7 +26444,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#fec863"
   },
   {
     "id": "artist-1054",
@@ -28942,7 +28950,7 @@
     "status": "published",
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
-    "color": ""
+    "color": "#fda42a"
   },
   {
     "id": "artist-1156",
