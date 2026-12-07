@@ -1,5 +1,123 @@
 [
   {
+    "name": "鈴木杏奈",
+    "ruby": "すずきあんな",
+    "aliases": [
+      "鈴木あんな"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0NmS7s",
+    "spotify_artist_id": "1rurXiTSARlQc9Q3ybRuwX",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "クラッシュギャルズ",
+    "ruby": "くらっしゅぎゃるず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uvSza",
+    "spotify_artist_id": "4getlmHU5EdLQe5Bueopda",
+    "tags": [
+      "女性グループ",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "はるちゃん",
+    "ruby": "はるちゃん",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pFQST",
+    "spotify_artist_id": "5NeajkwBOWsGNFvk9YMa82",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "菅原紗由理",
+    "ruby": "すがわらさゆり",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3lzuE1",
+    "spotify_artist_id": "5GpBU9V9SOJoWjZ6l1VMNa",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "HAN-KUN",
+    "ruby": "はんくん",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Jooqs",
+    "spotify_artist_id": "1kS9d3zMyMUdfjL0nII5Kq",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "萩原健一",
+    "ruby": "はぎわらけんいち",
+    "aliases": [
+      "ショーケン"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0JSbzW",
+    "spotify_artist_id": "1lGatnyO6rFF6NzlXvjvDV",
+    "tags": [
+      "男性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "沢田聖子",
+    "ruby": "さわだしょうこ",
+    "aliases": [
+      "さわだせいこ",
+      "澤田聖子"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3QxYdi",
+    "spotify_artist_id": "6vT1iz1bV6fPXBrOYwG83c",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "白井貴子",
+    "ruby": "しらいたかこ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Rmm8p",
+    "spotify_artist_id": "1y7GP5VhHWlUs12HH8H5kO",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "YU-A",
+    "ruby": "ゆあ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CLlx6",
+    "spotify_artist_id": "4tWnapoBJtIYcRyCeCRzBv",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "さかいゆう",
+    "ruby": "さかいゆう",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1oxSTN",
+    "spotify_artist_id": "2rgC29v3ZYaGgbzPGh3d9Y",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
