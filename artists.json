@@ -1,139 +1,5 @@
 [
   {
-    "name": "ザ・フォーク・クルセダーズ",
-    "ruby": "ざふぉーくくるせだーず",
-    "aliases": [
-      "フォークル"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XgDhn",
-    "spotify_artist_id": "1HWfI9faTvARWB1e14Dn8b",
-    "tags": [
-      "男性グループ",
-      "J-POP",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "黒沢明とロス・プリモス",
-    "ruby": "くろさわあきらとろすぷりもす",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wDzFz",
-    "spotify_artist_id": "5YNKKsPQEuAUSvGJs4IeFU",
-    "tags": [
-      "男性グループ",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "中尾隆聖",
-    "ruby": "なかおりゅうせい",
-    "aliases": [
-      "中尾りゅうせい",
-      "ばいきんまん"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2or9yY",
-    "spotify_artist_id": "468rrFUOTJ2Oa7Wox9ptho",
-    "tags": [
-      "男性ソロ",
-      "邦楽"
-    ]
-  },
-{
-    "name": "工藤夕貴",
-    "ruby": "くどうゆうき",
-    "aliases": [
-      "工藤ゆうき"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZXHklz",
-    "spotify_artist_id": "03BZRUVJKpPMkCjNElF5U5",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "おかゆ",
-    "ruby": "おかゆ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24x24b",
-    "spotify_artist_id": "3z3cQgzt0xOVZ6RLzk95v0",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "香坂みゆき",
-    "ruby": "こうさかみゆき",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Othkd",
-    "spotify_artist_id": "6srstoDmsRvXddcgZlO28z",
-    "tags": [
-      "女性ソロ",
-      "J-POP",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "恵比寿★マスカッツ",
-    "ruby": "えびすますかっつ",
-    "aliases": [
-      "えびマス"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0tQFSo",
-    "spotify_artist_id": "0V31pUfAlZif00aCw0oKNz",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "戸田恵子",
-    "ruby": "とだけいこ",
-    "aliases": [
-      "アンパンマン"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1i7Si8",
-    "spotify_artist_id": "2gBqMXiaVeB6af4dDB5cP7",
-    "tags": [
-      "女性ソロ",
-      "邦楽"
-    ]
-  },
-{
-    "name": "チャン・グンソク",
-    "ruby": "ちゃんぐんそく",
-    "aliases": [
-"グンちゃん",
-      "JSK",
-      "張根碩",
-      "장근석",
-"근짱"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2e0WD6",
-    "spotify_artist_id": "3OOtuve788y64B4qKtZoci",
-    "tags": [
-      "男性ソロ",
-      "K-POP",
-      "海外アーティスト"
-    ]
-  },
-{
-    "name": "錦織健",
-    "ruby": "にしきおりけん",
-    "aliases": [
-      "錦織けん",
-"にしこりけん",
-"にしこりたける"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1TFRQu",
-    "spotify_artist_id": "3gZQber1hpqr0fpHuDTPst",
-    "tags": [
-      "男性ソロ",
-      "邦楽"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -6023,6 +5889,31 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1618",
+    "name": "恵比寿★マスカッツ",
+    "ruby": "えびすますかっつ",
+    "kana": "エビスマスカッツ",
+    "romaji": [
+      "ebisumasukattsu",
+      "ebisumasukattu"
+    ],
+    "aliases": [
+      "えびマス"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0tQFSo",
+    "spotify_artist_id": "0V31pUfAlZif00aCw0oKNz",
+    "official_site": null,
+    "description": "恵比寿★マスカッツの代表曲をまとめた公式のプレイリスト「This Is 恵比寿★マスカッツ」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
+  },
+  {
     "id": "artist-272",
     "name": "EBiDAN",
     "ruby": "えびだん",
@@ -7019,6 +6910,28 @@
     "added_date": "2026-10-21",
     "updated_date": "2026-10-21",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1616",
+    "name": "おかゆ",
+    "ruby": "おかゆ",
+    "kana": "オカユ",
+    "romaji": [
+      "okayu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24x24b",
+    "spotify_artist_id": "3z3cQgzt0xOVZ6RLzk95v0",
+    "official_site": null,
+    "description": "おかゆの代表曲をまとめた公式のプレイリスト「This Is おかゆ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
   },
   {
     "id": "artist-302",
@@ -10396,6 +10309,30 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1615",
+    "name": "工藤夕貴",
+    "ruby": "くどうゆうき",
+    "kana": "クドウユウキ",
+    "romaji": [
+      "kudouyuuki"
+    ],
+    "aliases": [
+      "工藤ゆうき"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZXHklz",
+    "spotify_artist_id": "03BZRUVJKpPMkCjNElF5U5",
+    "official_site": null,
+    "description": "工藤夕貴の代表曲をまとめた公式のプレイリスト「This Is 工藤夕貴」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
+  },
+  {
     "id": "artist-403",
     "name": "久宝留理子",
     "ruby": "くぼうるりこ",
@@ -10974,6 +10911,28 @@
     "color": "#fe7163"
   },
   {
+    "id": "artist-1613",
+    "name": "黒沢明とロス・プリモス",
+    "ruby": "くろさわあきらとろすぷりもす",
+    "kana": "クロサワアキラトロスプリモス",
+    "romaji": [
+      "kurosawaakiratorosupurimosu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wDzFz",
+    "spotify_artist_id": "5YNKKsPQEuAUSvGJs4IeFU",
+    "official_site": null,
+    "description": "黒沢明とロス・プリモスの代表曲をまとめた公式のプレイリスト「This Is 黒沢明とロス・プリモス」",
+    "tags": [
+      "男性グループ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
+  },
+  {
     "id": "artist-421",
     "name": "globe",
     "ruby": "ぐろーぶ",
@@ -11338,6 +11297,29 @@
     "added_date": "2026-11-04",
     "updated_date": "2026-11-04",
     "color": "#f47e00"
+  },
+  {
+    "id": "artist-1617",
+    "name": "香坂みゆき",
+    "ruby": "こうさかみゆき",
+    "kana": "コウサカミユキ",
+    "romaji": [
+      "kousakamiyuki"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Othkd",
+    "spotify_artist_id": "6srstoDmsRvXddcgZlO28z",
+    "official_site": null,
+    "description": "香坂みゆきの代表曲をまとめた公式のプレイリスト「This Is 香坂みゆき」",
+    "tags": [
+      "女性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
   },
   {
     "id": "artist-434",
@@ -13244,6 +13226,32 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1612",
+    "name": "ザ・フォーク・クルセダーズ",
+    "ruby": "ざふぉーくくるせだーず",
+    "kana": "ザフォーククルセダーズ",
+    "romaji": [
+      "zafookukurusedaazu",
+      "zahookukurusedaazu"
+    ],
+    "aliases": [
+      "フォークル"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XgDhn",
+    "spotify_artist_id": "1HWfI9faTvARWB1e14Dn8b",
+    "official_site": null,
+    "description": "ザ・フォーク・クルセダーズの代表曲をまとめた公式のプレイリスト「This Is ザ・フォーク・クルセダーズ」",
+    "tags": [
+      "男性グループ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
   },
   {
     "id": "artist-508",
@@ -18166,6 +18174,36 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1620",
+    "name": "チャン・グンソク",
+    "ruby": "ちゃんぐんそく",
+    "kana": "チャングンソク",
+    "romaji": [
+      "changunsoku",
+      "tyangunsoku"
+    ],
+    "aliases": [
+      "グンちゃん",
+      "JSK",
+      "張根碩",
+      "장근석",
+      "근짱"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2e0WD6",
+    "spotify_artist_id": "3OOtuve788y64B4qKtZoci",
+    "official_site": null,
+    "description": "チャン・グンソクの代表曲をまとめた公式のプレイリスト「This Is チャン・グンソク」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
+  },
+  {
     "id": "artist-693",
     "name": "ちゃんみな",
     "ruby": "ちゃんみな",
@@ -19956,6 +19994,30 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1619",
+    "name": "戸田恵子",
+    "ruby": "とだけいこ",
+    "kana": "トダケイコ",
+    "romaji": [
+      "todakeiko"
+    ],
+    "aliases": [
+      "アンパンマン"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1i7Si8",
+    "spotify_artist_id": "2gBqMXiaVeB6af4dDB5cP7",
+    "official_site": null,
+    "description": "戸田恵子の代表曲をまとめた公式のプレイリスト「This Is 戸田恵子」",
+    "tags": [
+      "女性ソロ",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
+  },
+  {
     "id": "artist-760",
     "name": "トータス松本",
     "ruby": "とーたすまつもと",
@@ -20488,6 +20550,31 @@
     "added_date": "2026-11-14",
     "updated_date": "2026-11-14",
     "color": "#fec864"
+  },
+  {
+    "id": "artist-1614",
+    "name": "中尾隆聖",
+    "ruby": "なかおりゅうせい",
+    "kana": "ナカオリュウセイ",
+    "romaji": [
+      "nakaoryuusei"
+    ],
+    "aliases": [
+      "中尾りゅうせい",
+      "ばいきんまん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2or9yY",
+    "spotify_artist_id": "468rrFUOTJ2Oa7Wox9ptho",
+    "official_site": null,
+    "description": "中尾隆聖の代表曲をまとめた公式のプレイリスト「This Is 中尾隆聖」",
+    "tags": [
+      "男性ソロ",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
   },
   {
     "id": "artist-786",
@@ -21351,6 +21438,33 @@
     "added_date": "2026-11-14",
     "updated_date": "2026-11-14",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1621",
+    "name": "錦織健",
+    "ruby": "にしきおりけん",
+    "kana": "ニシキオリケン",
+    "romaji": [
+      "nishikioriken",
+      "nisikioriken"
+    ],
+    "aliases": [
+      "錦織けん",
+      "にしこりけん",
+      "にしこりたける"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1TFRQu",
+    "spotify_artist_id": "3gZQber1hpqr0fpHuDTPst",
+    "official_site": null,
+    "description": "錦織健の代表曲をまとめた公式のプレイリスト「This Is 錦織健」",
+    "tags": [
+      "男性ソロ",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-09",
+    "updated_date": "2026-12-09",
+    "color": ""
   },
   {
     "id": "artist-1528",
