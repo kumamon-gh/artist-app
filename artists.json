@@ -1,5 +1,126 @@
 [
   {
+    "name": "おかあさんといっしょ",
+    "ruby": "おかあさんといっしょ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BY96q",
+    "spotify_artist_id": "2NA8TfKSIneO6LqfRlRmm5",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "宇崎竜童",
+    "ruby": "うざきりゅうどう",
+    "aliases": [
+      "宇崎りゅうどう"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO25seeT",
+    "spotify_artist_id": "3AAgPuWeuaC5vXph262cOW",
+    "tags": [
+      "男性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "尾崎裕哉",
+    "ruby": "おざきひろや",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0NG7xG",
+    "spotify_artist_id": "1s014jFLnQ8bmkSrioenmP",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "上木彩矢",
+    "ruby": "かみきあや",
+    "aliases": [
+      "上木さや",
+"かみきさや",
+"うえきあや",
+"うえきさや"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0VXvQR",
+    "spotify_artist_id": "1FLsFQVVRU6eRaXSVTeSFF",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "桂歌丸",
+    "ruby": "かつらうたまる",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3BGvkd",
+    "spotify_artist_id": "67bNpC5PGjMEtZGe4LgWCV",
+    "tags": [
+      "男性ソロ",
+      "邦楽"
+    ]
+  },
+{
+    "name": "ネーネーズ",
+    "ruby": "ねーねーず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0lNWGB",
+    "spotify_artist_id": "0HFTN7VRYN82RpqrHfIeez",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ハナレグミ",
+    "ruby": "はなれぐみ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1mjssw",
+    "spotify_artist_id": "2nyUb9foGvK7AlESn5DCte",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "おとうさんといっしょ",
+    "ruby": "おとうさんといっしょ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4bSmpu",
+    "spotify_artist_id": "75l0rndw9qvI3JS5C9KPjS",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "WATWING",
+    "ruby": "わとうぃん",
+    "aliases": [
+      "ワットウィング",
+"ウォットウィング"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4j621Y",
+    "spotify_artist_id": "7hkQYkktyo9LEAE5aIwi6e",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "角松敏生",
+    "ruby": "かどまつとしき",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO20NLW3",
+    "spotify_artist_id": "3sQKcUtvMwpzlc7j0wSkxJ",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
