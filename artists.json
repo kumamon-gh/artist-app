@@ -1,5 +1,123 @@
 [
   {
+    "name": "真田ナオキ",
+    "ruby": "さなだなおき",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0pGsXa",
+    "spotify_artist_id": "0O81pFG94dHYwqkVvBqTWb",
+    "tags": [
+      "男性ソロ",
+      "演歌"
+    ]
+  },
+{
+    "name": "ワルキューレ",
+    "ruby": "わるきゅーれ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3nvF16",
+    "spotify_artist_id": "5JDlDUXsBqvwhSEZf3suXh",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "喜多郎",
+    "ruby": "きたろう",
+    "aliases": [
+      "喜太郎",
+"喜多朗"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ULuRf",
+    "spotify_artist_id": "6CTNhXJKT6SdsQspUDIGiY",
+    "tags": [
+      "その他",
+      "邦楽"
+    ]
+  },
+{
+    "name": "KIMIKA",
+    "ruby": "きみか",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4m2lsm",
+    "spotify_artist_id": "7mdRCLovx7lpM6OQ9f3Yuf",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "木梨憲武",
+    "ruby": "きなしのりたけ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2fxxsd",
+    "spotify_artist_id": "3RljCgrcOpd1mr4bg6fmWB",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "椎名へきる",
+    "ruby": "しいなへきる",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4s3z1B",
+    "spotify_artist_id": "7wdWFcZE7UepLMw3sQV33S",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "ケロポンズ",
+    "ruby": "けろぽんず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1skkMg",
+    "spotify_artist_id": "2xyqDaA6AtP0r2DhoNumV0",
+    "tags": [
+      "女性グループ",
+      "邦楽"
+    ]
+  },
+{
+    "name": "煌めき☆アンフォレント",
+    "ruby": "きらめきあんふぉれんと",
+    "aliases": [
+      "キラフォレ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0tPiDn",
+    "spotify_artist_id": "0V0Ijr0D7zlPtfY6L4C4Nr",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "琴音",
+    "ruby": "ことね",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0eoDu1",
+    "spotify_artist_id": "0vmDmyY6q6ALXjlONSf7kO",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "神宿",
+    "ruby": "かみやど",
+    "aliases": [
+"KMYD",
+      "かみしゅく"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1umye4",
+    "spotify_artist_id": "2AWzGewZVrlcuI3DwbB84b",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
