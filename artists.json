@@ -1,135 +1,5 @@
 [
   {
-    "name": "さとうもか",
-    "ruby": "さとうもか",
-    "aliases": [
-      "佐藤もか"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0go6ru",
-    "spotify_artist_id": "0yFTQM79Y12E6J6aOPRoZg",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "神はサイコロを振らない",
-    "ruby": "かみはさいころをふらない",
-    "aliases": [
-      "神サイ",
-      "かみさい"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1x3JXG",
-    "spotify_artist_id": "2FqdskWqZqDdlSnAIo9BGA",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "Kan Sano",
-    "ruby": "かんさの",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32HZDO",
-    "spotify_artist_id": "5b3ZFm6P1lpZIASMDnBDs9",
-    "tags": [
-      "その他",
-      "J-POP"
-    ]
-  },
-{
-    "name": "KATZE",
-    "ruby": "かっつぇ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2xz4dn",
-    "spotify_artist_id": "4liLDulnfWzrmMUeUYPErp",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-{
-    "name": "可憐なアイボリー",
-    "ruby": "かれんなあいぼりー",
-    "aliases": [
-      "カレアイ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1l8Ry6",
-    "spotify_artist_id": "2lCrQDTKUusFtu5YUKqyzr",
-    "tags": [
-      "女性グループ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "デーモン閣下",
-    "ruby": "でーもんかっか",
-    "aliases": [
-      "デーモン小暮",
-      "閣下"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0W5LjV",
-    "spotify_artist_id": "1FYYMUk4rN8fiB0sCnfqao",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "加藤いづみ",
-    "ruby": "かとういづみ",
-    "aliases": [
-      "加藤イズミ",
-"かとういずみ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO47KTYs",
-    "spotify_artist_id": "6Yua59d81zljdpWWA1MYEu",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "河合その子",
-    "ruby": "かわいそのこ",
-    "aliases": [
-      "かあいそのこ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3YHo6A",
-    "spotify_artist_id": "6JqZWRsckwwJBjhyuBVbu0",
-    "tags": [
-      "女性ソロ",
-      "歌謡曲",
-      "J-POP"
-    ]
-  },
-{
-    "name": "宮沢和史",
-    "ruby": "みやざわかずふみ",
-    "aliases": [
-      "宮沢かずふみ",
-      "宮澤和史",
-"みやざわかずし"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4yE7v2",
-    "spotify_artist_id": "7HaWXasm9fXjoXKBLPheFx",
-    "tags": [
-      "男性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "KIRINJI",
-    "ruby": "きりんじ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0pCUvl",
-    "spotify_artist_id": "0O1UtbTe4ca7HabaiMhYZ7",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -8047,6 +7917,28 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1595",
+    "name": "KATZE",
+    "ruby": "かっつぇ",
+    "kana": "カッツェ",
+    "romaji": [
+      "katze"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2xz4dn",
+    "spotify_artist_id": "4liLDulnfWzrmMUeUYPErp",
+    "official_site": null,
+    "description": "KATZEの代表曲をまとめた公式のプレイリスト「This Is KATZE」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
+  },
+  {
     "id": "artist-327",
     "name": "KATSUMI",
     "ruby": "かつみ",
@@ -8121,6 +8013,31 @@
     "added_date": "2026-10-31",
     "updated_date": "2026-10-31",
     "color": "#ffc863"
+  },
+  {
+    "id": "artist-1598",
+    "name": "加藤いづみ",
+    "ruby": "かとういづみ",
+    "kana": "カトウイヅミ",
+    "romaji": [
+      "katouizumi"
+    ],
+    "aliases": [
+      "加藤イズミ",
+      "かとういずみ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO47KTYs",
+    "spotify_artist_id": "6Yua59d81zljdpWWA1MYEu",
+    "official_site": null,
+    "description": "加藤いづみの代表曲をまとめた公式のプレイリスト「This Is 加藤いづみ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
   },
   {
     "id": "artist-329",
@@ -8411,6 +8328,32 @@
     "color": "#fde54f"
   },
   {
+    "id": "artist-1593",
+    "name": "神はサイコロを振らない",
+    "ruby": "かみはさいころをふらない",
+    "kana": "カミハサイコロヲフラナイ",
+    "romaji": [
+      "kamihasaikoroofuranai",
+      "kamihasaikoroohuranai"
+    ],
+    "aliases": [
+      "神サイ",
+      "かみさい"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1x3JXG",
+    "spotify_artist_id": "2FqdskWqZqDdlSnAIo9BGA",
+    "official_site": null,
+    "description": "神はサイコロを振らないの代表曲をまとめた公式のプレイリスト「This Is 神はサイコロを振らない」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
+  },
+  {
     "id": "artist-338",
     "name": "雅夢",
     "ruby": "がむ",
@@ -8648,6 +8591,30 @@
     "color": "#ffc863"
   },
   {
+    "id": "artist-1596",
+    "name": "可憐なアイボリー",
+    "ruby": "かれんなあいぼりー",
+    "kana": "カレンナアイボリー",
+    "romaji": [
+      "karennaaiborii"
+    ],
+    "aliases": [
+      "カレアイ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1l8Ry6",
+    "spotify_artist_id": "2lCrQDTKUusFtu5YUKqyzr",
+    "official_site": null,
+    "description": "可憐なアイボリーの代表曲をまとめた公式のプレイリスト「This Is 可憐なアイボリー」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
+  },
+  {
     "id": "artist-348",
     "name": "ガロ",
     "ruby": "がろ",
@@ -8668,6 +8635,31 @@
     "added_date": "2026-10-31",
     "updated_date": "2026-10-31",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1599",
+    "name": "河合その子",
+    "ruby": "かわいそのこ",
+    "kana": "カワイソノコ",
+    "romaji": [
+      "kawaisonoko"
+    ],
+    "aliases": [
+      "かあいそのこ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3YHo6A",
+    "spotify_artist_id": "6JqZWRsckwwJBjhyuBVbu0",
+    "official_site": null,
+    "description": "河合その子の代表曲をまとめた公式のプレイリスト「This Is 河合その子」",
+    "tags": [
+      "女性ソロ",
+      "歌謡曲",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
   },
   {
     "id": "artist-349",
@@ -8922,6 +8914,28 @@
     "added_date": "2026-11-01",
     "updated_date": "2026-11-01",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1594",
+    "name": "Kan Sano",
+    "ruby": "かんさの",
+    "kana": "カンサノ",
+    "romaji": [
+      "kansano"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32HZDO",
+    "spotify_artist_id": "5b3ZFm6P1lpZIASMDnBDs9",
+    "official_site": null,
+    "description": "Kan Sanoの代表曲をまとめた公式のプレイリスト「This Is Kan Sano」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
   },
   {
     "id": "artist-359",
@@ -9840,6 +9854,28 @@
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1601",
+    "name": "KIRINJI",
+    "ruby": "きりんじ",
+    "kana": "キリンジ",
+    "romaji": [
+      "kirinji"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0pCUvl",
+    "spotify_artist_id": "0O1UtbTe4ca7HabaiMhYZ7",
+    "official_site": null,
+    "description": "KIRINJIの代表曲をまとめた公式のプレイリスト「This Is KIRINJI」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
   },
   {
     "id": "artist-395",
@@ -12676,6 +12712,30 @@
     "added_date": "2026-11-04",
     "updated_date": "2026-11-04",
     "color": "#fec863"
+  },
+  {
+    "id": "artist-1592",
+    "name": "さとうもか",
+    "ruby": "さとうもか",
+    "kana": "サトウモカ",
+    "romaji": [
+      "satoumoka"
+    ],
+    "aliases": [
+      "佐藤もか"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0go6ru",
+    "spotify_artist_id": "0yFTQM79Y12E6J6aOPRoZg",
+    "official_site": null,
+    "description": "さとうもかの代表曲をまとめた公式のプレイリスト「This Is さとうもか」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
   },
   {
     "id": "artist-1523",
@@ -18558,6 +18618,31 @@
     "added_date": "2026-11-10",
     "updated_date": "2026-11-10",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1597",
+    "name": "デーモン閣下",
+    "ruby": "でーもんかっか",
+    "kana": "デーモンカッカ",
+    "romaji": [
+      "deemonkakka"
+    ],
+    "aliases": [
+      "デーモン小暮",
+      "閣下"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0W5LjV",
+    "spotify_artist_id": "1FYYMUk4rN8fiB0sCnfqao",
+    "official_site": null,
+    "description": "デーモン閣下の代表曲をまとめた公式のプレイリスト「This Is デーモン閣下」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
   },
   {
     "id": "artist-726",
@@ -28329,6 +28414,33 @@
     "added_date": "2026-11-25",
     "updated_date": "2026-11-25",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1600",
+    "name": "宮沢和史",
+    "ruby": "みやざわかずふみ",
+    "kana": "ミヤザワカズフミ",
+    "romaji": [
+      "miyazawakazufumi",
+      "miyazawakazuhumi"
+    ],
+    "aliases": [
+      "宮沢かずふみ",
+      "宮澤和史",
+      "みやざわかずし"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4yE7v2",
+    "spotify_artist_id": "7HaWXasm9fXjoXKBLPheFx",
+    "official_site": null,
+    "description": "宮沢和史の代表曲をまとめた公式のプレイリスト「This Is 宮沢和史」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-08",
+    "updated_date": "2026-12-08",
+    "color": ""
   },
   {
     "id": "artist-1116",
