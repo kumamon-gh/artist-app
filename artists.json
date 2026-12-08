@@ -1,5 +1,135 @@
 [
   {
+    "name": "さとうもか",
+    "ruby": "さとうもか",
+    "aliases": [
+      "佐藤もか"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0go6ru",
+    "spotify_artist_id": "0yFTQM79Y12E6J6aOPRoZg",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "神はサイコロを振らない",
+    "ruby": "かみはさいころをふらない",
+    "aliases": [
+      "神サイ",
+      "かみさい"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1x3JXG",
+    "spotify_artist_id": "2FqdskWqZqDdlSnAIo9BGA",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "Kan Sano",
+    "ruby": "かんさの",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32HZDO",
+    "spotify_artist_id": "5b3ZFm6P1lpZIASMDnBDs9",
+    "tags": [
+      "その他",
+      "J-POP"
+    ]
+  },
+{
+    "name": "KATZE",
+    "ruby": "かっつぇ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2xz4dn",
+    "spotify_artist_id": "4liLDulnfWzrmMUeUYPErp",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+{
+    "name": "可憐なアイボリー",
+    "ruby": "かれんなあいぼりー",
+    "aliases": [
+      "カレアイ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1l8Ry6",
+    "spotify_artist_id": "2lCrQDTKUusFtu5YUKqyzr",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "デーモン閣下",
+    "ruby": "でーもんかっか",
+    "aliases": [
+      "デーモン小暮",
+      "閣下"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0W5LjV",
+    "spotify_artist_id": "1FYYMUk4rN8fiB0sCnfqao",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "加藤いづみ",
+    "ruby": "かとういづみ",
+    "aliases": [
+      "加藤イズミ",
+"かとういずみ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO47KTYs",
+    "spotify_artist_id": "6Yua59d81zljdpWWA1MYEu",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "河合その子",
+    "ruby": "かわいそのこ",
+    "aliases": [
+      "かあいそのこ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3YHo6A",
+    "spotify_artist_id": "6JqZWRsckwwJBjhyuBVbu0",
+    "tags": [
+      "女性ソロ",
+      "歌謡曲",
+      "J-POP"
+    ]
+  },
+{
+    "name": "宮沢和史",
+    "ruby": "みやざわかずふみ",
+    "aliases": [
+      "宮沢かずふみ",
+      "宮澤和史",
+"みやざわかずし"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4yE7v2",
+    "spotify_artist_id": "7HaWXasm9fXjoXKBLPheFx",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "KIRINJI",
+    "ruby": "きりんじ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0pCUvl",
+    "spotify_artist_id": "0O1UtbTe4ca7HabaiMhYZ7",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
