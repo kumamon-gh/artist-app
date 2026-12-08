@@ -1,5 +1,139 @@
 [
   {
+    "name": "ザ・フォーク・クルセダーズ",
+    "ruby": "ざふぉーくくるせだーず",
+    "aliases": [
+      "フォークル"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XgDhn",
+    "spotify_artist_id": "1HWfI9faTvARWB1e14Dn8b",
+    "tags": [
+      "男性グループ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "黒沢明とロス・プリモス",
+    "ruby": "くろさわあきらとろすぷりもす",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3wDzFz",
+    "spotify_artist_id": "5YNKKsPQEuAUSvGJs4IeFU",
+    "tags": [
+      "男性グループ",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "中尾隆聖",
+    "ruby": "なかおりゅうせい",
+    "aliases": [
+      "中尾りゅうせい",
+      "ばいきんまん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2or9yY",
+    "spotify_artist_id": "468rrFUOTJ2Oa7Wox9ptho",
+    "tags": [
+      "男性ソロ",
+      "邦楽"
+    ]
+  },
+{
+    "name": "工藤夕貴",
+    "ruby": "くどうゆうき",
+    "aliases": [
+      "工藤ゆうき"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZXHklz",
+    "spotify_artist_id": "03BZRUVJKpPMkCjNElF5U5",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "おかゆ",
+    "ruby": "おかゆ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24x24b",
+    "spotify_artist_id": "3z3cQgzt0xOVZ6RLzk95v0",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "香坂みゆき",
+    "ruby": "こうさかみゆき",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Othkd",
+    "spotify_artist_id": "6srstoDmsRvXddcgZlO28z",
+    "tags": [
+      "女性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ]
+  },
+{
+    "name": "恵比寿★マスカッツ",
+    "ruby": "えびすますかっつ",
+    "aliases": [
+      "えびマス"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0tQFSo",
+    "spotify_artist_id": "0V31pUfAlZif00aCw0oKNz",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ]
+  },
+{
+    "name": "戸田恵子",
+    "ruby": "とだけいこ",
+    "aliases": [
+      "アンパンマン"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1i7Si8",
+    "spotify_artist_id": "2gBqMXiaVeB6af4dDB5cP7",
+    "tags": [
+      "女性ソロ",
+      "邦楽"
+    ]
+  },
+{
+    "name": "チャン・グンソク",
+    "ruby": "ちゃんぐんそく",
+    "aliases": [
+"グンちゃん",
+      "JSK",
+      "張根碩",
+      "장근석",
+"근짱"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2e0WD6",
+    "spotify_artist_id": "3OOtuve788y64B4qKtZoci",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ]
+  },
+{
+    "name": "錦織健",
+    "ruby": "にしきおりけん",
+    "aliases": [
+      "錦織けん",
+"にしこりけん",
+"にしこりたける"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1TFRQu",
+    "spotify_artist_id": "3gZQber1hpqr0fpHuDTPst",
+    "tags": [
+      "男性ソロ",
+      "邦楽"
+    ]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
