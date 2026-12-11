@@ -1,115 +1,5 @@
 [
   {
-    "name": "押尾コータロー",
-    "ruby": "おしおこーたろー",
-    "aliases": [
-      "押尾コウタロウ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO199UH7",
-    "spotify_artist_id": "21HpfUqBSYSTMF20FOw2V2",
-    "tags": [
-      "その他",
-      "J-POP"
-    ]
-  },
-{
-    "name": "鈴木このみ",
-    "ruby": "すずきこのみ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2dwYiA",
-    "spotify_artist_id": "3O0kLS5sLZ41XZRxjBKmLF",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "秋山竜次",
-    "ruby": "あきやまりゅうじ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYO4zG",
-    "spotify_artist_id": "05su5IDMhEOjMnd9JbJcX8",
-    "tags": [
-      "男性ソロ",
-      "邦楽"
-    ]
-  },
-{
-    "name": "ことちゃん",
-    "ruby": "ことちゃん",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1DZgma",
-    "spotify_artist_id": "2QWc42m6nyD9IjQwnwNXJH",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "岩城滉一",
-    "ruby": "いわきこういち",
-    "aliases": [
-      "岩城こういち"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2sQuaZ",
-    "spotify_artist_id": "4dsDCS7toYuzFMyAl0wSNa",
-    "tags": [
-      "男性ソロ",
-      "歌謡曲"
-    ]
-  },
-{
-    "name": "児島未散",
-    "ruby": "こじまみちる",
-    "aliases": [
-      "児島みちる",
-"小島みちる"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3BXhjc",
-    "spotify_artist_id": "67DEAQuFEYsFc50e7YSCyV",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "サンリオピューロランド",
-    "ruby": "さんりおぴゅーろらんど",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO23Q8rb",
-    "spotify_artist_id": "3xTWYWQWsT1qCUsgRGvum0",
-    "tags": [
-      "その他",
-      "邦楽"
-    ]
-  },
-{
-    "name": "三枝夕夏 IN db",
-    "ruby": "さえぐさゆうかいんでしべる",
-    "aliases": [
-      "三枝ゆうか"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1kg8OA",
-    "spotify_artist_id": "2k9nOeULgisWglpXZs1JXt",
-    "tags": [
-      "女性ソロ",
-      "J-POP"
-    ]
-  },
-{
-    "name": "ステレオポニー",
-    "ruby": "すてれおぽにー",
-    "aliases": [
-      "ステポニ"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1N0zPG",
-    "spotify_artist_id": "35VNJ4BFDvs9XkLf6ghUi6",
-    "tags": [
-      "バンド",
-      "J-POP"
-    ]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -1186,6 +1076,29 @@
     "added_date": "2026-12-02",
     "updated_date": "2026-12-02",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1624",
+    "name": "秋山竜次",
+    "ruby": "あきやまりゅうじ",
+    "kana": "アキヤマリュウジ",
+    "romaji": [
+      "akiyamaryuuji",
+      "akiyamaryuuzi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZYO4zG",
+    "spotify_artist_id": "05su5IDMhEOjMnd9JbJcX8",
+    "official_site": null,
+    "description": "秋山竜次の代表曲をまとめた公式のプレイリスト「This Is 秋山竜次」",
+    "tags": [
+      "男性ソロ",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-1355",
@@ -4456,6 +4369,31 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1626",
+    "name": "岩城滉一",
+    "ruby": "いわきこういち",
+    "kana": "イワキコウイチ",
+    "romaji": [
+      "iwakikouichi",
+      "iwakikouiti"
+    ],
+    "aliases": [
+      "岩城こういち"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2sQuaZ",
+    "spotify_artist_id": "4dsDCS7toYuzFMyAl0wSNa",
+    "official_site": null,
+    "description": "岩城滉一の代表曲をまとめた公式のプレイリスト「This Is 岩城滉一」",
+    "tags": [
+      "男性ソロ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-1485",
     "name": "岩崎宏美",
     "ruby": "いわさきひろみ",
@@ -7299,6 +7237,31 @@
     "added_date": "2026-10-21",
     "updated_date": "2026-10-21",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1622",
+    "name": "押尾コータロー",
+    "ruby": "おしおこーたろー",
+    "kana": "オシオコータロー",
+    "romaji": [
+      "oshiokootaroo",
+      "osiokootaroo"
+    ],
+    "aliases": [
+      "押尾コウタロウ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO199UH7",
+    "spotify_artist_id": "21HpfUqBSYSTMF20FOw2V2",
+    "official_site": null,
+    "description": "押尾コータローの代表曲をまとめた公式のプレイリスト「This Is 押尾コータロー」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-232",
@@ -11666,6 +11629,32 @@
     "color": "#fde54f"
   },
   {
+    "id": "artist-1627",
+    "name": "児島未散",
+    "ruby": "こじまみちる",
+    "kana": "コジマミチル",
+    "romaji": [
+      "kojimamichiru",
+      "kozimamitiru"
+    ],
+    "aliases": [
+      "児島みちる",
+      "小島みちる"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3BXhjc",
+    "spotify_artist_id": "67DEAQuFEYsFc50e7YSCyV",
+    "official_site": null,
+    "description": "児島未散の代表曲をまとめた公式のプレイリスト「This Is 児島未散」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-444",
     "name": "五條真由美",
     "ruby": "ごじょうまゆみ",
@@ -11826,6 +11815,29 @@
     "added_date": "2026-11-04",
     "updated_date": "2026-11-04",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1625",
+    "name": "ことちゃん",
+    "ruby": "ことちゃん",
+    "kana": "コトチャン",
+    "romaji": [
+      "kotochan",
+      "kototyan"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1DZgma",
+    "spotify_artist_id": "2QWc42m6nyD9IjQwnwNXJH",
+    "official_site": null,
+    "description": "ことちゃんの代表曲をまとめた公式のプレイリスト「This Is ことちゃん」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-1610",
@@ -12469,6 +12481,32 @@
     "added_date": "2026-11-04",
     "updated_date": "2026-11-04",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1629",
+    "name": "三枝夕夏 IN db",
+    "ruby": "さえぐさゆうかいんでしべる",
+    "kana": "サエグサユウカインデシベル",
+    "romaji": [
+      "saegusayuukaindeshiberu",
+      "saegusayuukaindesiberu",
+      "indb"
+    ],
+    "aliases": [
+      "三枝ゆうか"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1kg8OA",
+    "spotify_artist_id": "2k9nOeULgisWglpXZs1JXt",
+    "official_site": null,
+    "description": "三枝夕夏 IN dbの代表曲をまとめた公式のプレイリスト「This Is 三枝夕夏 IN db」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-476",
@@ -13693,6 +13731,28 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#ffc863"
+  },
+  {
+    "id": "artist-1628",
+    "name": "サンリオピューロランド",
+    "ruby": "さんりおぴゅーろらんど",
+    "kana": "サンリオピューロランド",
+    "romaji": [
+      "sanriopyuurorando"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO23Q8rb",
+    "spotify_artist_id": "3xTWYWQWsT1qCUsgRGvum0",
+    "official_site": null,
+    "description": "サンリオピューロランドの代表曲をまとめた公式のプレイリスト「This Is サンリオピューロランド」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-521",
@@ -15906,6 +15966,28 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1623",
+    "name": "鈴木このみ",
+    "ruby": "すずきこのみ",
+    "kana": "スズキコノミ",
+    "romaji": [
+      "suzukikonomi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2dwYiA",
+    "spotify_artist_id": "3O0kLS5sLZ41XZRxjBKmLF",
+    "official_site": null,
+    "description": "鈴木このみの代表曲をまとめた公式のプレイリスト「This Is 鈴木このみ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-601",
     "name": "鈴木鈴木",
     "ruby": "すずきすずき",
@@ -16145,6 +16227,30 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1630",
+    "name": "ステレオポニー",
+    "ruby": "すてれおぽにー",
+    "kana": "ステレオポニー",
+    "romaji": [
+      "sutereoponii"
+    ],
+    "aliases": [
+      "ステポニ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1N0zPG",
+    "spotify_artist_id": "35VNJ4BFDvs9XkLf6ghUi6",
+    "official_site": null,
+    "description": "ステレオポニーの代表曲をまとめた公式のプレイリスト「This Is ステレオポニー」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-610",
