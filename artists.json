@@ -1,5 +1,85 @@
 [
   {
+    "name": "浅倉大介",
+    "ruby": "あさくらだいすけ",
+    "aliases": ["DA"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO14ISuA",
+    "spotify_artist_id": "1UkEVUkVZVeSSxFvKHgcYZ",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "今井絵理子",
+    "ruby": "いまいえりこ",
+    "aliases": ["elly"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2KsZu8",
+    "spotify_artist_id": "4GKaUnjGBFh5KnLgdASFv1",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "山瀬まみ",
+    "ruby": "やませまみ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1tK3nE",
+    "spotify_artist_id": "2zUkzaEkNhJWhwPJRrCLcK",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "大野雄二",
+    "ruby": "おおのゆうじ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sX2HC",
+    "spotify_artist_id": "7xIfi0ePXzLGlYO5lFjnvu",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "川島なお美",
+    "ruby": "かわしまなおみ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ruvye",
+    "spotify_artist_id": "1ykDw6ZwI8m820pdcNJaAb",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "竹中直人",
+    "ruby": "たけなかなおと",
+    "aliases": ["たけなかなおひと"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1xcxwP",
+    "spotify_artist_id": "2FEQNdvn7kcFgRy6VRadq9",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "竹中雄大",
+    "ruby": "たけなかゆうだい",
+    "aliases": ["たけなかたけひろ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3vifQP",
+    "spotify_artist_id": "5WzqMHFEHMWkgpciUNjVoS",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "松下奈緒",
+    "ruby": "まつしたなお",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4j7g6E",
+    "spotify_artist_id": "7hmKpAUnrBJR6aqyH2lv7K",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "中田ヤスタカ",
+    "ruby": "なかたやすたか",
+    "aliases": ["ystk", "ヤスタカ", "YN"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ogaVH",
+    "spotify_artist_id": "2qNI3aGlywRzTkRBOy9YzG",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "新日本プロレスリング",
+    "ruby": "しんにほんぷろれすりんぐ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0hjJT2",
+    "spotify_artist_id": "0AdqIVGFPC31GPmuP7djil",
+    "tags": ["その他", "J-POP"]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
