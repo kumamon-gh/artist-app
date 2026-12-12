@@ -1,85 +1,5 @@
 [
   {
-    "name": "菅原洋一",
-    "ruby": "すがはらよういち",
-    "aliases": ["すがわらひろかず"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aPPd6",
-    "spotify_artist_id": "0prXJEBBh45Z8aubcF6MWH",
-    "tags": ["男性ソロ", "歌謡曲"]
-  },
-{
-    "name": "亀田誠治",
-    "ruby": "かめだせいじ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uHqCt",
-    "spotify_artist_id": "4gxF6fznAjW2jjDzjZrOka",
-    "tags": ["その他", "J-POP"]
-  },
-{
-    "name": "藤巻亮太",
-    "ruby": "ふじまきりょうた",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4oWVsm",
-    "spotify_artist_id": "7r3FkquAY1tv1roZs3unJ1",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "福原みほ",
-    "ruby": "ふくはらみほ",
-    "aliases": ["福原美穂"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4vZYUE",
-    "spotify_artist_id": "7CM9T52YxOcACiOK2sqHqe",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "高野寛",
-    "ruby": "たかのひろし",
-    "aliases": ["高野ひろし", "こうのひろし", "たかのかん"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17zbGa",
-    "spotify_artist_id": "1Z3tfBrHfzbWjvnOQh9GnO",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "眉村ちあき",
-    "ruby": "まゆむらちあき",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2IplA7",
-    "spotify_artist_id": "4DjusI9WuKLk3cmsJGtl8T",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "笠原弘子",
-    "ruby": "かさはらひろこ",
-    "aliases": ["笠原ひろこ"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4dniWl",
-    "spotify_artist_id": "77Py0M4NdAeNvEwCLLEw4F",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "真野恵里菜",
-    "ruby": "まのえりな",
-    "aliases": ["真野えりな"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4c5hI0",
-    "spotify_artist_id": "75GguEj1G0vPWlPIXj4HBl",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "夏木マリ",
-    "ruby": "なつきまり",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1nF3km",
-    "spotify_artist_id": "2pNYWL608THXN3ExiA5iay",
-    "tags": ["女性ソロ", "J-POP", "歌謡曲"]
-  },
-{
-    "name": "浦田直也",
-    "ruby": "うらたなおや",
-    "aliases": ["UN"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2B7Brd",
-    "spotify_artist_id": "4rd6ValZvJiM2vA4LQYap5",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -5198,6 +5118,30 @@
     "color": "#95c90d"
   },
   {
+    "id": "artist-1640",
+    "name": "浦田直也",
+    "ruby": "うらたなおや",
+    "kana": "ウラタナオヤ",
+    "romaji": [
+      "uratanaoya"
+    ],
+    "aliases": [
+      "UN"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2B7Brd",
+    "spotify_artist_id": "4rd6ValZvJiM2vA4LQYap5",
+    "official_site": null,
+    "description": "浦田直也の代表曲をまとめた公式のプレイリスト「This Is 浦田直也」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-221",
     "name": "Uru",
     "ruby": "うる",
@@ -7955,6 +7899,30 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1637",
+    "name": "笠原弘子",
+    "ruby": "かさはらひろこ",
+    "kana": "カサハラヒロコ",
+    "romaji": [
+      "kasaharahiroko"
+    ],
+    "aliases": [
+      "笠原ひろこ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4dniWl",
+    "spotify_artist_id": "77Py0M4NdAeNvEwCLLEw4F",
+    "official_site": null,
+    "description": "笠原弘子の代表曲をまとめた公式のプレイリスト「This Is 笠原弘子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-321",
     "name": "柏原芳恵",
     "ruby": "かしわばらよしえ",
@@ -8600,6 +8568,29 @@
     "added_date": "2026-10-31",
     "updated_date": "2026-10-31",
     "color": "#f47e00"
+  },
+  {
+    "id": "artist-1632",
+    "name": "亀田誠治",
+    "ruby": "かめだせいじ",
+    "kana": "カメダセイジ",
+    "romaji": [
+      "kamedaseiji",
+      "kamedaseizi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uHqCt",
+    "spotify_artist_id": "4gxF6fznAjW2jjDzjZrOka",
+    "official_site": null,
+    "description": "亀田誠治の代表曲をまとめた公式のプレイリスト「This Is 亀田誠治」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-339",
@@ -15713,6 +15704,31 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1631",
+    "name": "菅原洋一",
+    "ruby": "すがはらよういち",
+    "kana": "スガハラヨウイチ",
+    "romaji": [
+      "sugaharayouichi",
+      "sugaharayouiti"
+    ],
+    "aliases": [
+      "すがわらひろかず"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aPPd6",
+    "spotify_artist_id": "0prXJEBBh45Z8aubcF6MWH",
+    "official_site": null,
+    "description": "菅原洋一の代表曲をまとめた公式のプレイリスト「This Is 菅原洋一」",
+    "tags": [
+      "男性ソロ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-1564",
     "name": "菅原紗由理",
     "ruby": "すがわらさゆり",
@@ -17416,6 +17432,33 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1635",
+    "name": "高野寛",
+    "ruby": "たかのひろし",
+    "kana": "タカノヒロシ",
+    "romaji": [
+      "takanohiroshi",
+      "takanohirosi"
+    ],
+    "aliases": [
+      "高野ひろし",
+      "こうのひろし",
+      "たかのかん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17zbGa",
+    "spotify_artist_id": "1Z3tfBrHfzbWjvnOQh9GnO",
+    "official_site": null,
+    "description": "高野寛の代表曲をまとめた公式のプレイリスト「This Is 高野寛」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-652",
@@ -21386,6 +21429,30 @@
     "added_date": "2026-11-14",
     "updated_date": "2026-11-14",
     "color": "#f37e01"
+  },
+  {
+    "id": "artist-1639",
+    "name": "夏木マリ",
+    "ruby": "なつきまり",
+    "kana": "ナツキマリ",
+    "romaji": [
+      "natsukimari",
+      "natukimari"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1nF3km",
+    "spotify_artist_id": "2pNYWL608THXN3ExiA5iay",
+    "official_site": null,
+    "description": "夏木マリの代表曲をまとめた公式のプレイリスト「This Is 夏木マリ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-808",
@@ -25633,6 +25700,31 @@
     "color": "#ff7163"
   },
   {
+    "id": "artist-1634",
+    "name": "福原みほ",
+    "ruby": "ふくはらみほ",
+    "kana": "フクハラミホ",
+    "romaji": [
+      "fukuharamiho",
+      "hukuharamiho"
+    ],
+    "aliases": [
+      "福原美穂"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4vZYUE",
+    "spotify_artist_id": "7CM9T52YxOcACiOK2sqHqe",
+    "official_site": null,
+    "description": "福原みほの代表曲をまとめた公式のプレイリスト「This Is 福原みほ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-972",
     "name": "福耳",
     "ruby": "ふくみみ",
@@ -25842,6 +25934,29 @@
     "added_date": "2026-11-21",
     "updated_date": "2026-11-21",
     "color": "#f47e00"
+  },
+  {
+    "id": "artist-1633",
+    "name": "藤巻亮太",
+    "ruby": "ふじまきりょうた",
+    "kana": "フジマキリョウタ",
+    "romaji": [
+      "fujimakiryouta",
+      "huzimakiryouta"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4oWVsm",
+    "spotify_artist_id": "7r3FkquAY1tv1roZs3unJ1",
+    "official_site": null,
+    "description": "藤巻亮太の代表曲をまとめた公式のプレイリスト「This Is 藤巻亮太」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-981",
@@ -28090,6 +28205,30 @@
     "color": "#f036a5"
   },
   {
+    "id": "artist-1638",
+    "name": "真野恵里菜",
+    "ruby": "まのえりな",
+    "kana": "マノエリナ",
+    "romaji": [
+      "manoerina"
+    ],
+    "aliases": [
+      "真野えりな"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4c5hI0",
+    "spotify_artist_id": "75GguEj1G0vPWlPIXj4HBl",
+    "official_site": null,
+    "description": "真野恵里菜の代表曲をまとめた公式のプレイリスト「This Is 真野恵里菜」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-1072",
     "name": "まふまふ",
     "ruby": "まふまふ",
@@ -28186,6 +28325,29 @@
     "added_date": "2026-11-24",
     "updated_date": "2026-11-24",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1636",
+    "name": "眉村ちあき",
+    "ruby": "まゆむらちあき",
+    "kana": "マユムラチアキ",
+    "romaji": [
+      "mayumurachiaki",
+      "mayumuratiaki"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2IplA7",
+    "spotify_artist_id": "4DjusI9WuKLk3cmsJGtl8T",
+    "official_site": null,
+    "description": "眉村ちあきの代表曲をまとめた公式のプレイリスト「This Is 眉村ちあき」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-1076",
