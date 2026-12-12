@@ -1,5 +1,85 @@
 [
   {
+    "name": "菅原洋一",
+    "ruby": "すがはらよういち",
+    "aliases": ["すがわらひろかず"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aPPd6",
+    "spotify_artist_id": "0prXJEBBh45Z8aubcF6MWH",
+    "tags": ["男性ソロ", "歌謡曲"]
+  },
+{
+    "name": "亀田誠治",
+    "ruby": "かめだせいじ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2uHqCt",
+    "spotify_artist_id": "4gxF6fznAjW2jjDzjZrOka",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "藤巻亮太",
+    "ruby": "ふじまきりょうた",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4oWVsm",
+    "spotify_artist_id": "7r3FkquAY1tv1roZs3unJ1",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "福原みほ",
+    "ruby": "ふくはらみほ",
+    "aliases": ["福原美穂"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4vZYUE",
+    "spotify_artist_id": "7CM9T52YxOcACiOK2sqHqe",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "高野寛",
+    "ruby": "たかのひろし",
+    "aliases": ["高野ひろし", "こうのひろし", "たかのかん"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17zbGa",
+    "spotify_artist_id": "1Z3tfBrHfzbWjvnOQh9GnO",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "眉村ちあき",
+    "ruby": "まゆむらちあき",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2IplA7",
+    "spotify_artist_id": "4DjusI9WuKLk3cmsJGtl8T",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "笠原弘子",
+    "ruby": "かさはらひろこ",
+    "aliases": ["笠原ひろこ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4dniWl",
+    "spotify_artist_id": "77Py0M4NdAeNvEwCLLEw4F",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "真野恵里菜",
+    "ruby": "まのえりな",
+    "aliases": ["真野えりな"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4c5hI0",
+    "spotify_artist_id": "75GguEj1G0vPWlPIXj4HBl",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "夏木マリ",
+    "ruby": "なつきまり",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1nF3km",
+    "spotify_artist_id": "2pNYWL608THXN3ExiA5iay",
+    "tags": ["女性ソロ", "J-POP", "歌謡曲"]
+  },
+{
+    "name": "浦田直也",
+    "ruby": "うらたなおや",
+    "aliases": ["UN"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2B7Brd",
+    "spotify_artist_id": "4rd6ValZvJiM2vA4LQYap5",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
