@@ -1,85 +1,5 @@
 [
   {
-    "name": "浅倉大介",
-    "ruby": "あさくらだいすけ",
-    "aliases": ["DA"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO14ISuA",
-    "spotify_artist_id": "1UkEVUkVZVeSSxFvKHgcYZ",
-    "tags": ["その他", "J-POP"]
-  },
-{
-    "name": "今井絵理子",
-    "ruby": "いまいえりこ",
-    "aliases": ["elly"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2KsZu8",
-    "spotify_artist_id": "4GKaUnjGBFh5KnLgdASFv1",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "山瀬まみ",
-    "ruby": "やませまみ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1tK3nE",
-    "spotify_artist_id": "2zUkzaEkNhJWhwPJRrCLcK",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "大野雄二",
-    "ruby": "おおのゆうじ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sX2HC",
-    "spotify_artist_id": "7xIfi0ePXzLGlYO5lFjnvu",
-    "tags": ["その他", "J-POP"]
-  },
-{
-    "name": "川島なお美",
-    "ruby": "かわしまなおみ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ruvye",
-    "spotify_artist_id": "1ykDw6ZwI8m820pdcNJaAb",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "竹中直人",
-    "ruby": "たけなかなおと",
-    "aliases": ["たけなかなおひと"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1xcxwP",
-    "spotify_artist_id": "2FEQNdvn7kcFgRy6VRadq9",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "竹中雄大",
-    "ruby": "たけなかゆうだい",
-    "aliases": ["たけなかたけひろ"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3vifQP",
-    "spotify_artist_id": "5WzqMHFEHMWkgpciUNjVoS",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "松下奈緒",
-    "ruby": "まつしたなお",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4j7g6E",
-    "spotify_artist_id": "7hmKpAUnrBJR6aqyH2lv7K",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "中田ヤスタカ",
-    "ruby": "なかたやすたか",
-    "aliases": ["ystk", "ヤスタカ", "YN"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ogaVH",
-    "spotify_artist_id": "2qNI3aGlywRzTkRBOy9YzG",
-    "tags": ["その他", "J-POP"]
-  },
-{
-    "name": "新日本プロレスリング",
-    "ruby": "しんにほんぷろれすりんぐ",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0hjJT2",
-    "spotify_artist_id": "0AdqIVGFPC31GPmuP7djil",
-    "tags": ["その他", "J-POP"]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -1340,6 +1260,30 @@
     "added_date": "2026-12-02",
     "updated_date": "2026-12-02",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1641",
+    "name": "浅倉大介",
+    "ruby": "あさくらだいすけ",
+    "kana": "アサクラダイスケ",
+    "romaji": [
+      "asakuradaisuke"
+    ],
+    "aliases": [
+      "DA"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO14ISuA",
+    "spotify_artist_id": "1UkEVUkVZVeSSxFvKHgcYZ",
+    "official_site": null,
+    "description": "浅倉大介の代表曲をまとめた公式のプレイリスト「This Is 浅倉大介」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-1362",
@@ -4207,6 +4151,30 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1642",
+    "name": "今井絵理子",
+    "ruby": "いまいえりこ",
+    "kana": "イマイエリコ",
+    "romaji": [
+      "imaieriko"
+    ],
+    "aliases": [
+      "elly"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2KsZu8",
+    "spotify_artist_id": "4GKaUnjGBFh5KnLgdASFv1",
+    "official_site": null,
+    "description": "今井絵理子の代表曲をまとめた公式のプレイリスト「This Is 今井絵理子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-1476",
     "name": "今市隆二",
     "ruby": "いまいちりゅうじ",
@@ -6788,6 +6756,29 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1644",
+    "name": "大野雄二",
+    "ruby": "おおのゆうじ",
+    "kana": "オオノユウジ",
+    "romaji": [
+      "oonoyuuji",
+      "oonoyuuzi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sX2HC",
+    "spotify_artist_id": "7xIfi0ePXzLGlYO5lFjnvu",
+    "official_site": null,
+    "description": "大野雄二の代表曲をまとめた公式のプレイリスト「This Is 大野雄二」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-1557",
     "name": "大野雄大",
     "ruby": "おおのゆうだい",
@@ -9078,6 +9069,29 @@
     "added_date": "2026-11-01",
     "updated_date": "2026-11-01",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1645",
+    "name": "川島なお美",
+    "ruby": "かわしまなおみ",
+    "kana": "カワシマナオミ",
+    "romaji": [
+      "kawashimanaomi",
+      "kawasimanaomi"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Ruvye",
+    "spotify_artist_id": "1ykDw6ZwI8m820pdcNJaAb",
+    "official_site": null,
+    "description": "川島なお美の代表曲をまとめた公式のプレイリスト「This Is 川島なお美」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-354",
@@ -15667,6 +15681,29 @@
     "color": "#f37e00"
   },
   {
+    "id": "artist-1650",
+    "name": "新日本プロレスリング",
+    "ruby": "しんにほんぷろれすりんぐ",
+    "kana": "シンニホンプロレスリング",
+    "romaji": [
+      "shinnihonpuroresuringu",
+      "sinnihonpuroresuringu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0hjJT2",
+    "spotify_artist_id": "0AdqIVGFPC31GPmuP7djil",
+    "official_site": null,
+    "description": "新日本プロレスリングの代表曲をまとめた公式のプレイリスト「This Is 新日本プロレスリング」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-584",
     "name": "ZOO",
     "ruby": "ずー",
@@ -17801,6 +17838,54 @@
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
     "color": "#f79bd2"
+  },
+  {
+    "id": "artist-1646",
+    "name": "竹中直人",
+    "ruby": "たけなかなおと",
+    "kana": "タケナカナオト",
+    "romaji": [
+      "takenakanaoto"
+    ],
+    "aliases": [
+      "たけなかなおひと"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1xcxwP",
+    "spotify_artist_id": "2FEQNdvn7kcFgRy6VRadq9",
+    "official_site": null,
+    "description": "竹中直人の代表曲をまとめた公式のプレイリスト「This Is 竹中直人」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
+    "id": "artist-1647",
+    "name": "竹中雄大",
+    "ruby": "たけなかゆうだい",
+    "kana": "タケナカユウダイ",
+    "romaji": [
+      "takenakayuudai"
+    ],
+    "aliases": [
+      "たけなかたけひろ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3vifQP",
+    "spotify_artist_id": "5WzqMHFEHMWkgpciUNjVoS",
+    "official_site": null,
+    "description": "竹中雄大の代表曲をまとめた公式のプレイリスト「This Is 竹中雄大」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-662",
@@ -21140,6 +21225,32 @@
     "added_date": "2026-11-14",
     "updated_date": "2026-11-14",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1649",
+    "name": "中田ヤスタカ",
+    "ruby": "なかたやすたか",
+    "kana": "ナカタヤスタカ",
+    "romaji": [
+      "nakatayasutaka"
+    ],
+    "aliases": [
+      "ystk",
+      "ヤスタカ",
+      "YN"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ogaVH",
+    "spotify_artist_id": "2qNI3aGlywRzTkRBOy9YzG",
+    "official_site": null,
+    "description": "中田ヤスタカの代表曲をまとめた公式のプレイリスト「This Is 中田ヤスタカ」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-792",
@@ -27913,6 +28024,29 @@
     "color": "#fe7163"
   },
   {
+    "id": "artist-1648",
+    "name": "松下奈緒",
+    "ruby": "まつしたなお",
+    "kana": "マツシタナオ",
+    "romaji": [
+      "matsushitanao",
+      "matusitanao"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4j7g6E",
+    "spotify_artist_id": "7hmKpAUnrBJR6aqyH2lv7K",
+    "official_site": null,
+    "description": "松下奈緒の代表曲をまとめた公式のプレイリスト「This Is 松下奈緒」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
+  },
+  {
     "id": "artist-1058",
     "name": "松平健",
     "ruby": "まつだいらけん",
@@ -31293,6 +31427,28 @@
     "added_date": "2026-11-27",
     "updated_date": "2026-11-27",
     "color": "#e4ac8a"
+  },
+  {
+    "id": "artist-1643",
+    "name": "山瀬まみ",
+    "ruby": "やませまみ",
+    "kana": "ヤマセマミ",
+    "romaji": [
+      "yamasemami"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1tK3nE",
+    "spotify_artist_id": "2zUkzaEkNhJWhwPJRrCLcK",
+    "official_site": null,
+    "description": "山瀬まみの代表曲をまとめた公式のプレイリスト「This Is 山瀬まみ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-12",
+    "updated_date": "2026-12-12",
+    "color": ""
   },
   {
     "id": "artist-1193",
