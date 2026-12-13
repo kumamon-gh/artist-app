@@ -1,77 +1,5 @@
 [
   {
-    "name": "Hello! Project",
-    "ruby": "はろーぷろじぇくと",
-    "aliases": ["ハロプロ"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2y7ahn",
-    "spotify_artist_id": "4mdwfKfWpoWyNHSAc5lETg",
-    "tags": ["女性グループ", "J-POP"]
-  },
-{
-    "name": "西尾夕紀",
-    "ruby": "にしおゆき",
-    "aliases": ["にしおゆうき", "西尾由紀"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32wIDA",
-    "spotify_artist_id": "5aLc19f4XR67NJCpfLSFCg",
-    "tags": ["女性ソロ", "演歌"]
-  },
-{
-    "name": "篠崎愛",
-    "ruby": "しのざきあい",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Wo7CO",
-    "spotify_artist_id": "6FAPEHRcXZiOWZKh7l481Q",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-{
-    "name": "YOSHIKI",
-    "ruby": "よしき",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1wLRME",
-    "spotify_artist_id": "2EWIKpC6npt0GTe1Cq1KDm",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "櫻井敦司",
-    "ruby": "さくらいあつし",
-    "aliases": ["桜井敦司"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8ma",
-    "spotify_artist_id": "11BcccMM2koPjFDVMlTRKL",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "高橋幸宏",
-    "ruby": "たかはしゆきひろ",
-    "aliases": ["高橋ユキヒロ"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ",
-    "spotify_artist_id": "5Rv28BOArteQRhL8YUYgD5",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "青木隆治",
-    "ruby": "あおきりゅうじ",
-    "aliases": ["あおきたかはる", "青木隆二"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xnhL9",
-    "spotify_artist_id": "10UbPG5imM68lY0qwJ2tP0",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "松田優作",
-    "ruby": "まつだゆうさく",
-    "aliases": [],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0d95GV",
-    "spotify_artist_id": "0thHw2lrcm7b0RNF2iAViw",
-    "tags": ["男性ソロ", "J-POP", "歌謡曲"]
-  },
-{
-    "name": "中澤裕子",
-    "ruby": "なかざわゆうこ",
-    "aliases": ["中沢裕子"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ez5lp",
-    "spotify_artist_id": "0vE2KrRwaqxX4n2X9Uxss1",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -730,6 +658,32 @@
     "added_date": "2026-12-02",
     "updated_date": "2026-12-02",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1667",
+    "name": "青木隆治",
+    "ruby": "あおきりゅうじ",
+    "kana": "アオキリュウジ",
+    "romaji": [
+      "aokiryuuji",
+      "aokiryuuzi"
+    ],
+    "aliases": [
+      "あおきたかはる",
+      "青木隆二"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xnhL9",
+    "spotify_artist_id": "10UbPG5imM68lY0qwJ2tP0",
+    "official_site": null,
+    "description": "青木隆治の代表曲をまとめた公式のプレイリスト「This Is 青木隆治」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-1341",
@@ -13129,6 +13083,31 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1665",
+    "name": "櫻井敦司",
+    "ruby": "さくらいあつし",
+    "kana": "サクライアツシ",
+    "romaji": [
+      "sakuraiatsushi",
+      "sakuraiatusi"
+    ],
+    "aliases": [
+      "桜井敦司"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xN8ma",
+    "spotify_artist_id": "11BcccMM2koPjFDVMlTRKL",
+    "official_site": null,
+    "description": "櫻井敦司の代表曲をまとめた公式のプレイリスト「This Is 櫻井敦司」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
+  },
+  {
     "id": "artist-485",
     "name": "さくら学院",
     "ruby": "さくらがくいん",
@@ -14672,6 +14651,29 @@
     "added_date": "2026-12-05",
     "updated_date": "2026-12-05",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1663",
+    "name": "篠崎愛",
+    "ruby": "しのざきあい",
+    "kana": "シノザキアイ",
+    "romaji": [
+      "shinozakiai",
+      "sinozakiai"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Wo7CO",
+    "spotify_artist_id": "6FAPEHRcXZiOWZKh7l481Q",
+    "official_site": null,
+    "description": "篠崎愛の代表曲をまとめた公式のプレイリスト「This Is 篠崎愛」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-540",
@@ -17890,6 +17892,31 @@
     "added_date": "2026-11-09",
     "updated_date": "2026-11-09",
     "color": "#16d1a6"
+  },
+  {
+    "id": "artist-1666",
+    "name": "高橋幸宏",
+    "ruby": "たかはしゆきひろ",
+    "kana": "タカハシユキヒロ",
+    "romaji": [
+      "takahashiyukihiro",
+      "takahasiyukihiro"
+    ],
+    "aliases": [
+      "高橋ユキヒロ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ",
+    "spotify_artist_id": "5Rv28BOArteQRhL8YUYgD5",
+    "official_site": null,
+    "description": "高橋幸宏の代表曲をまとめた公式のプレイリスト「This Is 高橋幸宏」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-655",
@@ -21349,6 +21376,30 @@
     "color": "#f37e01"
   },
   {
+    "id": "artist-1669",
+    "name": "中澤裕子",
+    "ruby": "なかざわゆうこ",
+    "kana": "ナカザワユウコ",
+    "romaji": [
+      "nakazawayuuko"
+    ],
+    "aliases": [
+      "中沢裕子"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0ez5lp",
+    "spotify_artist_id": "0vE2KrRwaqxX4n2X9Uxss1",
+    "official_site": null,
+    "description": "中澤裕子の代表曲をまとめた公式のプレイリスト「This Is 中澤裕子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
+  },
+  {
     "id": "artist-787",
     "name": "中島健人",
     "ruby": "なかじまけんと",
@@ -22235,6 +22286,32 @@
     "added_date": "2026-11-14",
     "updated_date": "2026-11-14",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1662",
+    "name": "西尾夕紀",
+    "ruby": "にしおゆき",
+    "kana": "ニシオユキ",
+    "romaji": [
+      "nishioyuki",
+      "nisioyuki"
+    ],
+    "aliases": [
+      "にしおゆうき",
+      "西尾由紀"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO32wIDA",
+    "spotify_artist_id": "5aLc19f4XR67NJCpfLSFCg",
+    "official_site": null,
+    "description": "西尾夕紀の代表曲をまとめた公式のプレイリスト「This Is 西尾夕紀」",
+    "tags": [
+      "女性ソロ",
+      "演歌"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-1621",
@@ -24386,6 +24463,30 @@
     "added_date": "2026-12-07",
     "updated_date": "2026-12-07",
     "color": "#fde64f"
+  },
+  {
+    "id": "artist-1661",
+    "name": "Hello! Project",
+    "ruby": "はろーぷろじぇくと",
+    "kana": "ハロープロジェクト",
+    "romaji": [
+      "helloproject"
+    ],
+    "aliases": [
+      "ハロプロ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2y7ahn",
+    "spotify_artist_id": "4mdwfKfWpoWyNHSAc5lETg",
+    "official_site": null,
+    "description": "Hello! Projectの代表曲をまとめた公式のプレイリスト「This Is Hello! Project」",
+    "tags": [
+      "女性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-899",
@@ -28433,6 +28534,30 @@
     "added_date": "2026-11-23",
     "updated_date": "2026-11-23",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1668",
+    "name": "松田優作",
+    "ruby": "まつだゆうさく",
+    "kana": "マツダユウサク",
+    "romaji": [
+      "matsudayuusaku",
+      "matudayuusaku"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0d95GV",
+    "spotify_artist_id": "0thHw2lrcm7b0RNF2iAViw",
+    "official_site": null,
+    "description": "松田優作の代表曲をまとめた公式のプレイリスト「This Is 松田優作」",
+    "tags": [
+      "男性ソロ",
+      "J-POP",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-1063",
@@ -32504,6 +32629,28 @@
     "added_date": "2026-11-28",
     "updated_date": "2026-11-28",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1664",
+    "name": "YOSHIKI",
+    "ruby": "よしき",
+    "kana": "ヨシキ",
+    "romaji": [
+      "yoshiki"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1wLRME",
+    "spotify_artist_id": "2EWIKpC6npt0GTe1Cq1KDm",
+    "official_site": null,
+    "description": "YOSHIKIの代表曲をまとめた公式のプレイリスト「This Is YOSHIKI」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-1220",
