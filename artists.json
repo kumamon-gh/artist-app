@@ -683,7 +683,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-1341",
@@ -13105,7 +13105,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#ffc863"
   },
   {
     "id": "artist-485",
@@ -14673,7 +14673,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#ff7163"
   },
   {
     "id": "artist-540",
@@ -17909,6 +17909,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ": "#fde54f"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ": "高橋幸宏"
     },
@@ -17922,7 +17925,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#ffc863"
   },
   {
     "id": "artist-1666",
@@ -17940,6 +17943,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aLqqC"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aLqqC": "#ffc863"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aLqqC": "高橋ユキヒロ"
     },
@@ -17953,7 +17959,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#fde54f"
   },
   {
     "id": "artist-655",
@@ -21434,7 +21440,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-787",
@@ -22348,7 +22354,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-1621",
@@ -24523,7 +24529,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-899",
@@ -28594,7 +28600,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-1063",
@@ -32687,7 +32693,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-1220",
