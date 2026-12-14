@@ -1,70 +1,5 @@
 [
   {
-    "name": "川井憲次",
-    "ruby": "かわいけんじ",
-    "aliases": ["川井憲二", "川井けんじ"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2OWrPH",
-    "extra_urls": [
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26Z678"
-    ],
-"spotify_artist_id": "4ObvA097FfnbrTm3Uepano",
-    "tags": ["その他", "J-POP"]
-  },
-{
-    "name": "牛尾憲輔",
-    "ruby": "うしおけんすけ",
-    "aliases": ["牛尾けんすけ", "うしおのりすけ"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2N1VKM",
-    "spotify_artist_id": "4L0gz16xuM1as1OgYzh1SR",
-    "tags": ["その他", "J-POP"]
-  },
-{
-    "name": "椎名豪",
-    "ruby": "しいなごう",
-    "aliases": ["椎名ごう", "椎名剛"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2y3RGW",
-    "spotify_artist_id": "4m7Wps9IGlx9b5iqgCulM6",
-    "tags": ["その他", "J-POP"]
-  },
-{
-    "name": "木根尚登",
-    "ruby": "きねなおと",
-    "aliases": ["木根なおと", "木根尚人"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2I9lRw",
-    "spotify_artist_id": "4CSXPI1KKxqTyHLB1BzWe0",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "浅岡雄也",
-    "ruby": "あさおかゆうや",
-    "aliases": ["浅岡ゆうや", "浅岡雄也"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XEPAe",
-    "spotify_artist_id": "1IAhNgfSOywYfQYhaSq4HS",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-{
-    "name": "木村徹二",
-    "ruby": "きむらてつじ",
-    "aliases": ["木村てつじ"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4eFBdO",
-    "spotify_artist_id": "79YTUtvKLFGdV5hKVdkuiG",
-    "tags": ["男性ソロ", "J-POP", "演歌"]
-  },
-{
-    "name": "奥居香",
-    "ruby": "おくいかおり",
-    "aliases": ["岸谷香", "きしたにかおり"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn",
-    "extra_urls": [
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew"
-    ],
-"extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew": "岸谷香"
-    },
-"spotify_artist_id": "0RQhwDCMVYatkJ6p7rrB9e",
-    "tags": ["女性ソロ", "J-POP"]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -1306,6 +1241,31 @@
     "added_date": "2026-12-02",
     "updated_date": "2026-12-02",
     "color": "#f79bd2"
+  },
+  {
+    "id": "artist-1675",
+    "name": "浅岡雄也",
+    "ruby": "あさおかゆうや",
+    "kana": "アサオカユウヤ",
+    "romaji": [
+      "asaokayuuya"
+    ],
+    "aliases": [
+      "浅岡ゆうや",
+      "浅岡雄也"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XEPAe",
+    "spotify_artist_id": "1IAhNgfSOywYfQYhaSq4HS",
+    "official_site": null,
+    "description": "浅岡雄也の代表曲をまとめた公式のプレイリスト「This Is 浅岡雄也」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-1360",
@@ -5017,6 +4977,32 @@
     "color": "#ffc863"
   },
   {
+    "id": "artist-1672",
+    "name": "牛尾憲輔",
+    "ruby": "うしおけんすけ",
+    "kana": "ウシオケンスケ",
+    "romaji": [
+      "ushiokensuke",
+      "usiokensuke"
+    ],
+    "aliases": [
+      "牛尾けんすけ",
+      "うしおのりすけ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2N1VKM",
+    "spotify_artist_id": "4L0gz16xuM1as1OgYzh1SR",
+    "official_site": null,
+    "description": "牛尾憲輔の代表曲をまとめた公式のプレイリスト「This Is 牛尾憲輔」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
+  },
+  {
     "id": "artist-181",
     "name": "汐れいら",
     "ruby": "うしおれいら",
@@ -7292,6 +7278,37 @@
     "color": "#ff7163"
   },
   {
+    "id": "artist-1677",
+    "name": "奥居香",
+    "ruby": "おくいかおり",
+    "kana": "オクイカオリ",
+    "romaji": [
+      "okuikaori"
+    ],
+    "aliases": [
+      "岸谷香",
+      "きしたにかおり"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew"
+    ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew": "岸谷香"
+    },
+    "spotify_artist_id": "0RQhwDCMVYatkJ6p7rrB9e",
+    "official_site": null,
+    "description": "奥居香の代表曲をまとめた公式のプレイリスト「This Is 奥居香」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
+  },
+  {
     "id": "artist-219",
     "name": "奥田民生",
     "ruby": "おくだたみお",
@@ -9115,6 +9132,35 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1671",
+    "name": "川井憲次",
+    "ruby": "かわいけんじ",
+    "kana": "カワイケンジ",
+    "romaji": [
+      "kawaikenji",
+      "kawaikenzi"
+    ],
+    "aliases": [
+      "川井憲二",
+      "川井けんじ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2OWrPH",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26Z678"
+    ],
+    "spotify_artist_id": "4ObvA097FfnbrTm3Uepano",
+    "official_site": null,
+    "description": "川井憲次の代表曲をまとめた公式のプレイリスト「This Is 川井憲次」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
+  },
+  {
     "id": "artist-1599",
     "name": "河合その子",
     "ruby": "かわいそのこ",
@@ -9575,7 +9621,7 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn"
     ],
-"extra_labels": {
+    "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn": "奥居香"
     },
     "spotify_artist_id": "5NAceZ4EkRueKHIUtgIde9",
@@ -9993,6 +10039,31 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1674",
+    "name": "木根尚登",
+    "ruby": "きねなおと",
+    "kana": "キネナオト",
+    "romaji": [
+      "kinenaoto"
+    ],
+    "aliases": [
+      "木根なおと",
+      "木根尚人"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2I9lRw",
+    "spotify_artist_id": "4CSXPI1KKxqTyHLB1BzWe0",
+    "official_site": null,
+    "description": "木根尚登の代表曲をまとめた公式のプレイリスト「This Is 木根尚登」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
+  },
+  {
     "id": "artist-378",
     "name": "キマグレン",
     "ruby": "きまぐれん",
@@ -10081,6 +10152,32 @@
     "added_date": "2026-11-09",
     "updated_date": "2026-11-09",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1676",
+    "name": "木村徹二",
+    "ruby": "きむらてつじ",
+    "kana": "キムラテツジ",
+    "romaji": [
+      "kimuratetsuji",
+      "kimuratetuzi"
+    ],
+    "aliases": [
+      "木村てつじ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4eFBdO",
+    "spotify_artist_id": "79YTUtvKLFGdV5hKVdkuiG",
+    "official_site": null,
+    "description": "木村徹二の代表曲をまとめた公式のプレイリスト「This Is 木村徹二」",
+    "tags": [
+      "男性ソロ",
+      "J-POP",
+      "演歌"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-380",
@@ -14239,6 +14336,32 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#16d1a6"
+  },
+  {
+    "id": "artist-1673",
+    "name": "椎名豪",
+    "ruby": "しいなごう",
+    "kana": "シイナゴウ",
+    "romaji": [
+      "shiinagou",
+      "siinagou"
+    ],
+    "aliases": [
+      "椎名ごう",
+      "椎名剛"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2y3RGW",
+    "spotify_artist_id": "4m7Wps9IGlx9b5iqgCulM6",
+    "official_site": null,
+    "description": "椎名豪の代表曲をまとめた公式のプレイリスト「This Is 椎名豪」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
   },
   {
     "id": "artist-1607",
