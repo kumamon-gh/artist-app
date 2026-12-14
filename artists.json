@@ -1,5 +1,70 @@
 [
   {
+    "name": "川井憲次",
+    "ruby": "かわいけんじ",
+    "aliases": ["川井憲二", "川井けんじ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2OWrPH",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26Z678"
+    ],
+"spotify_artist_id": "4ObvA097FfnbrTm3Uepano",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "牛尾憲輔",
+    "ruby": "うしおけんすけ",
+    "aliases": ["牛尾けんすけ", "うしおのりすけ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2N1VKM",
+    "spotify_artist_id": "4L0gz16xuM1as1OgYzh1SR",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "椎名豪",
+    "ruby": "しいなごう",
+    "aliases": ["椎名ごう", "椎名剛"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2y3RGW",
+    "spotify_artist_id": "4m7Wps9IGlx9b5iqgCulM6",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "木根尚登",
+    "ruby": "きねなおと",
+    "aliases": ["木根なおと", "木根尚人"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2I9lRw",
+    "spotify_artist_id": "4CSXPI1KKxqTyHLB1BzWe0",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "浅岡雄也",
+    "ruby": "あさおかゆうや",
+    "aliases": ["浅岡ゆうや", "浅岡雄也"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0XEPAe",
+    "spotify_artist_id": "1IAhNgfSOywYfQYhaSq4HS",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "木村徹二",
+    "ruby": "きむらてつじ",
+    "aliases": ["木村てつじ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4eFBdO",
+    "spotify_artist_id": "79YTUtvKLFGdV5hKVdkuiG",
+    "tags": ["男性ソロ", "J-POP", "演歌"]
+  },
+{
+    "name": "奥居香",
+    "ruby": "おくいかおり",
+    "aliases": ["岸谷香", "きしたにかおり"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew": "岸谷香"
+    },
+"spotify_artist_id": "0RQhwDCMVYatkJ6p7rrB9e",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -9502,8 +9567,17 @@
       "kishitanikaori",
       "kisitanikaori"
     ],
-    "aliases": [],
+    "aliases": [
+      "奥居香",
+      "おくいかおり"
+    ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn"
+    ],
+"extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn": "奥居香"
+    },
     "spotify_artist_id": "5NAceZ4EkRueKHIUtgIde9",
     "official_site": null,
     "description": "岸谷香の代表曲をまとめた公式のプレイリスト「This Is 岸谷香」",
