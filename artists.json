@@ -1,20 +1,5 @@
 [
   {
-    "name": "高橋ユキヒロ",
-    "ruby": "たかはしゆきひろ",
-    "aliases": ["高橋幸宏"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aLqqC",
-    "extra_urls": [
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ"
-    ],
-"extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ": "高橋幸宏"
-    },
-    "spotify_artist_id": 
-"0pkyrLngibQ5r4jqB08mH4",
-    "tags": ["男性ソロ", "J-POP"]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -17909,6 +17894,37 @@
     "color": "#16d1a6"
   },
   {
+    "id": "artist-1670",
+    "name": "高橋ユキヒロ",
+    "ruby": "たかはしゆきひろ",
+    "kana": "タカハシユキヒロ",
+    "romaji": [
+      "takahashiyukihiro",
+      "takahasiyukihiro"
+    ],
+    "aliases": [
+      "高橋幸宏"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aLqqC",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ"
+    ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3sfplZ": "高橋幸宏"
+    },
+    "spotify_artist_id": "0pkyrLngibQ5r4jqB08mH4",
+    "official_site": null,
+    "description": "高橋ユキヒロの代表曲をまとめた公式のプレイリスト「This Is 高橋ユキヒロ」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-14",
+    "updated_date": "2026-12-14",
+    "color": ""
+  },
+  {
     "id": "artist-1666",
     "name": "高橋幸宏",
     "ruby": "たかはしゆきひろ",
@@ -17924,7 +17940,7 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aLqqC"
     ],
-"extra_labels": {
+    "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0aLqqC": "高橋ユキヒロ"
     },
     "spotify_artist_id": "5Rv28BOArteQRhL8YUYgD5",
