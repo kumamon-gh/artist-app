@@ -1265,7 +1265,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-1360",
@@ -5000,7 +5000,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-181",
@@ -7293,6 +7293,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew": "#f89bd2"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3pT3ew": "岸谷香"
     },
@@ -7306,7 +7309,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-219",
@@ -9148,6 +9151,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26Z678"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26Z678": "#ffc863"
+    },
     "spotify_artist_id": "4ObvA097FfnbrTm3Uepano",
     "official_site": null,
     "description": "川井憲次の代表曲をまとめた公式のプレイリスト「This Is 川井憲次」",
@@ -9158,7 +9164,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1599",
@@ -9621,6 +9627,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn": "#95c90d"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0rV3Bn": "奥居香"
     },
@@ -10061,7 +10070,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#f37e00"
   },
   {
     "id": "artist-378",
@@ -10177,7 +10186,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#fea42a"
   },
   {
     "id": "artist-380",
@@ -14361,7 +14370,7 @@
     "status": "published",
     "added_date": "2026-12-14",
     "updated_date": "2026-12-14",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1607",
