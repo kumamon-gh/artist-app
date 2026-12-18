@@ -10141,7 +10141,7 @@
     "status": "published",
     "added_date": "2026-12-19",
     "updated_date": "2026-12-19",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-379",
@@ -21058,6 +21058,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qGP5j"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qGP5j": "#fe7163"
+    },
     "spotify_artist_id": "2gBqMXiaVeB6af4dDB5cP7",
     "official_site": null,
     "description": "戸田恵子の代表曲をまとめた公式のプレイリスト「This Is 戸田恵子」",
