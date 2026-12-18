@@ -1,5 +1,13 @@
 [
   {
+    "name": "キム・ヨンジャ",
+    "ruby": "きむよんじゃ",
+    "aliases": ["김연자"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO49iS2Q",
+    "spotify_artist_id": "713AMintVUple4VX5y6RZ0",
+    "tags": ["女性ソロ", "K-POP", "演歌", "海外アーティスト"]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -21028,6 +21036,9 @@
       "アンパンマン"
     ],
     "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1i7Si8",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3qGP5j"
+    ],
     "spotify_artist_id": "2gBqMXiaVeB6af4dDB5cP7",
     "official_site": null,
     "description": "戸田恵子の代表曲をまとめた公式のプレイリスト「This Is 戸田恵子」",
