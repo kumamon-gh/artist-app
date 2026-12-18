@@ -1,13 +1,5 @@
 [
   {
-    "name": "キム・ヨンジャ",
-    "ruby": "きむよんじゃ",
-    "aliases": ["김연자"],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO49iS2Q",
-    "spotify_artist_id": "713AMintVUple4VX5y6RZ0",
-    "tags": ["女性ソロ", "K-POP", "演歌", "海外アーティスト"]
-  },
-  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
@@ -10123,6 +10115,33 @@
     "added_date": "2026-12-09",
     "updated_date": "2026-12-09",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1678",
+    "name": "キム・ヨンジャ",
+    "ruby": "きむよんじゃ",
+    "kana": "キムヨンジャ",
+    "romaji": [
+      "kimuyonja",
+      "kimuyonzya"
+    ],
+    "aliases": [
+      "김연자"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO49iS2Q",
+    "spotify_artist_id": "713AMintVUple4VX5y6RZ0",
+    "official_site": null,
+    "description": "キム・ヨンジャの代表曲をまとめた公式のプレイリスト「This Is キム・ヨンジャ」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "演歌",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-19",
+    "updated_date": "2026-12-19",
+    "color": ""
   },
   {
     "id": "artist-379",
