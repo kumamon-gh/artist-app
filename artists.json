@@ -1,5 +1,85 @@
 [
   {
+    "name": "Jung Kook",
+    "ruby": "じょんぐく",
+    "aliases": ["JK", "정국", "국", "제이케이"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DXdVUsw2RlcPf",
+    "spotify_artist_id": "6HaGTQPmzraVmaVxvz6EUc",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "W",
+    "ruby": "だぶるゆー",
+    "aliases": ["ダブリュー"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4srq52",
+    "spotify_artist_id": "7wRK7dehyYiJ6QFWH9DUGB",
+    "tags": ["女性グループ", "J-POP"]
+  },
+{
+    "name": "JENNIE",
+    "ruby": "じぇにー",
+    "aliases": ["제니", "젠"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DWT43b6u5hZFk",
+    "spotify_artist_id": "250b0Wlc5Vk0CoUsaCY84M",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "Jin",
+    "ruby": "じん",
+    "aliases": ["JN", "진", "ソクジン", "석진"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX9ROcoR0cTZM",
+    "spotify_artist_id": "5vV3bFXnN6D6N3Nj4xRvaV",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "劇団四季",
+    "ruby": "げきだんしき",
+    "aliases": ["四季", "しき", "劇団しき", "げきだんよんき"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2eYnNH",
+    "spotify_artist_id": "3QoUUnHDvuedYiLGe7uVFJ",
+    "tags": ["その他", "邦楽"]
+  },
+{
+    "name": "V",
+    "ruby": "ゔぃ",
+    "aliases": ["テテ", "뷔", "태태", "ブイ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX5Ku5zxR5pFB",
+    "spotify_artist_id": "3JsHnjpbhX4SnySpvpa9DK",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "登坂広臣",
+    "ruby": "とさかひろおみ",
+    "aliases": ["ØMI", "オミ", "登坂ひろおみ", "OMI", ""のぼりざかひろおみ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2xF7i2",
+    "spotify_artist_id": "4lsSLCTKrmfULsRivqAShx",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "宮史郎",
+    "ruby": "みやしろう",
+    "aliases": ["宮四郎"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO46vUhs",
+    "spotify_artist_id": "6WqqKxMJkPw2oa7cgNQOuv",
+    "tags": ["男性ソロ", "演歌", "歌謡曲"]
+  },
+{
+    "name": "豆柴の大群",
+    "ruby": "まめしばのたいぐん",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0xWu1a",
+    "spotify_artist_id": "11QLgBcgI3V7d9GgnEni0e",
+    "tags": ["女性グループ", "J-POP"]
+  },
+{
+    "name": "下村陽子",
+    "ruby": "しもむらようこ",
+    "aliases": ["下村ようこ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1qzGd8",
+    "spotify_artist_id": "2uDsUIyCIqk9wKj17I8WAH",
+    "tags": ["その他", "J-POP"]
+  },
+  {
     "id": "artist-1313",
     "name": "AI",
     "ruby": "あい",
