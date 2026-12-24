@@ -96,6 +96,58 @@ def search_artist_id(artist_info, token, used_ids):
         print(f"  ID補完なし（一致{len(hits)}件）: {name}")
     return hits[0]["id"] if len(hits) == 1 else None
 
+NEW_PATH = "new_artists.json"
+
+def load_new_entries():
+    """new_artists.json を読む。[ ] 無し・末尾の , 付きの貼り付けにも対応する"""
+    if not os.path.exists(NEW_PATH):
+        return []
+    with open(NEW_PATH, "r", encoding="utf-8") as f:
+        raw = f.read().replace("\ufeff", "").strip()
+    if not raw:
+        return []
+    if not raw.startswith("["):
+        raw = "[" + raw.rstrip().rstrip(",") + "]"
+    raw = re.sub(r",\s*\]\s*$", "]", raw)
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError as e:
+        lines = raw.split("\n")
+        print(f"{NEW_PATH} の書式エラー: {e}")
+        for n in range(max(1, e.lineno - 3), min(len(lines), e.lineno + 1) + 1):
+            print(f"{n:>5}: {lines[n - 1]!r}")
+        sys.exit(f"{NEW_PATH} の書式を直してください")
+    if not isinstance(data, list):
+        sys.exit(f"{NEW_PATH} は配列（または { '{...}' } の並び）にしてください")
+    return data
+
+def merge_new_entries(artists, new_entries):
+    """重複していないものだけを artists に追加し、追加できなかったものを返す"""
+    names = {str(a.get("name", "")).strip() for a in artists}
+    sids = {a.get("spotify_artist_id") for a in artists if a.get("spotify_artist_id")}
+    leftover = []
+    for e in new_entries:
+        if not isinstance(e, dict):
+            print("WARN : オブジェクトではない要素をスキップしました")
+            leftover.append(e)
+            continue
+        name = str(e.get("name") or "").strip()
+        sid = str(e.get("spotify_artist_id") or "").strip()
+        if not name:
+            print("WARN : name が空の要素をスキップしました")
+            leftover.append(e)
+        elif name in names or (sid and sid in sids):
+            print(f"WARN : 重複のため追加しませんでした: {name}")
+            leftover.append(e)
+        else:
+            e["name"] = name
+            artists.append(e)
+            names.add(name)
+            if sid:
+                sids.add(sid)
+            print(f"INFO : 追加: {name}")
+    return leftover
+
 def main():
     json_path = "artists.json"
     if not os.path.exists(json_path):
@@ -114,6 +166,14 @@ def main():
         for n in range(max(1, e.lineno - 3), min(len(lines), e.lineno + 1) + 1):
             print(f"{n:>5}: {lines[n - 1]!r}")
         sys.exit("artists.json の書式を直してください")
+
+    # ★(a) new_artists.json の内容を取り込む（重複は追加せず leftover に残す）
+    new_entries = load_new_entries()
+    leftover = []
+    if new_entries:
+        if not isinstance(parsed, list):
+            sys.exit("artists.json は配列である必要があります")
+        leftover = merge_new_entries(parsed, new_entries)
 
     # 採番・補完・検証・ruby順の並び替え。エラーがあれば、壊れたデータを保存・配信しないよう中止する
     artists, errors, warnings, infos = normalize(parsed)
@@ -163,6 +223,7 @@ def main():
                     used_ids.add(sid)
                     print(f"【ID補完】 {name}: {sid}")
 
+    # ★(b) 保存処理
     new_text = dump_text(artists)
     # 内容が同じなら書き込まない（update.yml 側も、差分が無ければコミットしない）
     if new_text != original_text:
@@ -171,6 +232,15 @@ def main():
         print(f"保存しました（URL更新 {updated_count} 件／整形を含む）。")
     else:
         print("更新が必要な内容はありませんでした。")
+
+    # 取り込み済みの new_artists.json を空に戻す（追加できなかった分だけ残す）
+    if os.path.exists(NEW_PATH):
+        rest_text = (json.dumps(leftover, ensure_ascii=False, indent=2) + "\n") if leftover else "[]\n"
+        with open(NEW_PATH, "r", encoding="utf-8") as f:
+            current = f.read()
+        if current != rest_text:
+            with open(NEW_PATH, "w", encoding="utf-8") as f:
+                f.write(rest_text)
 
 if __name__ == "__main__":
     main()
