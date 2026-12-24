@@ -15121,7 +15121,7 @@
     "status": "published",
     "added_date": "2026-12-24",
     "updated_date": "2026-12-24",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-1506",
@@ -15423,6 +15423,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2aBcYn"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2aBcYn": "#e4ac89"
+    },
     "spotify_artist_id": "2uDsUIyCIqk9wKj17I8WAH",
     "official_site": null,
     "description": "下村陽子の代表曲をまとめた公式のプレイリスト「This Is 下村陽子」",
