@@ -15099,6 +15099,31 @@
     "color": "#fde54f"
   },
   {
+    "id": "artist-1689",
+    "name": "渋谷すばる",
+    "ruby": "しぶたにすばる",
+    "kana": "シブタニスバル",
+    "romaji": [
+      "shibutanisubaru",
+      "sibutanisubaru"
+    ],
+    "aliases": [
+      "しぶやすばる"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4AU5ou",
+    "spotify_artist_id": "7KVGeQvCQQLOKxSaYi7xva",
+    "official_site": null,
+    "description": "渋谷すばるの代表曲をまとめた公式のプレイリスト「This Is 渋谷すばる」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-24",
+    "updated_date": "2026-12-24",
+    "color": ""
+  },
+  {
     "id": "artist-1506",
     "name": "ジブリ・サウンド",
     "ruby": "じぶりさうんど",
