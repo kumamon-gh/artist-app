@@ -5931,7 +5931,8 @@
     "status": "published",
     "added_date": "2026-10-22",
     "updated_date": "2026-10-22",
-    "color": "#ce9370"
+    "color": "#C5B1D4",
+"colorLock": true
   },
   {
     "id": "artist-211",
@@ -10342,7 +10343,8 @@
     "status": "published",
     "added_date": "2026-11-01",
     "updated_date": "2026-11-01",
-    "color": "#523129"
+    "color": "#C5B1D4",
+"colorLock": true
   },
   {
     "id": "artist-383",
@@ -20516,7 +20518,8 @@
     "status": "published",
     "added_date": "2026-12-06",
     "updated_date": "2026-12-06",
-    "color": "#182530"
+    "color": "#C5B1D4",
+"colorLock": true
   },
   {
     "id": "artist-727",
