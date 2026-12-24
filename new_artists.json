@@ -1,1 +1,80 @@
-[]
+[{
+    "name": "sumika",
+    "ruby": "すみか",
+    "aliases": ["smk"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0gvNOo",
+    "spotify_artist_id": "0ySFZq3Wd0SQUyJUzmJAeb",
+    "tags": ["バンド", "J-POP"]
+  },
+{
+    "name": "すとぷり",
+    "ruby": "すとぷり",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1iY7Ac",
+    "spotify_artist_id": "2i0kSiF991uhqOBfdKfB24",
+    "tags": ["男性グループ", "J-POP"]
+  },
+{
+    "name": "YUSUKE CHIBA",
+    "ruby": "ゆうすけちば",
+    "aliases": ["チバユウスケ", "千葉ゆうすけ"],
+    "url": "https://open.spotify.com/playlist/1V480Y7WNhXKTg7x4SVBzK",    
+"spotify_artist_id": "4kHNeHQ5nA9HDRVXXhR308",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "BUDDiiS",
+    "ruby": "ばでぃーず",
+    "aliases": ["BUDDieS"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Clcz1",
+    "spotify_artist_id": "68hd7ONzgN98uAZDWMlmAQ",
+    "tags": ["男性グループ", "J-POP"]
+  },
+{
+    "name": "鈴華ゆう子",
+    "ruby": "すずはなゆうこ",
+    "aliases": ["すずかゆうこ", "鈴華優子", "鈴華ゆうこ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO378Yy6",
+    "spotify_artist_id": "5iqQvdm22BNJeSbXEoPsGM",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "原因は自分にある。",
+    "ruby": "げんいんはじぶんにある",
+    "aliases": ["げんじぶ", "GNJB"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4bHmsa",
+    "spotify_artist_id": "752sVqd0A0Hki7Gd2iOOV6",
+    "tags": ["男性グループ", "J-POP"]
+  },
+{
+    "name": "上坂すみれ",
+    "ruby": "うえさかすみれ",
+    "aliases": ["すみぺ", "かみさかすみれ", "うえさかすみれ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2vuU0l",
+    "spotify_artist_id": "4hRg5l2hXQl3lAzffFF8P8",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "杉並児童合唱団",
+    "ruby": "すぎなみじどうがっしょうだん",
+    "aliases": ["杉並合唱団"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2thI1b",
+    "spotify_artist_id": "4ebU9909AWoCs8nmY0BsBQ",
+    "tags": ["その他", "邦楽"]
+  },
+{
+    "name": "鈴木みのり",
+    "ruby": "すずきみのり",
+    "aliases": ["みのりんご"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO25o6vm",
+    "spotify_artist_id": "3Ath9xfI4WBdrZPFQ4VX9A",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "水原弘",
+    "ruby": "みずはらひろし",
+    "aliases": ["水原ひろし"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2p5iHC",
+    "spotify_artist_id": "47cTayMO3AGWKw116o1OYJ",
+    "tags": ["男性ソロ", "歌謡曲"]
+  }]
