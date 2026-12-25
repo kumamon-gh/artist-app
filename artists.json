@@ -17934,6 +17934,39 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1709",
+    "name": "SEGA",
+    "ruby": "せが",
+    "kana": "セガ",
+    "romaji": [
+      "sega"
+    ],
+    "aliases": [
+      "SEGA SOUND TEAM",
+      "SEGA GAME MUSIC"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe"
+    ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "SEGA SOUND TEAM",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "SEGA GAME MUSIC"
+    },
+    "spotify_artist_id": "5KLZkGWtaCAc03mLpwHZZV",
+    "official_site": null,
+    "description": "SEGAの代表曲をまとめた公式のプレイリスト「This Is SEGA」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
+  },
+  {
     "id": "artist-628",
     "name": "SEKAI NO OWARI",
     "ruby": "せかいのおわり",
@@ -17956,6 +17989,69 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1708",
+    "name": "SEGA GAME MUSIC",
+    "ruby": "せがげーむみゅーじっく",
+    "kana": "セガゲームミュージック",
+    "romaji": [
+      "segagamemusic"
+    ],
+    "aliases": [
+      "SEGA SOUND TEAM"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb"
+    ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "SEGA SOUND TEAM",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "SEGA"
+    },
+    "spotify_artist_id": "3zhdOZ9uQNelKFYQtOIcBk",
+    "official_site": null,
+    "description": "SEGA GAME MUSICの代表曲をまとめた公式のプレイリスト「This Is SEGA GAME MUSIC」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
+  },
+  {
+    "id": "artist-1707",
+    "name": "SEGA SOUND TEAM",
+    "ruby": "せがさうんどチーム",
+    "romaji": [
+      "segasoundteam"
+    ],
+    "aliases": [
+      "SEGA GAME MUSIC"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb"
+    ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "SEGA GAME MUSIC",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "SEGA"
+    },
+    "spotify_artist_id": "4ShgdWtm52xvEr8uYmT0V6",
+    "official_site": null,
+    "description": "SEGA SOUND TEAMの代表曲をまとめた公式のプレイリスト「This Is SEGA SOUND TEAM」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
   },
   {
     "id": "artist-629",
@@ -18150,6 +18246,31 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#ff7163"
+  },
+  {
+    "id": "artist-1706",
+    "name": "戦慄かなの",
+    "ruby": "せんりつかなの",
+    "kana": "センリツカナノ",
+    "romaji": [
+      "senritsukanano",
+      "senritukanano"
+    ],
+    "aliases": [
+      "わななきかなの"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2YCsy6",
+    "spotify_artist_id": "54gCiGV7c68le0eU5pIRup",
+    "official_site": null,
+    "description": "戦慄かなのの代表曲をまとめた公式のプレイリスト「This Is 戦慄かなの」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
   },
   {
     "id": "artist-637",
