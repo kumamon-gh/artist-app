@@ -5678,6 +5678,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2utp7U"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2utp7U": "#fe7163"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2utp7U": "THE SECOND from EXILE"
     },
@@ -5691,7 +5694,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-257",
@@ -6709,7 +6712,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-288",
@@ -13749,6 +13752,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38LCrT"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38LCrT": "#e4ac89"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38LCrT": "EXILE THE SECOND"
     },
@@ -13762,7 +13768,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-493",
@@ -15517,7 +15523,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#d8a3ff"
   },
   {
     "id": "artist-550",
@@ -16766,7 +16772,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#16d1a6"
   },
   {
     "id": "artist-1697",
@@ -30582,7 +30588,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-1104",
