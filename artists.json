@@ -17950,6 +17950,10 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "#e4ac89",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "#f89bd2"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "SEGA SOUND TEAM",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "SEGA GAME MUSIC"
@@ -17964,7 +17968,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#fe7163"
   },
   {
     "id": "artist-628",
@@ -18006,6 +18010,10 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "#e4ac89",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "#fe7163"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "SEGA SOUND TEAM",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "SEGA"
@@ -18020,7 +18028,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-1707",
@@ -18037,6 +18045,10 @@
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "#f89bd2",
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "#fe7163"
+    },
     "extra_labels": {
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "SEGA GAME MUSIC",
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "SEGA"
@@ -18051,7 +18063,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#e4ac89"
   },
   {
     "id": "artist-629",
@@ -18270,7 +18282,7 @@
     "status": "published",
     "added_date": "2026-12-25",
     "updated_date": "2026-12-25",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-637",
