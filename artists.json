@@ -5659,6 +5659,41 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1704",
+    "name": "EXILE THE SECOND",
+    "ruby": "えぐざいるざせかんど",
+    "kana": "エグザイルザセカンド",
+    "romaji": [
+      "exilethesecond"
+    ],
+    "aliases": [
+      "エグザエルザセカンド",
+      "エグザイルセカンド",
+      "イグザイルザセカンド",
+      "EXILE THE 2ND",
+      "THE SECOND from EXILE",
+      "ザセカンドフロムエグザイル"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38LCrT",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2utp7U"
+    ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2utp7U": "THE SECOND from EXILE"
+    },
+    "spotify_artist_id": "5l7Uyt1IiYk8l93ohXiQd6",
+    "official_site": null,
+    "description": "EXILE THE SECONDの代表曲をまとめた公式のプレイリスト「This Is EXILE THE SECOND」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
+  },
+  {
     "id": "artist-257",
     "name": "EXILE TAKAHIRO",
     "ruby": "えぐざいるたかひろ",
@@ -6649,6 +6684,32 @@
     "added_date": "2026-10-26",
     "updated_date": "2026-10-26",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1700",
+    "name": "大阪桐蔭高等学校吹奏楽部",
+    "ruby": "おおさかとういんこうとうがっこうすいそうがくぶ",
+    "kana": "オオサカトウインコウトウガッコウスイソウガクブ",
+    "romaji": [
+      "oosakatouinkoutougakkousuisougakubu"
+    ],
+    "aliases": [
+      "大阪桐蔭吹奏楽部",
+      "おおさかとういんすいそうがくぶ",
+      "桐蔭吹奏楽部"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0HRCqm",
+    "spotify_artist_id": "1ikTFK0Mb1LJafTZ13OFbJ",
+    "official_site": null,
+    "description": "大阪桐蔭高等学校吹奏楽部の代表曲をまとめた公式のプレイリスト「This Is 大阪桐蔭高等学校吹奏楽部」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
   },
   {
     "id": "artist-288",
@@ -13667,6 +13728,43 @@
     "color": "#f47e01"
   },
   {
+    "id": "artist-1705",
+    "name": "THE SECOND from EXILE",
+    "ruby": "ざせかんどふろむえぐざいる",
+    "kana": "ザセカンドフロムエグザイル",
+    "romaji": [
+      "thesecondfromexile"
+    ],
+    "aliases": [
+      "EXILE",
+      "ザセカンドフロムエグザエル",
+      "ザセカンドフロムイグザイル",
+      "エグザエルザセカンド",
+      "エグザイルセカンド",
+      "イグザイルザセカンド",
+      "EXILE THE 2ND",
+      "EXILE THE SECOND"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2utp7U",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38LCrT"
+    ],
+    "extra_labels": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO38LCrT": "EXILE THE SECOND"
+    },
+    "spotify_artist_id": "4gaplLSSmBBLn62NiKBG1t",
+    "official_site": null,
+    "description": "THE SECOND from EXILEの代表曲をまとめた公式のプレイリスト「This Is THE SECOND from EXILE」",
+    "tags": [
+      "男性グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
+  },
+  {
     "id": "artist-493",
     "name": "ザ・タイガース",
     "ruby": "ざたいがーす",
@@ -15395,6 +15493,33 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1702",
+    "name": "Jimin",
+    "ruby": "じみん",
+    "kana": "ジミン",
+    "romaji": [
+      "jimin"
+    ],
+    "aliases": [
+      "JM",
+      "ジミナ",
+      "ジミニ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX7H4XpyC9TgJ",
+    "spotify_artist_id": "1oSPZhvZMIrWW5I41kPkkY",
+    "official_site": null,
+    "description": "Jiminの代表曲をまとめた公式のプレイリスト「This Is Jimin」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
+  },
+  {
     "id": "artist-550",
     "name": "SiM",
     "ruby": "しむ",
@@ -16618,6 +16743,30 @@
     "added_date": "2026-11-07",
     "updated_date": "2026-11-07",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1701",
+    "name": "SUGIZO",
+    "ruby": "すぎぞー",
+    "kana": "スギゾー",
+    "romaji": [
+      "sugizo"
+    ],
+    "aliases": [
+      "スギゾウ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3EQMiR",
+    "spotify_artist_id": "6crEqOlFP6no2flmuas6P7",
+    "official_site": null,
+    "description": "SUGIZOの代表曲をまとめた公式のプレイリスト「This Is SUGIZO」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
   },
   {
     "id": "artist-1697",
@@ -30408,6 +30557,32 @@
     "added_date": "2026-11-25",
     "updated_date": "2026-11-25",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1703",
+    "name": "水瀬いのり",
+    "ruby": "みなせいのり",
+    "kana": "ミナセイノリ",
+    "romaji": [
+      "minaseinori"
+    ],
+    "aliases": [
+      "いのりん",
+      "いのすけ",
+      "みずせいのり"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3T7sA0",
+    "spotify_artist_id": "6Aal2uLlwnLAQwSI7apV11",
+    "official_site": null,
+    "description": "水瀬いのりの代表曲をまとめた公式のプレイリスト「This Is 水瀬いのり」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-25",
+    "updated_date": "2026-12-25",
+    "color": ""
   },
   {
     "id": "artist-1104",
