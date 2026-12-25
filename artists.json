@@ -17934,43 +17934,6 @@
     "color": "#f47e00"
   },
   {
-    "id": "artist-1709",
-    "name": "SEGA",
-    "ruby": "せが",
-    "kana": "セガ",
-    "romaji": [
-      "sega"
-    ],
-    "aliases": [
-      "SEGA SOUND TEAM",
-      "SEGA GAME MUSIC"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb",
-    "extra_urls": [
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR",
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe"
-    ],
-    "extra_colors": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "#e4ac89",
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "#f89bd2"
-    },
-    "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "SEGA SOUND TEAM",
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe": "SEGA GAME MUSIC"
-    },
-    "spotify_artist_id": "5KLZkGWtaCAc03mLpwHZZV",
-    "official_site": null,
-    "description": "SEGAの代表曲をまとめた公式のプレイリスト「This Is SEGA」",
-    "tags": [
-      "その他",
-      "邦楽"
-    ],
-    "status": "published",
-    "added_date": "2026-12-25",
-    "updated_date": "2026-12-25",
-    "color": "#fe7163"
-  },
-  {
     "id": "artist-628",
     "name": "SEKAI NO OWARI",
     "ruby": "せかいのおわり",
@@ -17993,42 +17956,6 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#e4ac89"
-  },
-  {
-    "id": "artist-1708",
-    "name": "SEGA GAME MUSIC",
-    "ruby": "せがげーむみゅーじっく",
-    "kana": "セガゲームミュージック",
-    "romaji": [
-      "segagamemusic"
-    ],
-    "aliases": [
-      "SEGA SOUND TEAM"
-    ],
-    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24FyAe",
-    "extra_urls": [
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR",
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb"
-    ],
-    "extra_colors": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "#e4ac89",
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "#fe7163"
-    },
-    "extra_labels": {
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2RplPR": "SEGA SOUND TEAM",
-      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ochBb": "SEGA"
-    },
-    "spotify_artist_id": "3zhdOZ9uQNelKFYQtOIcBk",
-    "official_site": null,
-    "description": "SEGA GAME MUSICの代表曲をまとめた公式のプレイリスト「This Is SEGA GAME MUSIC」",
-    "tags": [
-      "その他",
-      "邦楽"
-    ],
-    "status": "published",
-    "added_date": "2026-12-25",
-    "updated_date": "2026-12-25",
-    "color": "#f89bd2"
   },
   {
     "id": "artist-1707",
