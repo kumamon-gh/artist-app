@@ -1,1 +1,80 @@
-[]
+[{
+    "name": "佐藤直紀",
+    "ruby": "さとうなおき",
+    "aliases": ["佐藤なおき", "さとうなおのり"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Hgzll",
+    "spotify_artist_id": "1hlpldRj6GZ2naD4XDqi80",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "わんだふるぷりきゅあ！",
+    "ruby": "わんだふるぷりきゅあ",
+    "aliases": ["わんぷり"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2txVU7",
+    "spotify_artist_id": "4eCEDhxN1YKL8KxRwzc3el",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "SOYEON",
+    "ruby": "そよん",
+    "aliases": ["JSY", "소연"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO470YOa",
+    "spotify_artist_id": "6Xg22wJOAcnvPUfk5WvODH",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "SIX LOUNGE",
+    "ruby": "しっくすらうんじ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO06fdAJ",
+    "spotify_artist_id": "0hOOhY33adbUdYjrzJHYlX",
+    "tags": ["バンド", "J-POP"]
+  },
+{
+    "name": "空音",
+    "ruby": "そらね",
+    "aliases": ["そらおと", "くうおん"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO20e1zO",
+    "spotify_artist_id": "3rTxb36W3M1BCxx00iiwMU",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "まるり",
+    "ruby": "まるり",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3UdEI6",
+    "spotify_artist_id": "6BZAygVSuF0v6k9obCy23A",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "一条ゆう",
+    "ruby": "いちじょうゆう",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0idWH3",
+    "spotify_artist_id": "0BJ6W3aQDj0CTwQAkMhs9n",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "P丸様。",
+    "ruby": "ぴーまるさま",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2vwQLz",
+    "spotify_artist_id": "4hUWwJ0fRLx9rYtUvT26Ii",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "ZEEBRA",
+    "ruby": "じぶら",
+    "aliases": ["ZBR"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO24UpdS",
+    "spotify_artist_id": "3zFZk4H2XhV8bCRDyPir54",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "Block B",
+    "ruby": "ぶろっくびー",
+    "aliases": ["ブラビ", "ブロビ", "ブロックB", "블락비", "브라비", "브로비"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2QRFqc",
+    "spotify_artist_id": "4RnezwRV7VBJUCI1S0AE5u",
+    "tags": ["男性グループ", "K-POP", "海外アーティスト"]
+  }]
