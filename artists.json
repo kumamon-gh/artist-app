@@ -2284,6 +2284,32 @@
     "color": "#16d1a6"
   },
   {
+    "id": "artist-1712",
+    "name": "絢瀬絵里",
+    "ruby": "あやせえり",
+    "kana": "アヤセエリ",
+    "romaji": [
+      "ayaseeri"
+    ],
+    "aliases": [
+      "えりち",
+      "絢瀬えり",
+      "南條愛乃"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Htq7u",
+    "spotify_artist_id": "1hH0U0CBUFUvzCw8xTJu1R",
+    "official_site": null,
+    "description": "絢瀬絵里の代表曲をまとめた公式のプレイリスト「This Is 絢瀬絵里」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
+  },
+  {
     "id": "artist-1555",
     "name": "綾戸智恵",
     "ruby": "あやどちえ",
@@ -15593,6 +15619,34 @@
     "color": "#ffc963"
   },
   {
+    "id": "artist-1710",
+    "name": "下野紘",
+    "ruby": "しものひろ",
+    "kana": "シモノヒロ",
+    "romaji": [
+      "shimonohiro",
+      "simonohiro"
+    ],
+    "aliases": [
+      "しもんぬ",
+      "ひろたん",
+      "しものこう",
+      "下野ひろ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3lpASQ",
+    "spotify_artist_id": "5G94RvsmzC8FAA6I7i0OKH",
+    "official_site": null,
+    "description": "下野紘の代表曲をまとめた公式のプレイリスト「This Is 下野紘」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
+  },
+  {
     "id": "artist-1688",
     "name": "下村陽子",
     "ruby": "しもむらようこ",
@@ -17908,6 +17962,28 @@
     "color": "#fde54f"
   },
   {
+    "id": "artist-1708",
+    "name": "角野隼斗",
+    "ruby": "すみのはやと",
+    "kana": "スミノハヤト",
+    "romaji": [
+      "suminohayato"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0IOJWi",
+    "spotify_artist_id": "1jVpYW7JYxh4mWzrFVjipz",
+    "official_site": null,
+    "description": "角野隼斗の代表曲をまとめた公式のプレイリスト「This Is 角野隼斗」",
+    "tags": [
+      "その他",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
+  },
+  {
     "id": "artist-627",
     "name": "聖飢魔II",
     "ruby": "せいきまつ",
@@ -18013,6 +18089,31 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1713",
+    "name": "関口誠人",
+    "ruby": "せきぐちまこと",
+    "kana": "セキグチマコト",
+    "romaji": [
+      "sekiguchimakoto",
+      "sekigutimakoto"
+    ],
+    "aliases": [
+      "関口まこと"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3i559G",
+    "spotify_artist_id": "5ABY3GPuzHgXRG7KmriIBB",
+    "official_site": null,
+    "description": "関口誠人の代表曲をまとめた公式のプレイリスト「This Is 関口誠人」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
   },
   {
     "id": "artist-630",
@@ -18258,6 +18359,31 @@
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1715",
+    "name": "粗品",
+    "ruby": "そしな",
+    "kana": "ソシナ",
+    "romaji": [
+      "soshina",
+      "sosina"
+    ],
+    "aliases": [
+      "そひん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sMjNo",
+    "spotify_artist_id": "7xqEtCgCQWtiuvlkM5Wigc",
+    "official_site": null,
+    "description": "粗品の代表曲をまとめた公式のプレイリスト「This Is 粗品」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
   },
   {
     "id": "artist-638",
@@ -18874,6 +19000,31 @@
     "added_date": "2026-11-09",
     "updated_date": "2026-11-09",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1709",
+    "name": "高見沢俊彦",
+    "ruby": "たかみざわとしひこ",
+    "kana": "タカミザワトシヒコ",
+    "romaji": [
+      "takamizawatoshihiko",
+      "takamizawatosihiko"
+    ],
+    "aliases": [
+      "タカミー"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4jlfJP",
+    "spotify_artist_id": "7hK8wnUN4o0ZsqBKQYEBPf",
+    "official_site": null,
+    "description": "高見沢俊彦の代表曲をまとめた公式のプレイリスト「This Is 高見沢俊彦」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
   },
   {
     "id": "artist-659",
@@ -19578,6 +19729,53 @@
     "added_date": "2026-11-09",
     "updated_date": "2026-11-09",
     "color": "#95c90d"
+  },
+  {
+    "id": "artist-1716",
+    "name": "CHiCO",
+    "ruby": "ちこ",
+    "kana": "チコ",
+    "romaji": [
+      "chico"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4zH12G",
+    "spotify_artist_id": "7IV8K4vnEgJDGkfeyjjbWL",
+    "official_site": null,
+    "description": "CHiCOの代表曲をまとめた公式のプレイリスト「This Is CHiCO」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
+  },
+  {
+    "id": "artist-1717",
+    "name": "CHiCO with HoneyWorks",
+    "ruby": "ちこうぃずはにーわーくす",
+    "kana": "チコウィズハニーワークス",
+    "romaji": [
+      "chicowithhoneyworks"
+    ],
+    "aliases": [
+      "チコハニ",
+      "CwHW"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4oyOhG",
+    "spotify_artist_id": "7qpGWSiolU9E5WbkvTaMDd",
+    "official_site": null,
+    "description": "CHiCO with HoneyWorksの代表曲をまとめた公式のプレイリスト「This Is CHiCO with HoneyWorks」",
+    "tags": [
+      "男女混成グループ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
   },
   {
     "id": "artist-684",
@@ -27976,6 +28174,31 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1711",
+    "name": "プロジェクトセカイ",
+    "ruby": "ぷろじぇくとせかい",
+    "kana": "プロジェクトセカイ",
+    "romaji": [
+      "purojekutosekai",
+      "purozekutosekai"
+    ],
+    "aliases": [
+      "プロセカ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Pn7zQ",
+    "spotify_artist_id": "4OTvGAg5QuwSKLPPxCrzOC",
+    "official_site": null,
+    "description": "プロジェクトセカイの代表曲をまとめた公式のプレイリスト「This Is プロジェクトセカイ」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
+  },
+  {
     "id": "artist-1004",
     "name": "fromis_9",
     "ruby": "ふろみすないん",
@@ -34301,6 +34524,31 @@
     "added_date": "2026-11-29",
     "updated_date": "2026-11-29",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1714",
+    "name": "LISA",
+    "ruby": "りさ",
+    "kana": "リサ",
+    "romaji": [
+      "lisa"
+    ],
+    "aliases": [
+      "리사"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX6Qxp9oxHPEB",
+    "spotify_artist_id": "5L1lO4eRHmJ7a0Q6csE5cT",
+    "official_site": null,
+    "description": "LISAの代表曲をまとめた公式のプレイリスト「This Is LISA」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-26",
+    "updated_date": "2026-12-26",
+    "color": ""
   },
   {
     "id": "artist-1248",
