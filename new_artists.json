@@ -1,1 +1,80 @@
-[]
+[{
+    "name": "角野隼斗",
+    "ruby": "すみのはやと",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0IOJWi",
+    "spotify_artist_id": "1jVpYW7JYxh4mWzrFVjipz",
+    "tags": ["その他", "邦楽"]
+  },
+{
+    "name": "高見沢俊彦",
+    "ruby": "たかみざわとしひこ",
+    "aliases": ["タカミー"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4jlfJP",
+    "spotify_artist_id": "7hK8wnUN4o0ZsqBKQYEBPf",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "下野紘",
+    "ruby": "しものひろ",
+    "aliases": ["しもんぬ", "ひろたん", "しものこう", "下野ひろ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3lpASQ",
+    "spotify_artist_id": "5G94RvsmzC8FAA6I7i0OKH",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "プロジェクトセカイ",
+    "ruby": "ぷろじぇくとせかい",
+    "aliases": ["プロセカ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Pn7zQ",
+    "spotify_artist_id": "4OTvGAg5QuwSKLPPxCrzOC",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "絢瀬絵里",
+    "ruby": "あやせえり",
+    "aliases": ["えりち", "絢瀬えり", "南條愛乃"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Htq7u",
+    "spotify_artist_id": "1hH0U0CBUFUvzCw8xTJu1R",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "関口誠人",
+    "ruby": "せきぐちまこと",
+    "aliases": ["関口まこと"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3i559G",
+    "spotify_artist_id": "5ABY3GPuzHgXRG7KmriIBB",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "LISA",
+    "ruby": "りさ",
+    "aliases": ["리사"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX6Qxp9oxHPEB",
+    "spotify_artist_id": "5L1lO4eRHmJ7a0Q6csE5cT",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "粗品",
+    "ruby": "そしな",
+    "aliases": ["そひん"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4sMjNo",
+    "spotify_artist_id": "7xqEtCgCQWtiuvlkM5Wigc",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "CHiCO",
+    "ruby": "ちこ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4zH12G",
+    "spotify_artist_id": "7IV8K4vnEgJDGkfeyjjbWL",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "CHiCO with HoneyWorks",
+    "ruby": "ちこうぃずはにーわーくす",
+    "aliases": ["チコハニ", "CwHW"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4oyOhG",
+    "spotify_artist_id": "7qpGWSiolU9E5WbkvTaMDd",
+    "tags": ["男女混成グループ", "J-POP"]
+  }]
