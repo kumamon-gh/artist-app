@@ -923,6 +923,36 @@
     "color": "#16d1a6"
   },
   {
+    "id": "artist-1741",
+    "name": "Agust D",
+    "ruby": "あがすとでぃー",
+    "kana": "アガストディー",
+    "romaji": [
+      "agustd"
+    ],
+    "aliases": [
+      "アガストD",
+      "SUGA",
+      "シュガ",
+      "オーガストディー",
+      "어거스트 디",
+      "슈가"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX5wcLXSDDcgy",
+    "spotify_artist_id": "5RmQ8k4l3HZ8JoPb4mNsML",
+    "official_site": null,
+    "description": "Agust Dの代表曲をまとめた公式のプレイリスト「This Is Agust D」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1349",
     "name": "赤西仁",
     "ruby": "あかにしじん",
@@ -2608,6 +2638,31 @@
     "added_date": "2026-12-03",
     "updated_date": "2026-12-03",
     "color": "#f47e00"
+  },
+  {
+    "id": "artist-1743",
+    "name": "RM",
+    "ruby": "あーるえむ",
+    "kana": "アールエム",
+    "romaji": [
+      "rm"
+    ],
+    "aliases": [
+      "알엠"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DXa3GFRsPDpwq",
+    "spotify_artist_id": "2auC28zjQyVTsiZKNgPRGs",
+    "official_site": null,
+    "description": "RMの代表曲をまとめた公式のプレイリスト「This Is RM」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-1407",
@@ -10753,6 +10808,32 @@
     "color": "#f47e01"
   },
   {
+    "id": "artist-1739",
+    "name": "Gyubin",
+    "ruby": "ぎゅびん",
+    "kana": "ギュビン",
+    "romaji": [
+      "gyubin"
+    ],
+    "aliases": [
+      "규빈",
+      "ギュビナ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4n1WpC",
+    "spotify_artist_id": "7nScMbyBG94XsSpe7yrImS",
+    "official_site": null,
+    "description": "Gyubinの代表曲をまとめた公式のプレイリスト「This Is Gyubin」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1734",
     "name": "9mm Parabellum Bullet",
     "ruby": "きゅーみりぱらべらむばれっと",
@@ -14945,6 +15026,35 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1742",
+    "name": "j-hope",
+    "ruby": "じぇいほーぷ",
+    "kana": "ジェイホープ",
+    "romaji": [
+      "jhope"
+    ],
+    "aliases": [
+      "ホビ",
+      "Hobi",
+      "JH",
+      "제이홉",
+      "홉이"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX9owDoKZZXV5",
+    "spotify_artist_id": "0b1sIQumIAsNbqAoIClSpy",
+    "official_site": null,
+    "description": "j-hopeの代表曲をまとめた公式のプレイリスト「This Is j-hope」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-579",
     "name": "JY",
     "ruby": "じぇいわい",
@@ -15232,6 +15342,31 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1744",
+    "name": "JISOO",
+    "ruby": "じす",
+    "kana": "ジス",
+    "romaji": [
+      "jisoo"
+    ],
+    "aliases": [
+      "지수"
+    ],
+    "url": "https://open.spotify.com/playlist/4klBnQcZlJ0vzDuGdbbQ5K",
+    "spotify_artist_id": "6UZ0ba50XreR4TM8u322gs",
+    "official_site": null,
+    "description": "JISOOの代表曲をまとめた公式のプレイリスト「This Is JISOO」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1721",
     "name": "SIX LOUNGE",
     "ruby": "しっくすらうんじ",
@@ -15486,6 +15621,32 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1745",
+    "name": "JIHYO",
+    "ruby": "じひょ",
+    "kana": "ジヒョ",
+    "romaji": [
+      "jihyo"
+    ],
+    "aliases": [
+      "ZYO",
+      "지효"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4xlyaE",
+    "spotify_artist_id": "7F1iAHRYxR3MY7yAEuFqgL",
+    "official_site": null,
+    "description": "JIHYOの代表曲をまとめた公式のプレイリスト「This Is JIHYO」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-1689",
@@ -20017,6 +20178,33 @@
     "color": "#fec863"
   },
   {
+    "id": "artist-1740",
+    "name": "チェウニ",
+    "ruby": "ちぇうに",
+    "kana": "チェウニ",
+    "romaji": [
+      "cheuni",
+      "teuni"
+    ],
+    "aliases": [
+      "최은희"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Vi5dc",
+    "spotify_artist_id": "6DLxXkEkfWomQBcOu9nPZL",
+    "official_site": null,
+    "description": "チェウニの代表曲をまとめた公式のプレイリスト「This Is チェウニ」",
+    "tags": [
+      "女性ソロ",
+      "演歌",
+      "歌謡曲",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1511",
     "name": "チェッカーズ",
     "ruby": "ちぇっかーず",
@@ -21027,6 +21215,35 @@
     "color": "#f37e00"
   },
   {
+    "id": "artist-1747",
+    "name": "D-LITE",
+    "ruby": "でぃらいと",
+    "kana": "ディライト",
+    "romaji": [
+      "dlite"
+    ],
+    "aliases": [
+      "DAESUNG",
+      "デソン",
+      "DL",
+      "디라이트",
+      "대성"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO11qqKc",
+    "spotify_artist_id": "1OQxmfKN9UG5C7nr4MkasO",
+    "official_site": null,
+    "description": "D-LITEの代表曲をまとめた公式のプレイリスト「This Is D-LITE」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-719",
     "name": "DIR EN GREY",
     "ruby": "でぃるあんぐれい",
@@ -21215,6 +21432,35 @@
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
     "color": "#f37e00"
+  },
+  {
+    "id": "artist-1746",
+    "name": "TAEYANG",
+    "ruby": "てやん",
+    "kana": "テヤン",
+    "romaji": [
+      "taeyang"
+    ],
+    "aliases": [
+      "ソル",
+      "SOL",
+      "YB",
+      "태양",
+      "てよん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Pxy6Y",
+    "spotify_artist_id": "6udveWUgX4vu75FF0DTrXV",
+    "official_site": null,
+    "description": "TAEYANGの代表曲をまとめた公式のプレイリスト「This Is TAEYANG」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-726",
@@ -24787,6 +25033,35 @@
     "added_date": "2026-12-07",
     "updated_date": "2026-12-07",
     "color": "#ffc863"
+  },
+  {
+    "id": "artist-1738",
+    "name": "パク・ジュニョン",
+    "ruby": "ぱくじゅにょん",
+    "kana": "パクジュニョン",
+    "romaji": [
+      "pakujunyon",
+      "pakuzyunyon"
+    ],
+    "aliases": [
+      "ジュニー",
+      "박준영"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1jREDG",
+    "spotify_artist_id": "2junSxTMhoI8lTcA90nlWT",
+    "official_site": null,
+    "description": "パク・ジュニョンの代表曲をまとめた公式のプレイリスト「This Is パク・ジュニョン」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "演歌",
+      "歌謡曲",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-858",
