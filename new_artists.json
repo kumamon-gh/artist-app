@@ -1,1 +1,80 @@
-[]
+[{
+    "name": "パク・ジュニョン",
+    "ruby": "ぱくじゅにょん",
+    "aliases": ["ジュニー", "박준영"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1jREDG",
+    "spotify_artist_id": "2junSxTMhoI8lTcA90nlWT",
+    "tags": ["男性ソロ", "K-POP", "演歌", "歌謡曲", "海外アーティスト"]
+  },
+{
+    "name": "Gyubin",
+    "ruby": "ぎゅびん",
+    "aliases": ["규빈", "ギュビナ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4n1WpC",
+    "spotify_artist_id": "7nScMbyBG94XsSpe7yrImS",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "チェウニ",
+    "ruby": "ちぇうに",
+    "aliases": ["최은희"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Vi5dc",
+    "spotify_artist_id": "6DLxXkEkfWomQBcOu9nPZL",
+    "tags": ["女性ソロ", "演歌", "歌謡曲", "海外アーティスト"]
+  },
+{
+    "name": "Agust D",
+    "ruby": "あがすとでぃー",
+    "aliases": ["アガストD", "SUGA", "シュガ", "オーガストディー", "어거스트 디", "슈가"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX5wcLXSDDcgy",
+    "spotify_artist_id": "5RmQ8k4l3HZ8JoPb4mNsML",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "j-hope",
+    "ruby": "じぇいほーぷ",
+    "aliases": ["ホビ", "Hobi", "JH", "제이홉", "홉이"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX9owDoKZZXV5",
+    "spotify_artist_id": "0b1sIQumIAsNbqAoIClSpy",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "RM",
+    "ruby": "あーるえむ",
+    "aliases": ["알엠"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DXa3GFRsPDpwq",
+    "spotify_artist_id": "2auC28zjQyVTsiZKNgPRGs",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "JISOO",
+    "ruby": "じす",
+    "aliases": ["지수"],
+    "url": "https://open.spotify.com/playlist/4klBnQcZlJ0vzDuGdbbQ5K",
+    "spotify_artist_id": "6UZ0ba50XreR4TM8u322gs",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "JIHYO",
+    "ruby": "じひょ",
+    "aliases": ["ZYO", "지효"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4xlyaE",
+    "spotify_artist_id": "7F1iAHRYxR3MY7yAEuFqgL",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "TAEYANG",
+    "ruby": "てやん",
+    "aliases": ["ソル", "SOL", "YB", "태양", "てよん"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Pxy6Y",
+    "spotify_artist_id": "6udveWUgX4vu75FF0DTrXV",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "D-LITE",
+    "ruby": "でぃらいと",
+    "aliases": ["DAESUNG", "デソン", "DL", "디라이트", "대성"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO11qqKc",
+    "spotify_artist_id": "1OQxmfKN9UG5C7nr4MkasO",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  }]
