@@ -117,6 +117,32 @@
     "color": "#ff7163"
   },
   {
+    "id": "artist-1731",
+    "name": "I.O.I",
+    "ruby": "あいおーあい",
+    "kana": "アイオーアイ",
+    "romaji": [
+      "ioi"
+    ],
+    "aliases": [
+      "아이오아이",
+      "101"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO43HidW",
+    "spotify_artist_id": "6RKnXXyprPjhBdCvL802Ku",
+    "official_site": null,
+    "description": "I.O.Iの代表曲をまとめた公式のプレイリスト「This Is I.O.I」",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1318",
     "name": "相川七瀬",
     "ruby": "あいかわななせ",
@@ -1907,6 +1933,31 @@
     "added_date": "2026-12-02",
     "updated_date": "2026-12-02",
     "color": "#ff7163"
+  },
+  {
+    "id": "artist-1735",
+    "name": "a flood of circle",
+    "ruby": "あふらっどおぶさーくる",
+    "kana": "アフラッドオブサークル",
+    "romaji": [
+      "afloodofcircle"
+    ],
+    "aliases": [
+      "フラッド",
+      "AFOC"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0Tql0m",
+    "spotify_artist_id": "1BydOOxI2QltpphEOkKHgl",
+    "official_site": null,
+    "description": "a flood of circleの代表曲をまとめた公式のプレイリスト「This Is a flood of circle」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-1386",
@@ -8558,6 +8609,35 @@
     "color": "#ff7163"
   },
   {
+    "id": "artist-1728",
+    "name": "GOT7",
+    "ruby": "がっとせぶん",
+    "kana": "ガットセブン",
+    "romaji": [
+      "got7"
+    ],
+    "aliases": [
+      "ガッセ",
+      "갓세븐",
+      "ゴットセブン",
+      "ガット7",
+      "ゴット7"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3LlH72",
+    "spotify_artist_id": "6nfDaffa50mKtEOwR8g4df",
+    "official_site": null,
+    "description": "GOT7の代表曲をまとめた公式のプレイリスト「This Is GOT7」",
+    "tags": [
+      "男性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-327",
     "name": "KATSUMI",
     "ruby": "かつみ",
@@ -8922,6 +9002,33 @@
     "added_date": "2026-12-08",
     "updated_date": "2026-12-08",
     "color": "#fec863"
+  },
+  {
+    "id": "artist-1736",
+    "name": "神様、僕は気づいてしまった",
+    "ruby": "かみさまぼくはきづいてしまった",
+    "kana": "カミサマボクハキヅイテシマッタ",
+    "romaji": [
+      "kamisamabokuhakizuiteshimatta",
+      "kamisamabokuhakizuitesimatta"
+    ],
+    "aliases": [
+      "神僕",
+      "かみぼく",
+      "神ぼく"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0CpFjI",
+    "spotify_artist_id": "19hnen14uXCUMoBAnTmrCp",
+    "official_site": null,
+    "description": "神様、僕は気づいてしまったの代表曲をまとめた公式のプレイリスト「This Is 神様、僕は気づいてしまった」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-337",
@@ -10644,6 +10751,34 @@
     "added_date": "2026-11-03",
     "updated_date": "2026-11-03",
     "color": "#f47e01"
+  },
+  {
+    "id": "artist-1734",
+    "name": "9mm Parabellum Bullet",
+    "ruby": "きゅーみりぱらべらむばれっと",
+    "kana": "キューミリパラベラムバレット",
+    "romaji": [
+      "9mmparabellumbullet"
+    ],
+    "aliases": [
+      "9mm",
+      "ナインエムエムパラベラムバレット",
+      "ナインミリ",
+      "キュウミリ",
+      "9ミリ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2265O5",
+    "spotify_artist_id": "3v0nHmnUcf9GAhjQOTctQu",
+    "official_site": null,
+    "description": "9mm Parabellum Bulletの代表曲をまとめた公式のプレイリスト「This Is 9mm Parabellum Bullet」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-1500",
@@ -16687,6 +16822,35 @@
     "color": "#f37e00"
   },
   {
+    "id": "artist-1737",
+    "name": "神聖かまってちゃん",
+    "ruby": "しんせいかまってちゃん",
+    "kana": "シンセイカマッテチャン",
+    "romaji": [
+      "shinseikamattechan",
+      "sinseikamattetyan"
+    ],
+    "aliases": [
+      "かまってちゃん",
+      "SKC",
+      "しんせいかまってちゃん",
+      "神せいかまってちゃん",
+      "かみせいかまってちゃん"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO17LgvR",
+    "spotify_artist_id": "1ZnuqrjIR4q8zhgriUYsSo",
+    "official_site": null,
+    "description": "神聖かまってちゃんの代表曲をまとめた公式のプレイリスト「This Is 神聖かまってちゃん」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1650",
     "name": "新日本プロレスリング",
     "ruby": "しんにほんぷろれすりんぐ",
@@ -17619,6 +17783,30 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#89bbf8"
+  },
+  {
+    "id": "artist-1733",
+    "name": "ストレイテナー",
+    "ruby": "すとれいてなー",
+    "kana": "ストレイテナー",
+    "romaji": [
+      "sutoreitenaa"
+    ],
+    "aliases": [
+      "テナー"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Arz3I",
+    "spotify_artist_id": "4q5fHrf0Q0R6imQ3etjXEG",
+    "official_site": null,
+    "description": "ストレイテナーの代表曲をまとめた公式のプレイリスト「This Is ストレイテナー」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-611",
@@ -33866,6 +34054,31 @@
     "color": "#f036a5"
   },
   {
+    "id": "artist-1729",
+    "name": "UNIQ",
+    "ruby": "ゆにーく",
+    "kana": "ユニーク",
+    "romaji": [
+      "uniq"
+    ],
+    "aliases": [
+      "유니크"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO04giJp",
+    "spotify_artist_id": "0ewnmx72rVozQtvslLl0t1",
+    "official_site": null,
+    "description": "UNIQの代表曲をまとめた公式のプレイリスト「This Is UNIQ」",
+    "tags": [
+      "男性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1211",
     "name": "ユニコーン",
     "ruby": "ゆにこーん",
@@ -35469,6 +35682,34 @@
     "color": "#fde54f"
   },
   {
+    "id": "artist-1730",
+    "name": "Red Velvet",
+    "ruby": "れっどべるべっと",
+    "kana": "レッドベルベット",
+    "romaji": [
+      "redvelvet"
+    ],
+    "aliases": [
+      "レドベル",
+      "RV",
+      "레드벨벳",
+      "레벨"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DX4NMZ4UC3NCh",
+    "spotify_artist_id": "1z4g3DjTBBZKhvAroFlhOM",
+    "official_site": null,
+    "description": "Red Velvetの代表曲をまとめた公式のプレイリスト「This Is Red Velvet」",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
+  },
+  {
     "id": "artist-1279",
     "name": "RADIO FISH",
     "ruby": "れでぃおふぃっしゅ",
@@ -36321,6 +36562,35 @@
     "added_date": "2026-11-30",
     "updated_date": "2026-11-30",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1732",
+    "name": "Wonder Girls",
+    "ruby": "わんだーがーるず",
+    "kana": "ワンダーガールズ",
+    "romaji": [
+      "wondergirls"
+    ],
+    "aliases": [
+      "ワンガ",
+      "WG",
+      "원더걸스",
+      "원걸",
+      "원더"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO26BIXe",
+    "spotify_artist_id": "3Cv2vi3WTl8VZOTdrBkKdM",
+    "official_site": null,
+    "description": "Wonder Girlsの代表曲をまとめた公式のプレイリスト「This Is Wonder Girls」",
+    "tags": [
+      "女性グループ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-27",
+    "updated_date": "2026-12-27",
+    "color": ""
   },
   {
     "id": "artist-1719",
