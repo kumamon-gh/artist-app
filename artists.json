@@ -14374,6 +14374,32 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1781",
+    "name": "サディスティック・ミカ・バンド",
+    "ruby": "さでぃすてぃっくみかばんど",
+    "kana": "サディスティックミカバンド",
+    "romaji": [
+      "sadisutikkumikabando"
+    ],
+    "aliases": [
+      "ミカバンド",
+      "SMB",
+      "サドミカ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Eyla7",
+    "spotify_artist_id": "6bWSnJc8nVJQv7HQ68WKe0",
+    "official_site": null,
+    "description": "サディスティック・ミカ・バンドの代表曲をまとめた公式のプレイリスト「This Is サディスティック・ミカ・バンド」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-497",
     "name": "ZARD",
     "ruby": "ざーど",
@@ -14884,6 +14910,30 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#fec863"
+  },
+  {
+    "id": "artist-1786",
+    "name": "ザ・ルースターズ",
+    "ruby": "ざるーすたーず",
+    "kana": "ザルースターズ",
+    "romaji": [
+      "zaruusutaazu"
+    ],
+    "aliases": [
+      "ルースターズ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0WKJBE",
+    "spotify_artist_id": "1H5hneWiwCDMJ2JGKKcCmo",
+    "official_site": null,
+    "description": "ザ・ルースターズの代表曲をまとめた公式のプレイリスト「This Is ザ・ルースターズ」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-514",
@@ -16931,6 +16981,31 @@
     "added_date": "2026-11-06",
     "updated_date": "2026-11-06",
     "color": "#ff7163"
+  },
+  {
+    "id": "artist-1778",
+    "name": "JOY",
+    "ruby": "じょい",
+    "kana": "ジョイ",
+    "romaji": [
+      "joy"
+    ],
+    "aliases": [
+      "조이"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0cXgAB",
+    "spotify_artist_id": "0sYpJ0nCC8AlDrZFeAA7ub",
+    "official_site": null,
+    "description": "JOYの代表曲をまとめた公式のプレイリスト「This Is JOY」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-571",
@@ -21147,6 +21222,62 @@
     "added_date": "2026-12-29",
     "updated_date": "2026-12-29",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1780",
+    "name": "JEON SOMI",
+    "ruby": "ちょんそみ",
+    "kana": "チョンソミ",
+    "romaji": [
+      "jeonsomi"
+    ],
+    "aliases": [
+      "SOMI",
+      "ソミ",
+      "ジョンソミ",
+      "ちょんそみ",
+      "ジェオンソミ",
+      "전소미"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4ujbFw",
+    "spotify_artist_id": "7zYj9S9SdIunYCfSm7vzAR",
+    "official_site": null,
+    "description": "JEON SOMIの代表曲をまとめた公式のプレイリスト「This Is JEON SOMI」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1779",
+    "name": "CHUNG HA",
+    "ruby": "ちょんは",
+    "kana": "チョンハ",
+    "romaji": [
+      "chungha"
+    ],
+    "aliases": [
+      "チュンハ",
+      "청하"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Dm6ke",
+    "spotify_artist_id": "2PSJ6YriU7JsFucxACpU7Y",
+    "official_site": null,
+    "description": "CHUNG HAの代表曲をまとめた公式のプレイリスト「This Is CHUNG HA」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-697",
@@ -28420,6 +28551,29 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1785",
+    "name": "フィッシュマンズ",
+    "ruby": "ふぃっしゅまんず",
+    "kana": "フィッシュマンズ",
+    "romaji": [
+      "fisshumanzu",
+      "hissyumanzu"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0GxImj",
+    "spotify_artist_id": "1g8HCTiMwBtFtpRR9JXAZR",
+    "official_site": null,
+    "description": "フィッシュマンズの代表曲をまとめた公式のプレイリスト「This Is フィッシュマンズ」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-960",
     "name": "フィロソフィーのダンス",
     "ruby": "ふぃろそふぃーのだんす",
@@ -29027,6 +29181,31 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1782",
+    "name": "藤原ヒロシ",
+    "ruby": "ふじわらひろし",
+    "kana": "フジワラヒロシ",
+    "romaji": [
+      "fujiwarahiroshi",
+      "huziwarahirosi"
+    ],
+    "aliases": [
+      "ヒロシフジワラ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Om9nt",
+    "spotify_artist_id": "4NcTvzzh5TFLTHy8MENzjt",
+    "official_site": null,
+    "description": "藤原ヒロシの代表曲をまとめた公式のプレイリスト「This Is 藤原ヒロシ」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-984",
     "name": "布施明",
     "ruby": "ふせあきら",
@@ -29218,6 +29397,30 @@
     "added_date": "2026-11-21",
     "updated_date": "2026-11-21",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1787",
+    "name": "BLANKEY JET CITY",
+    "ruby": "ぶらんきーじぇっとしてぃ",
+    "kana": "ブランキージェットシティ",
+    "romaji": [
+      "blankeyjetcity"
+    ],
+    "aliases": [
+      "BJC"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2TG0x1",
+    "spotify_artist_id": "4W37YDXgjhg4WLxQajsEE8",
+    "official_site": null,
+    "description": "BLANKEY JET CITYの代表曲をまとめた公式のプレイリスト「This Is BLANKEY JET CITY」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-992",
@@ -32850,6 +33053,30 @@
     "color": "#95c90d"
   },
   {
+    "id": "artist-1783",
+    "name": "MUTE BEAT",
+    "ruby": "みゅーとびーと",
+    "kana": "ミュートビート",
+    "romaji": [
+      "mutebeat"
+    ],
+    "aliases": [
+      "ムテビード"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0tM02U",
+    "spotify_artist_id": "0UV7vgkYMVGQhidzI2HAmv",
+    "official_site": null,
+    "description": "MUTE BEATの代表曲をまとめた公式のプレイリスト「This Is MUTE BEAT」",
+    "tags": [
+      "バンド",
+      "邦楽"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-1123",
     "name": "三善英史",
     "ruby": "みよしえいじ",
@@ -35574,6 +35801,31 @@
     "added_date": "2026-12-12",
     "updated_date": "2026-12-12",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1784",
+    "name": "四人囃子",
+    "ruby": "よにんばやし",
+    "kana": "ヨニンバヤシ",
+    "romaji": [
+      "yoninbayashi",
+      "yoninbayasi"
+    ],
+    "aliases": [
+      "四人ばやし"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO48xzDg",
+    "spotify_artist_id": "6ZN4dUX4ItB9q4avFkPJfZ",
+    "official_site": null,
+    "description": "四人囃子の代表曲をまとめた公式のプレイリスト「This Is 四人囃子」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-1224",
