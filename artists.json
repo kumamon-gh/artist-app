@@ -8201,6 +8201,58 @@
     "color": "#f37e00"
   },
   {
+    "id": "artist-1750",
+    "name": "ONEW",
+    "ruby": "おんゆ",
+    "kana": "オンユ",
+    "romaji": [
+      "onew"
+    ],
+    "aliases": [
+      "온유"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4q6viU",
+    "spotify_artist_id": "7sZ5ipSoboWdqXkdj6AXHo",
+    "official_site": null,
+    "description": "ONEWの代表曲をまとめた公式のプレイリスト「This Is ONEW」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
+    "id": "artist-1752",
+    "name": "KAI",
+    "ruby": "かい",
+    "kana": "カイ",
+    "romaji": [
+      "kai"
+    ],
+    "aliases": [
+      "ニニ",
+      "카이",
+      "니니"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3IKhby",
+    "spotify_artist_id": "6iVo62B0bdTknRcrktCmak",
+    "official_site": null,
+    "description": "KAIの代表曲をまとめた公式のプレイリスト「This Is KAI」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-311",
     "name": "海援隊",
     "ruby": "かいえんたい",
@@ -9889,6 +9941,31 @@
     "added_date": "2026-12-07",
     "updated_date": "2026-12-07",
     "color": "#fec863"
+  },
+  {
+    "id": "artist-1749",
+    "name": "KEY",
+    "ruby": "きー",
+    "kana": "キー",
+    "romaji": [
+      "key"
+    ],
+    "aliases": [
+      "키"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO47rnva",
+    "spotify_artist_id": "6XXKPxRX2WWPPtfodzpc2v",
+    "official_site": null,
+    "description": "KEYの代表曲をまとめた公式のプレイリスト「This Is KEY」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-361",
@@ -15180,6 +15257,35 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#fe7163"
+  },
+  {
+    "id": "artist-1757",
+    "name": "JAEHYUN",
+    "ruby": "じぇひょん",
+    "kana": "ジェヒョン",
+    "romaji": [
+      "jaehyun"
+    ],
+    "aliases": [
+      "JH",
+      "ジェヒョナ",
+      "ジェヒョニ",
+      "재현",
+      "ㅈㅎ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0bG4vj",
+    "spotify_artist_id": "0qQI2kmsvSe2ex9k94T5vu",
+    "official_site": null,
+    "description": "JAEHYUNの代表曲をまとめた公式のプレイリスト「This Is JAEHYUN」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-530",
@@ -21073,6 +21179,31 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1753",
+    "name": "D.O.",
+    "ruby": "でぃお",
+    "kana": "ディオ",
+    "romaji": [
+      "do"
+    ],
+    "aliases": [
+      "디오"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1vw2W",
+    "spotify_artist_id": "2CQZr2RPZmrcvDnaod1ldC",
+    "official_site": null,
+    "description": "D.O.の代表曲をまとめた公式のプレイリスト「This Is D.O.」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-713",
     "name": "TK from 凛として時雨",
     "ruby": "てぃーけーふろむりんとしてしぐれ",
@@ -21409,6 +21540,35 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1748",
+    "name": "TAEMIN",
+    "ruby": "てみん",
+    "kana": "テミン",
+    "romaji": [
+      "taemin"
+    ],
+    "aliases": [
+      "テム",
+      "テミナ",
+      "TM",
+      "태민",
+      "태민아"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0yTSHb",
+    "spotify_artist_id": "13rF01aOogvnkuQXOlgTW8",
+    "official_site": null,
+    "description": "TAEMINの代表曲をまとめた公式のプレイリスト「This Is TAEMIN」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-1597",
     "name": "デーモン閣下",
     "ruby": "でーもんかっか",
@@ -21515,6 +21675,35 @@
     "colorLock": true
   },
   {
+    "id": "artist-1755",
+    "name": "TAEYONG",
+    "ruby": "てよん",
+    "kana": "テヨン",
+    "romaji": [
+      "taeyong"
+    ],
+    "aliases": [
+      "TY",
+      "Tyong",
+      "テヨナ",
+      "태용",
+      "툥"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO44iGSm",
+    "spotify_artist_id": "6SKusTjOAPsTZ6kareKQdm",
+    "official_site": null,
+    "description": "TAEYONGの代表曲をまとめた公式のプレイリスト「This Is TAEYONG」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-727",
     "name": "寺尾聰",
     "ruby": "てらおあきら",
@@ -21565,6 +21754,33 @@
     "added_date": "2026-11-10",
     "updated_date": "2026-11-10",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1754",
+    "name": "TEN",
+    "ruby": "てん",
+    "kana": "テン",
+    "romaji": [
+      "ten"
+    ],
+    "aliases": [
+      "10",
+      "텐",
+      "십"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2eMN8K",
+    "spotify_artist_id": "3Q5Qep7ytrjVleNnMnntgQ",
+    "official_site": null,
+    "description": "TENの代表曲をまとめた公式のプレイリスト「This Is TEN」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-729",
@@ -22673,6 +22889,35 @@
     "added_date": "2026-11-11",
     "updated_date": "2026-11-11",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1756",
+    "name": "DOYOUNG",
+    "ruby": "どよん",
+    "kana": "ドヨン",
+    "romaji": [
+      "doyoung"
+    ],
+    "aliases": [
+      "DY",
+      "ヨドナ",
+      "도영",
+      "ㄷㅇ",
+      "디와이"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3n0jrs",
+    "spotify_artist_id": "5IMXUzbeAyevQmvtOhXQGi",
+    "official_site": null,
+    "description": "DOYOUNGの代表曲をまとめた公式のプレイリスト「This Is DOYOUNG」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-768",
@@ -28981,6 +29226,33 @@
     "added_date": "2026-11-22",
     "updated_date": "2026-11-22",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1751",
+    "name": "BAEKHYUN",
+    "ruby": "べくひょん",
+    "kana": "ベクヒョン",
+    "romaji": [
+      "baekhyun"
+    ],
+    "aliases": [
+      "BH",
+      "ベッキョン",
+      "백현"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2CWRF2",
+    "spotify_artist_id": "4ufh0WuMZh6y4Dmdnklvdl",
+    "official_site": null,
+    "description": "BAEKHYUNの代表曲をまとめた公式のプレイリスト「This Is BAEKHYUN」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-1009",
