@@ -1,1 +1,80 @@
-[]
+[{
+    "name": "JOY",
+    "ruby": "じょい",
+    "aliases": ["조이"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0cXgAB",
+    "spotify_artist_id": "0sYpJ0nCC8AlDrZFeAA7ub",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "CHUNG HA",
+    "ruby": "ちょんは",
+    "aliases": ["チュンハ", "청하"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1Dm6ke",
+    "spotify_artist_id": "2PSJ6YriU7JsFucxACpU7Y",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "JEON SOMI",
+    "ruby": "ちょんそみ",
+    "aliases": ["SOMI", "ソミ", "ジョンソミ", "ちょんそみ", "ジェオンソミ", "전소미"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4ujbFw",
+    "spotify_artist_id": "7zYj9S9SdIunYCfSm7vzAR",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "サディスティック・ミカ・バンド",
+    "ruby": "さでぃすてぃっくみかばんど",
+    "aliases": ["ミカバンド", "SMB", "サドミカ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3Eyla7",
+    "spotify_artist_id": "6bWSnJc8nVJQv7HQ68WKe0",
+    "tags": ["バンド", "J-POP"]
+  },
+{
+    "name": "藤原ヒロシ",
+    "ruby": "ふじわらひろし",
+    "aliases": ["ヒロシフジワラ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Om9nt",
+    "spotify_artist_id": "4NcTvzzh5TFLTHy8MENzjt",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "MUTE BEAT",
+    "ruby": "みゅーとびーと",
+    "aliases": ["ムテビード"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0tM02U",
+    "spotify_artist_id": "0UV7vgkYMVGQhidzI2HAmv",
+    "tags": ["バンド", "邦楽"]
+  },
+{
+    "name": "四人囃子",
+    "ruby": "よにんばやし",
+    "aliases": ["四人ばやし"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO48xzDg",
+    "spotify_artist_id": "6ZN4dUX4ItB9q4avFkPJfZ",
+    "tags": ["バンド", "J-POP"]
+  },
+{
+    "name": "フィッシュマンズ",
+    "ruby": "ふぃっしゅまんず",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0GxImj",
+    "spotify_artist_id": "1g8HCTiMwBtFtpRR9JXAZR",
+    "tags": ["バンド", "J-POP"]
+  },
+{
+    "name": "ザ・ルースターズ",
+    "ruby": "ざるーすたーず",
+    "aliases": ["ルースターズ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0WKJBE",
+    "spotify_artist_id": "1H5hneWiwCDMJ2JGKKcCmo",
+    "tags": ["バンド", "J-POP"]
+  },
+{
+    "name": "BLANKEY JET CITY",
+    "ruby": "ぶらんきーじぇっとしてぃ",
+    "aliases": ["BJC"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2TG0x1",
+    "spotify_artist_id": "4W37YDXgjhg4WLxQajsEE8",
+    "tags": ["バンド", "J-POP"]
+  }]
