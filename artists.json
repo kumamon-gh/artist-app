@@ -3092,6 +3092,31 @@
     "color": "#f036a5"
   },
   {
+    "id": "artist-1766",
+    "name": "YENA",
+    "ruby": "いぇな",
+    "kana": "イェナ",
+    "romaji": [
+      "yena"
+    ],
+    "aliases": [
+      "예나"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2qnAZ6",
+    "spotify_artist_id": "49muoiIu4uea4PO8vueUNN",
+    "official_site": null,
+    "description": "YENAの代表曲をまとめた公式のプレイリスト「This Is YENA」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-1424",
     "name": "YeLLOW Generation",
     "ruby": "いえろーじぇねれーしょん",
@@ -3756,6 +3781,36 @@
     "added_date": "2026-12-03",
     "updated_date": "2026-12-03",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1767",
+    "name": "LEE CHAEYEON",
+    "ruby": "いちぇよん",
+    "kana": "イチェヨン",
+    "romaji": [
+      "leechaeyeon"
+    ],
+    "aliases": [
+      "チェヨン",
+      "LCY",
+      "リーチェヨン",
+      "이채연",
+      "채연",
+      "ㅇㅊㅇ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1maVWD",
+    "spotify_artist_id": "2nkZR6LwPxaAVtaVitNIPT",
+    "official_site": null,
+    "description": "LEE CHAEYEONの代表曲をまとめた公式のプレイリスト「This Is LEE CHAEYEON」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-1451",
@@ -11248,6 +11303,38 @@
     "added_date": "2026-12-06",
     "updated_date": "2026-12-06",
     "color": "#f47e01"
+  },
+  {
+    "id": "artist-1764",
+    "name": "KWON EUNBI",
+    "ruby": "くぉんうんび",
+    "kana": "クォンウンビ",
+    "romaji": [
+      "kwoneunbi"
+    ],
+    "aliases": [
+      "EUNBI",
+      "ウンビ",
+      "KEB",
+      "コンウンビ",
+      "クォンエウンビ",
+      "권은비",
+      "ㅋㅇㅂ",
+      "케이이비"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0bqFLs",
+    "spotify_artist_id": "0qr7Rhj0yU7BPySYecNUlm",
+    "official_site": null,
+    "description": "KWON EUNBIの代表曲をまとめた公式のプレイリスト「This Is KWON EUNBI」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-1543",
@@ -19008,6 +19095,31 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1761",
+    "name": "Solar",
+    "ruby": "そら",
+    "kana": "ソラ",
+    "romaji": [
+      "solar"
+    ],
+    "aliases": [
+      "솔라"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO33Rdjb",
+    "spotify_artist_id": "5cYcI546S8Lf97m4mNdYLD",
+    "official_site": null,
+    "description": "Solarの代表曲をまとめた公式のプレイリスト「This Is Solar」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-1722",
     "name": "空音",
     "ruby": "そらね",
@@ -20783,6 +20895,37 @@
     "added_date": "2026-11-09",
     "updated_date": "2026-11-09",
     "color": "#fea42a"
+  },
+  {
+    "id": "artist-1765",
+    "name": "JO YURI",
+    "ruby": "ちょゆり",
+    "kana": "チョユリ",
+    "romaji": [
+      "joyuri"
+    ],
+    "aliases": [
+      "チョユル",
+      "チョグリ",
+      "ユリ",
+      "ジョユリ",
+      "조율",
+      "조구리",
+      "유리"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2c7NNs",
+    "spotify_artist_id": "3LFFf4EpKn2krneZ9vozyz",
+    "official_site": null,
+    "description": "JO YURIの代表曲をまとめた公式のプレイリスト「This Is JO YURI」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-697",
@@ -27473,6 +27616,34 @@
     "color": "#ffc863"
   },
   {
+    "id": "artist-1759",
+    "name": "HYO",
+    "ruby": "ひょ",
+    "kana": "ヒョ",
+    "romaji": [
+      "hyo"
+    ],
+    "aliases": [
+      "Hyoyeon",
+      "ヒョヨン",
+      "효",
+      "효연"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hcVQp",
+    "spotify_artist_id": "3U7bOaJLuFkrmDQ1C1OqKl",
+    "official_site": null,
+    "description": "HYOの代表曲をまとめた公式のプレイリスト「This Is HYO」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-939",
     "name": "BEYOOOOONDS",
     "ruby": "びよーんず",
@@ -27877,6 +28048,31 @@
     "color": "#f47e00"
   },
   {
+    "id": "artist-1760",
+    "name": "HWASA",
+    "ruby": "ふぁさ",
+    "kana": "ファサ",
+    "romaji": [
+      "hwasa"
+    ],
+    "aliases": [
+      "화사"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4fvzsR",
+    "spotify_artist_id": "7bmYpVgQub656uNTu6qGNQ",
+    "official_site": null,
+    "description": "HWASAの代表曲をまとめた公式のプレイリスト「This Is HWASA」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-956",
     "name": "ファンキー加藤",
     "ruby": "ふぁんきーかとう",
@@ -27951,6 +28147,34 @@
     "added_date": "2026-11-19",
     "updated_date": "2026-11-19",
     "color": "#f036a5"
+  },
+  {
+    "id": "artist-1762",
+    "name": "Whee In",
+    "ruby": "ふぃいん",
+    "kana": "フィイン",
+    "romaji": [
+      "wheein"
+    ],
+    "aliases": [
+      "フィニ",
+      "휘인",
+      "휘니",
+      "ウィイン"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0i2WJz",
+    "spotify_artist_id": "0BqRGrwqndrtNkojXiqIzL",
+    "official_site": null,
+    "description": "Whee Inの代表曲をまとめた公式のプレイリスト「This Is Whee In」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-959",
@@ -32749,6 +32973,34 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1763",
+    "name": "Moon Byul",
+    "ruby": "むんびょる",
+    "kana": "ムンビョル",
+    "romaji": [
+      "moonbyul"
+    ],
+    "aliases": [
+      "ビョル",
+      "MB",
+      "별",
+      "엠비"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0FMVxg",
+    "spotify_artist_id": "1eTft3tXynrKdo6XD7QHLL",
+    "official_site": null,
+    "description": "Moon Byulの代表曲をまとめた公式のプレイリスト「This Is Moon Byul」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
+  },
+  {
     "id": "artist-1140",
     "name": "May J.",
     "ruby": "めいじぇい",
@@ -35101,6 +35353,34 @@
     "added_date": "2026-11-28",
     "updated_date": "2026-11-28",
     "color": "#f036a5"
+  },
+  {
+    "id": "artist-1758",
+    "name": "YEONJUN",
+    "ruby": "よんじゅん",
+    "kana": "ヨンジュン",
+    "romaji": [
+      "yeonjun"
+    ],
+    "aliases": [
+      "YJ",
+      "チュニ",
+      "연준",
+      "와이제이"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BfBbd",
+    "spotify_artist_id": "2Mo2yHjmrDRZW7yRuJwR2w",
+    "official_site": null,
+    "description": "YEONJUNの代表曲をまとめた公式のプレイリスト「This Is YEONJUN」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-29",
+    "updated_date": "2026-12-29",
+    "color": ""
   },
   {
     "id": "artist-1230",
