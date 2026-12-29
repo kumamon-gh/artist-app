@@ -1,1 +1,80 @@
-[]
+[{
+    "name": "YEONJUN",
+    "ruby": "よんじゅん",
+    "aliases": ["YJ", "チュニ", "연준", "와이제이"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1BfBbd",
+    "spotify_artist_id": "2Mo2yHjmrDRZW7yRuJwR2w",
+    "tags": ["男性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "HYO",
+    "ruby": "ひょ",
+    "aliases": ["Hyoyeon", "ヒョヨン", "효", "효연"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2hcVQp",
+    "spotify_artist_id": "3U7bOaJLuFkrmDQ1C1OqKl",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "HWASA",
+    "ruby": "ふぁさ",
+    "aliases": ["화사"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4fvzsR",
+    "spotify_artist_id": "7bmYpVgQub656uNTu6qGNQ",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "Solar",
+    "ruby": "そら",
+    "aliases": ["솔라"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO33Rdjb",
+    "spotify_artist_id": "5cYcI546S8Lf97m4mNdYLD",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "Whee In",
+    "ruby": "ふぃいん",
+    "aliases": ["フィニ", "휘인", "휘니", "ウィイン"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0i2WJz",
+    "spotify_artist_id": "0BqRGrwqndrtNkojXiqIzL",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "Moon Byul",
+    "ruby": "むんびょる",
+    "aliases": ["ビョル", "MB", "별", "엠비"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0FMVxg",
+    "spotify_artist_id": "1eTft3tXynrKdo6XD7QHLL",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "KWON EUNBI",
+    "ruby": "くぉんうんび",
+    "aliases": ["EUNBI", "ウンビ", "KEB", "コンウンビ", "クォンエウンビ", "권은비", "ㅋㅇㅂ", "케이이비"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0bqFLs",
+    "spotify_artist_id": "0qr7Rhj0yU7BPySYecNUlm",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "JO YURI",
+    "ruby": "ちょゆり",
+    "aliases": ["チョユル", "チョグリ", "ユリ", "ジョユリ", "조율", "조구리", "유리"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2c7NNs",
+    "spotify_artist_id": "3LFFf4EpKn2krneZ9vozyz",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "YENA",
+    "ruby": "いぇな",
+    "aliases": ["예나"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2qnAZ6",
+    "spotify_artist_id": "49muoiIu4uea4PO8vueUNN",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  },
+{
+    "name": "LEE CHAEYEON",
+    "ruby": "いちぇよん",
+    "aliases": ["チェヨン", "LCY", "リーチェヨン", "이채연", "채연", "ㅇㅊㅇ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1maVWD",
+    "spotify_artist_id": "2nkZR6LwPxaAVtaVitNIPT",
+    "tags": ["女性ソロ", "K-POP", "海外アーティスト"]
+  }]
