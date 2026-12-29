@@ -5216,6 +5216,63 @@
     "color": "#ffc863"
   },
   {
+    "id": "artist-1777",
+    "name": "WENDY",
+    "ruby": "うぇんでぃ",
+    "kana": "ウェンディ",
+    "romaji": [
+      "wendy"
+    ],
+    "aliases": [
+      "スンワニ",
+      "ワニ",
+      "웬디",
+      "승완이",
+      "완이"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0kIuaY",
+    "spotify_artist_id": "0FRUZvZNPzM3YJMABJxf2K",
+    "official_site": null,
+    "description": "WENDYの代表曲をまとめた公式のプレイリスト「This Is WENDY」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
+    "id": "artist-1768",
+    "name": "YUQI",
+    "ruby": "うぎ",
+    "kana": "ウギ",
+    "romaji": [
+      "yuqi"
+    ],
+    "aliases": [
+      "ウギ",
+      "ユキ",
+      "ユクイ",
+      "우기"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO19rswX",
+    "spotify_artist_id": "22aCD8IrQZjcPgZw728QT6",
+    "official_site": null,
+    "description": "YUQIの代表曲をまとめた公式のプレイリスト「This Is YUQI」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-1583",
     "name": "宇崎竜童",
     "ruby": "うざきりゅうどう",
@@ -5389,6 +5446,33 @@
     "added_date": "2026-10-22",
     "updated_date": "2026-10-22",
     "color": "#f036a5"
+  },
+  {
+    "id": "artist-1774",
+    "name": "WOODZ",
+    "ruby": "うっず",
+    "kana": "ウッズ",
+    "romaji": [
+      "woodz"
+    ],
+    "aliases": [
+      "ウズ",
+      "ウジュ",
+      "우즈"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3RUoed",
+    "spotify_artist_id": "6y9nlaoynxSvoTGY09Vdcy",
+    "official_site": null,
+    "description": "WOODZの代表曲をまとめた公式のプレイリスト「This Is WOODZ」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-222",
@@ -15190,6 +15274,32 @@
     "color": "#fea42a"
   },
   {
+    "id": "artist-1771",
+    "name": "JAY B",
+    "ruby": "じぇいびー",
+    "kana": "ジェイビー",
+    "romaji": [
+      "jayb"
+    ],
+    "aliases": [
+      "JB",
+      "제이비"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2a6GxJ",
+    "spotify_artist_id": "3IjHX8KZKoeq3X4QgXxqbT",
+    "official_site": null,
+    "description": "JAY Bの代表曲をまとめた公式のプレイリスト「This Is JAY B」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-1742",
     "name": "j-hope",
     "ruby": "じぇいほーぷ",
@@ -15466,6 +15576,31 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#f89bd2"
+  },
+  {
+    "id": "artist-1770",
+    "name": "ZICO",
+    "ruby": "じこ",
+    "kana": "ジコ",
+    "romaji": [
+      "zico"
+    ],
+    "aliases": [
+      "지코"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2Uv076",
+    "spotify_artist_id": "4XpUIb8uuNlIWVKmgKZXC0",
+    "official_site": null,
+    "description": "ZICOの代表曲をまとめた公式のプレイリスト「This Is ZICO」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-534",
@@ -16308,6 +16443,36 @@
     "added_date": "2026-11-05",
     "updated_date": "2026-11-05",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1772",
+    "name": "Jackson Wang",
+    "ruby": "じゃくそんわん",
+    "kana": "ジャクソンワン",
+    "romaji": [
+      "jacksonwang"
+    ],
+    "aliases": [
+      "JW",
+      "ジャクソン",
+      "王嘉爾",
+      "잭슨 왕",
+      "제이더블유",
+      "왕가이"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO0J1nl2",
+    "spotify_artist_id": "1kfWoWgCugPkyxQP8lkRlY",
+    "official_site": null,
+    "description": "Jackson Wangの代表曲をまとめた公式のプレイリスト「This Is Jackson Wang」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-554",
@@ -18621,6 +18786,33 @@
     "color": "#f79bd2"
   },
   {
+    "id": "artist-1776",
+    "name": "SEULGI",
+    "ruby": "するぎ",
+    "kana": "スルギ",
+    "romaji": [
+      "seulgi"
+    ],
+    "aliases": [
+      "カンスル",
+      "セウルギ",
+      "슬기"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1DTdhn",
+    "spotify_artist_id": "2QM5S4yO6xHgnNvF0nbZZq",
+    "official_site": null,
+    "description": "SEULGIの代表曲をまとめた公式のプレイリスト「This Is SEULGI」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-627",
     "name": "聖飢魔II",
     "ruby": "せいきまつ",
@@ -19189,6 +19381,35 @@
     "added_date": "2026-11-08",
     "updated_date": "2026-11-08",
     "color": "#fde54f"
+  },
+  {
+    "id": "artist-1775",
+    "name": "SUNMI",
+    "ruby": "そんみ",
+    "kana": "ソンミ",
+    "romaji": [
+      "sunmi"
+    ],
+    "aliases": [
+      "Mimi",
+      "サンミ",
+      "スンミ",
+      "선미",
+      "미미"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO40tYmi",
+    "spotify_artist_id": "6MoXcK2GyGg7FIyxPU5yW6",
+    "official_site": null,
+    "description": "SUNMIの代表曲をまとめた公式のプレイリスト「This Is SUNMI」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-643",
@@ -29689,6 +29910,37 @@
     "color": "#e4ac89"
   },
   {
+    "id": "artist-1773",
+    "name": "BamBam",
+    "ruby": "べんべん",
+    "kana": "ベンベン",
+    "romaji": [
+      "bambam"
+    ],
+    "aliases": [
+      "ベム",
+      "BB",
+      "バンバン",
+      "バムバム",
+      "뱀뱀",
+      "비비",
+      "ㅂㅂ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1ndyra",
+    "spotify_artist_id": "2p48L95TwEaYkSdn6R7LOr",
+    "official_site": null,
+    "description": "BamBamの代表曲をまとめた公式のプレイリスト「This Is BamBam」",
+    "tags": [
+      "男性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
+  },
+  {
     "id": "artist-1018",
     "name": "BoA",
     "ruby": "ぼあ",
@@ -32622,6 +32874,33 @@
     "added_date": "2026-11-26",
     "updated_date": "2026-11-26",
     "color": "#e5ac89"
+  },
+  {
+    "id": "artist-1769",
+    "name": "MIYEON",
+    "ruby": "みよん",
+    "kana": "ミヨン",
+    "romaji": [
+      "miyeon"
+    ],
+    "aliases": [
+      "MY",
+      "미연",
+      "ㅁㅇ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO4cY0rq",
+    "spotify_artist_id": "779v40cWIJUUoIDtC1IGaF",
+    "official_site": null,
+    "description": "MIYEONの代表曲をまとめた公式のプレイリスト「This Is MIYEON」",
+    "tags": [
+      "女性ソロ",
+      "K-POP",
+      "海外アーティスト"
+    ],
+    "status": "published",
+    "added_date": "2026-12-30",
+    "updated_date": "2026-12-30",
+    "color": ""
   },
   {
     "id": "artist-1124",
