@@ -7295,7 +7295,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-1644",
@@ -8213,7 +8213,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#ff7163"
   },
   {
     "id": "artist-238",
@@ -10130,7 +10130,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#ff7163"
   },
   {
     "id": "artist-1552",
@@ -11285,6 +11285,9 @@
     "extra_urls": [
       "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2tmEU0"
     ],
+    "extra_colors": {
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2tmEU0": "#fe7163"
+    },
     "spotify_artist_id": "29EwsiQO1JUBM6Np3Q1y1y",
     "official_site": null,
     "description": "霧島昇の代表曲をまとめた公式のプレイリスト「This Is 霧島昇」",
@@ -11295,7 +11298,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-1601",
@@ -13219,7 +13222,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#f89bd2"
   },
   {
     "id": "artist-451",
@@ -30587,7 +30590,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-1030",
@@ -33683,7 +33686,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#ffc863"
   },
   {
     "id": "artist-1140",
@@ -34862,7 +34865,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#f036a5"
   },
   {
     "id": "artist-1186",
@@ -35961,7 +35964,7 @@
     "status": "published",
     "added_date": "2027-01-03",
     "updated_date": "2027-01-03",
-    "color": ""
+    "color": "#95c90d"
   },
   {
     "id": "artist-1222",
