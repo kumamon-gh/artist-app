@@ -1,1 +1,75 @@
-[]
+[{
+    "name": "小野リサ",
+    "ruby": "おのりさ",
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2U5apO",
+    "spotify_artist_id": "4WJ4FSFiEsJbK4SpGi4w1k",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "ムーンライダーズ",
+    "ruby": "むーんらいだーず",
+    "aliases": ["ライダーズ", "MR"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZWmshR",
+    "spotify_artist_id": "01o8KYRik9Eb3RbAm4T2hh",
+    "tags": ["バンド", "J-POP"]
+  },
+{
+    "name": "大貫妙子",
+    "ruby": "おおぬきたえこ",
+    "aliases": ["大貫たえこ", "大貫みょうこ", "おおぬきみょうこ"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ru7e7",
+    "spotify_artist_id": "5QeCklzEEYSSLWeUxuWeBy",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "吉田美奈子",
+    "ruby": "よしだみなこ",
+    "aliases": ["吉田みなこ", "吉田美菜子"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3fieoI",
+    "spotify_artist_id": "5vYmBw71RC0kABACDCq4Zi",
+    "tags": ["女性ソロ", "J-POP"]
+  },
+{
+    "name": "細野晴臣",
+    "ruby": "ほそのはるおみ",
+    "aliases": ["細野はるおみ", "ハリー", "HH"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1NEKgV",
+    "spotify_artist_id": "370nbSkMB9kDWyTypwWYak",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "Cornelius",
+    "ruby": "こーねりあす",
+    "aliases": ["コーネリウス", "コルネリアス", "コルネリウス"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1rewuH",
+    "spotify_artist_id": "2vJObElaIZWYDLpiXiJMo9",
+    "tags": ["男性ソロ", "J-POP"]
+  },
+{
+    "name": "霧島昇",
+    "ruby": "きりしまのぼる",
+    "aliases": ["霧島のぼる"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1dWzaI",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2tmEU0"
+    ],
+  "spotify_artist_id": "29EwsiQO1JUBM6Np3Q1y1y",
+    "tags": ["男性ソロ", "歌謡曲"]
+  },
+{
+    "name": "菅野よう子",
+    "ruby": "かんのようこ",
+    "aliases": ["菅野ようこ", "すがのようこ", "菅野洋子"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO08h9Zv",
+    "spotify_artist_id": "0lbYsAt8JNKNjttbncKg8i",
+    "tags": ["その他", "J-POP"]
+  },
+{
+    "name": "山口智充",
+    "ruby": "やまぐちともみつ",
+    "aliases": ["山口ともみつ", "ぐっさん", "山口智光"],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PwIXU",
+    "spotify_artist_id": "6uc6QznrMvbAbak4alBxCw",
+    "tags": ["男性ソロ", "J-POP"]
+  }]
