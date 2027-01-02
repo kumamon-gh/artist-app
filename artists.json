@@ -7272,6 +7272,32 @@
     "color": "#f89bd2"
   },
   {
+    "id": "artist-1790",
+    "name": "大貫妙子",
+    "ruby": "おおぬきたえこ",
+    "kana": "オオヌキタエコ",
+    "romaji": [
+      "oonukitaeko"
+    ],
+    "aliases": [
+      "大貫たえこ",
+      "大貫みょうこ",
+      "おおぬきみょうこ"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3ru7e7",
+    "spotify_artist_id": "5QeCklzEEYSSLWeUxuWeBy",
+    "official_site": null,
+    "description": "大貫妙子の代表曲をまとめた公式のプレイリスト「This Is 大貫妙子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
+  },
+  {
     "id": "artist-1644",
     "name": "大野雄二",
     "ruby": "おおのゆうじ",
@@ -8166,6 +8192,28 @@
     "added_date": "2026-10-22",
     "updated_date": "2026-10-22",
     "color": "#e4ac89"
+  },
+  {
+    "id": "artist-1788",
+    "name": "小野リサ",
+    "ruby": "おのりさ",
+    "kana": "オノリサ",
+    "romaji": [
+      "onorisa"
+    ],
+    "aliases": [],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2U5apO",
+    "spotify_artist_id": "4WJ4FSFiEsJbK4SpGi4w1k",
+    "official_site": null,
+    "description": "小野リサの代表曲をまとめた公式のプレイリスト「This Is 小野リサ」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
   },
   {
     "id": "artist-238",
@@ -10059,6 +10107,32 @@
     "color": "#95c90d"
   },
   {
+    "id": "artist-1795",
+    "name": "菅野よう子",
+    "ruby": "かんのようこ",
+    "kana": "カンノヨウコ",
+    "romaji": [
+      "kannoyouko"
+    ],
+    "aliases": [
+      "菅野ようこ",
+      "すがのようこ",
+      "菅野洋子"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO08h9Zv",
+    "spotify_artist_id": "0lbYsAt8JNKNjttbncKg8i",
+    "official_site": null,
+    "description": "菅野よう子の代表曲をまとめた公式のプレイリスト「This Is 菅野よう子」",
+    "tags": [
+      "その他",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
+  },
+  {
     "id": "artist-1552",
     "name": "冠二郎",
     "ruby": "かんむりじろう",
@@ -11194,6 +11268,34 @@
     "added_date": "2026-12-09",
     "updated_date": "2026-12-09",
     "color": "#16d1a6"
+  },
+  {
+    "id": "artist-1794",
+    "name": "霧島昇",
+    "ruby": "きりしまのぼる",
+    "kana": "キリシマノボル",
+    "romaji": [
+      "kirishimanoboru",
+      "kirisimanoboru"
+    ],
+    "aliases": [
+      "霧島のぼる"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1dWzaI",
+    "extra_urls": [
+      "https://open.spotify.com/playlist/37i9dQZF1DZ06evO2tmEU0"
+    ],
+    "spotify_artist_id": "29EwsiQO1JUBM6Np3Q1y1y",
+    "official_site": null,
+    "description": "霧島昇の代表曲をまとめた公式のプレイリスト「This Is 霧島昇」",
+    "tags": [
+      "男性ソロ",
+      "歌謡曲"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
   },
   {
     "id": "artist-1601",
@@ -13092,6 +13194,32 @@
     "added_date": "2026-11-04",
     "updated_date": "2026-11-04",
     "color": "#ffc863"
+  },
+  {
+    "id": "artist-1793",
+    "name": "Cornelius",
+    "ruby": "こーねりあす",
+    "kana": "コーネリアス",
+    "romaji": [
+      "cornelius"
+    ],
+    "aliases": [
+      "コーネリウス",
+      "コルネリアス",
+      "コルネリウス"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1rewuH",
+    "spotify_artist_id": "2vJObElaIZWYDLpiXiJMo9",
+    "official_site": null,
+    "description": "Corneliusの代表曲をまとめた公式のプレイリスト「This Is Cornelius」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
   },
   {
     "id": "artist-451",
@@ -30436,6 +30564,32 @@
     "color": "#e5ad89"
   },
   {
+    "id": "artist-1792",
+    "name": "細野晴臣",
+    "ruby": "ほそのはるおみ",
+    "kana": "ホソノハルオミ",
+    "romaji": [
+      "hosonoharuomi"
+    ],
+    "aliases": [
+      "細野はるおみ",
+      "ハリー",
+      "HH"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO1NEKgV",
+    "spotify_artist_id": "370nbSkMB9kDWyTypwWYak",
+    "official_site": null,
+    "description": "細野晴臣の代表曲をまとめた公式のプレイリスト「This Is 細野晴臣」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
+  },
+  {
     "id": "artist-1030",
     "name": "布袋寅泰",
     "ruby": "ほていともやす",
@@ -33507,6 +33661,31 @@
     "color": "#f47e01"
   },
   {
+    "id": "artist-1789",
+    "name": "ムーンライダーズ",
+    "ruby": "むーんらいだーず",
+    "kana": "ムーンライダーズ",
+    "romaji": [
+      "muunraidaazu"
+    ],
+    "aliases": [
+      "ライダーズ",
+      "MR"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evNZWmshR",
+    "spotify_artist_id": "01o8KYRik9Eb3RbAm4T2hh",
+    "official_site": null,
+    "description": "ムーンライダーズの代表曲をまとめた公式のプレイリスト「This Is ムーンライダーズ」",
+    "tags": [
+      "バンド",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
+  },
+  {
     "id": "artist-1140",
     "name": "May J.",
     "ruby": "めいじぇい",
@@ -34659,6 +34838,33 @@
     "color": "#fec863"
   },
   {
+    "id": "artist-1796",
+    "name": "山口智充",
+    "ruby": "やまぐちともみつ",
+    "kana": "ヤマグチトモミツ",
+    "romaji": [
+      "yamaguchitomomitsu",
+      "yamagutitomomitu"
+    ],
+    "aliases": [
+      "山口ともみつ",
+      "ぐっさん",
+      "山口智光"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3PwIXU",
+    "spotify_artist_id": "6uc6QznrMvbAbak4alBxCw",
+    "official_site": null,
+    "description": "山口智充の代表曲をまとめた公式のプレイリスト「This Is 山口智充」",
+    "tags": [
+      "男性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
+  },
+  {
     "id": "artist-1186",
     "name": "山口百恵",
     "ruby": "やまぐちももえ",
@@ -35730,6 +35936,32 @@
     "added_date": "2026-11-28",
     "updated_date": "2026-11-28",
     "color": "#f47e00"
+  },
+  {
+    "id": "artist-1791",
+    "name": "吉田美奈子",
+    "ruby": "よしだみなこ",
+    "kana": "ヨシダミナコ",
+    "romaji": [
+      "yoshidaminako",
+      "yosidaminako"
+    ],
+    "aliases": [
+      "吉田みなこ",
+      "吉田美菜子"
+    ],
+    "url": "https://open.spotify.com/playlist/37i9dQZF1DZ06evO3fieoI",
+    "spotify_artist_id": "5vYmBw71RC0kABACDCq4Zi",
+    "official_site": null,
+    "description": "吉田美奈子の代表曲をまとめた公式のプレイリスト「This Is 吉田美奈子」",
+    "tags": [
+      "女性ソロ",
+      "J-POP"
+    ],
+    "status": "published",
+    "added_date": "2027-01-03",
+    "updated_date": "2027-01-03",
+    "color": ""
   },
   {
     "id": "artist-1222",
